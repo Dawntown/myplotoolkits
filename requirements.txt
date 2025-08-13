@@ -1,0 +1,12 @@
+matplotlib
+seaborn
+plotly
+plotnine
+pyarrow
+fastparquet
+pypalettes
+pandas
+numpy<2.3
+scikit-learn
+scipy
+statsmodels
