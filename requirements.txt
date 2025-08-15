@@ -6,7 +6,7 @@ pyarrow
 fastparquet
 pypalettes
 pandas
-numpy<2.3
+numpy<=2.2
 scikit-learn
 scipy
 statsmodels

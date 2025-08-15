@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plotoolkits"
+version = "0.1.0"
+description = "plotting tools for scientific data visualization"
+readme = "README.md"
+authors = [{ name = "Dawntown", email = "xcchow@126.com" }]
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+dependencies = [
+  "matplotlib>=3.5",
+  "pandas>=1.1"
+]
+
+[project.optional-dependencies]
+viz = ["seaborn>=0.12"]
+
+[tool.setuptools]
+packages = ["plotoolkits"]
+
+[tool.setuptools.package-data]
+plotoolkits = ["data/*"]
+
+
