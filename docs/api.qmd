@@ -1,0 +1,88 @@
+---
+title: "API Guide"
+jupyter: python3
+---
+
+## Colors
+
+The color API centers on palette lookup and transformation.
+
+```{python}
+import plotoolkits as ptk
+
+ptk.list_builtin_palettes().head()
+```
+
+### Main functions
+
+- `get_palette(...)`: resolve a palette from built-in palettes, the China Traditional Color collection, or a custom list
+- `list_available_palettes(...)`: inspect palette metadata
+- `interpolate_colors(...)`: resample a palette to a new size
+- `adjust_color(...)` and `adjust_palette(...)`: tune lightness, saturation, or alpha
+- `palette_to_cmap(...)`: create a Matplotlib colormap
+- `palette_to_cycler(...)`: create a property cycler for `axes.prop_cycle`
+- `preview_palette(...)`: plot a palette preview strip
+- `find_closest_color(...)`: retrieve the nearest color in the built-in color dataset
+
+```{python}
+ptk.get_palette("tol_muted", n=5)
+```
+
+```{python}
+ptk.adjust_palette("okabe_ito", lightness=0.08, saturation=-0.05, n=5)
+```
+
+## Styles
+
+The style system returns regular Matplotlib `rcParams` dictionaries and can be applied globally or temporarily.
+
+```{python}
+ptk.get_style("journal", width="double", nrows=2, ncols=2)
+```
+
+```{python}
+with ptk.context("presentation"):
+    pass
+```
+
+### Recommended usage
+
+- Use `context(...)` in notebooks and analysis scripts to keep changes local.
+- Use `use(...)` when building a whole batch of figures in one style.
+- Use `figure_size(...)` when you want exact control over the panel geometry.
+
+## Layouts
+
+```{python}
+import numpy as np
+import matplotlib.pyplot as plt
+
+with ptk.context("journal"):
+    fig, axes = ptk.create_figure_grid(nrows=2, ncols=2, width="double")
+    axes = np.asarray(axes)
+    for idx, ax in enumerate(axes.ravel(), start=1):
+        ax.plot([0, 1, 2], [idx, idx + 0.2, idx - 0.2], label=f"Series {idx}")
+    ptk.add_panel_labels(axes)
+    ptk.add_shared_legend(fig, axes, bbox_to_anchor=(0.5, 1.02))
+    plt.show()
+```
+
+### Main functions
+
+- `create_figure_grid(...)`
+- `add_panel_labels(...)`
+- `annotate_grid(...)`
+- `add_shared_legend(...)`
+- `add_shared_colorbar(...)`
+- `compose_svg_files(...)`
+
+## Compatibility layer
+
+`plotoolkits` still exposes the original palette and montage modules:
+
+- `plotoolkits.palettes.ctc_palette(...)`
+- `plotoolkits.palettes.mpl_cmap(...)`
+- `plotoolkits.images.combine_plots(...)`
+- `plotoolkits.styles.set(...)`
+
+These are preserved so older scripts continue to work while the new high-level API becomes the preferred interface.

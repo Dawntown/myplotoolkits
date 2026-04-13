@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "style": {
+    "name": "journal",
+    "scope": "context",
+    "width": "double",
+    "aspect": 0.65
+  },
+  "palette": {
+    "value": "okabe_ito",
+    "source": "builtin",
+    "n": 4,
+    "reverse": false
+  },
+  "layout": {
+    "nrows": 2,
+    "ncols": 2,
+    "sharex": false,
+    "sharey": false,
+    "squeeze": false,
+    "constrained_layout": true
+  },
+  "annotations": {
+    "panel_labels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "row_labels": [
+      "Control",
+      "Treatment"
+    ],
+    "col_labels": [
+      "Signal",
+      "Summary"
+    ],
+    "shared_legend": true,
+    "shared_colorbar": {
+      "location": "right",
+      "fraction": 0.05,
+      "pad": 0.02,
+      "label": "Intensity"
+    }
+  },
+  "svg_compose": {
+    "enabled": false
+  },
+  "export": {
+    "format": "pdf",
+    "dpi": 300,
+    "path": "figures/manuscript_figure.pdf"
+  }
+}

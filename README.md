@@ -1,32 +1,123 @@
-# myplotoolkits
-record some useful commands for scientific plotting
+# plotoolkits
 
-## env installation
+`plotoolkits` is a Python toolkit for scientific visualization built around `matplotlib` and compatible with common `seaborn` workflows.
 
-According to [Python-graph-gallery](https://python-graph-gallery.com/) and [R-graph-gallery](https://r-graph-gallery.com/), the following packages are needed:
+Version 1 focuses on:
 
+- curated color palettes for scientific plots
+- palette interpolation and color adjustment
+- multi-panel figure layout helpers
+- journal, presentation, poster, and notebook style presets
+- SVG montage composition for final figure assembly
+
+## Installation
+
+### Package only
+
+```bash
+pip install plotoolkits
 ```
-micromamba create -n pl -f environment.yml
-micromamba activate pl
 
-# some of the packages are not available in conda-forge or pip,
-# so we need to install them manually
+### Local development
 
-R -e "devtools::install_github('davidsjoberg/ggsankey')"
-R -e "install.packages('ggstream')"
-sudo snap install drawio # or brew install drawio
-```
-
-## package installation
-
-```
+```bash
 git clone https://github.com/Dawntown/myplotoolkits.git
 cd myplotoolkits
-pip install -e .
+pip install -e ".[viz,test,docs]"
 ```
 
-**Updates**:
-- 2025-08-15: add China traditional color palette according to [China Color R package](https://github.com/zhiming-chen/chinacolor)
-- 2025-08-15: add `combine_plots` function to combine multiple plots into a single figure
-- 2025-08-15: add `styles.set` function to set the style of the plots for presentation and post-editing
+### Conda or micromamba environment
+
+```bash
+micromamba create -n pl -f environment.yml
+micromamba activate pl
+pip install -e ".[viz,test,docs]"
+```
+
+## Quick start
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+import plotoolkits as ptk
+
+with ptk.context("journal", palette="okabe_ito"):
+    x = np.linspace(0, 2 * np.pi, 300)
+    fig, axes = ptk.create_figure_grid(nrows=1, ncols=2, width="double")
+    axes = np.asarray(axes).ravel()
+
+    axes[0].plot(x, np.sin(x), label="sin(x)")
+    axes[0].plot(x, np.cos(x), label="cos(x)")
+    axes[0].legend()
+
+    image = axes[1].imshow(
+        np.outer(np.sin(x[:60]), np.cos(x[:60])),
+        cmap=ptk.palette_to_cmap("blue_orange"),
+        aspect="auto",
+    )
+
+    ptk.add_panel_labels(axes, labels=["A", "B"])
+    ptk.add_shared_colorbar(fig, image, axes[1], label="Intensity")
+    plt.show()
+```
+
+## Main API
+
+### Colors
+
+- `get_palette(...)`
+- `list_available_palettes(...)`
+- `adjust_color(...)`
+- `adjust_palette(...)`
+- `interpolate_colors(...)`
+- `palette_to_cmap(...)`
+- `palette_to_cycler(...)`
+- `preview_palette(...)`
+
+### Layouts
+
+- `create_figure_grid(...)`
+- `add_panel_labels(...)`
+- `annotate_grid(...)`
+- `add_shared_legend(...)`
+- `add_shared_colorbar(...)`
+- `compose_svg_files(...)`
+
+### Styles
+
+- `available_styles()`
+- `get_style(...)`
+- `use(...)`
+- `context(...)`
+- `set(...)` for backward compatibility
+
+## Examples
+
+The repository ships runnable scripts in `examples/`:
+
+- `examples/palettes_demo.py`
+- `examples/styles_demo.py`
+- `examples/layouts_demo.py`
+- `examples/best_practices_demo.py`
+
+## Documentation
+
+Quarto source files live in `docs/`.
+
+- `docs/index.qmd`: homepage-ready overview
+- `docs/api.qmd`: API guide
+- `docs/best-practices.qmd`: visualization recommendations
+- `docs/manual.qmd`: detailed manual that can be rendered to PDF
+
+Render the site locally with:
+
+```bash
+quarto render docs
+```
+
+Render the PDF manual with:
+
+```bash
+quarto render docs/manual.qmd --to pdf
+```
 

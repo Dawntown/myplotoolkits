@@ -1,0 +1,189 @@
+version: 1
+package:
+  name: plotoolkits
+  import_name: plotoolkits
+  import_alias: ptk
+  install:
+    minimal: pip install plotoolkits
+    full: pip install "plotoolkits[viz]"
+
+preferred_usage:
+  local_style_scope:
+    pattern: 'with ptk.context(style_name, palette=palette_name):'
+    when: preferred default for notebooks, scripts, and library code
+  global_style_scope:
+    pattern: 'ptk.use(style_name, palette=palette_name)'
+    when: only when one script should share one style end-to-end
+
+styles:
+  journal:
+    use_for:
+      - manuscript figure
+      - compact single-panel plot
+      - compact multi-panel figure
+    default_size_in: [3.39, 2.36]
+    width_hint: single
+    font_size_pt: 8
+    grid: false
+  report:
+    use_for:
+      - internal report
+      - notebook export
+      - quick readable draft
+    default_size_in: [7.09, 4.72]
+    width_hint: double
+    font_size_pt: 10
+    grid: true
+  notebook:
+    use_for:
+      - exploratory analysis
+      - ad hoc notebook plotting
+    default_size_in: [6.2, 4.2]
+    width_hint: custom
+    font_size_pt: 10
+    grid: true
+  presentation:
+    use_for:
+      - slides
+      - talks
+      - screen projection
+    default_size_in: [10.5, 6.3]
+    width_hint: presentation
+    font_size_pt: 18
+    grid: true
+  poster:
+    use_for:
+      - poster panel
+      - distant viewing
+    default_size_in: [14.0, 8.5]
+    width_hint: poster
+    font_size_pt: 24
+    grid: true
+
+width_aliases:
+  single: 8.6 cm
+  double: 17.8 cm
+  journal: 17.8 cm
+  presentation: 24.0 cm
+  poster: 32.0 cm
+
+palette_resolution:
+  source_default: auto
+  sources:
+    auto: try built-in first, then try CTC dataset
+    builtin: use only built-in palettes
+    ctc: use only China Traditional Color palettes
+  rules:
+    - use qualitative palette for categories
+    - use sequential palette for ordered magnitude
+    - use diverging palette only when a neutral midpoint is meaningful
+    - avoid interpolating qualitative palettes unless category count exceeds palette length
+
+builtin_palettes:
+  okabe_ito:
+    type: qualitative
+    best_for: categorical lines, grouped bars, scatter groups
+  tol_bright:
+    type: qualitative
+    best_for: high-contrast small category sets
+  tol_muted:
+    type: qualitative
+    best_for: dense scientific multi-series plots
+  tableau10:
+    type: qualitative
+    best_for: general categorical figures
+  viridis5:
+    type: sequential
+    best_for: ordered magnitude, heatmaps
+  magma5:
+    type: sequential
+    best_for: dark-to-light intensity maps
+  blue_orange:
+    type: diverging
+    best_for: signed effects around zero
+  purple_green:
+    type: diverging
+    best_for: two-sided comparisons with neutral midpoint
+
+top_level_calls:
+  style:
+    - name: context
+      signature: ptk.context(style, palette="okabe_ito", width=None, nrows=1, ncols=1, aspect=None, overrides=None)
+    - name: use
+      signature: ptk.use(style, palette="okabe_ito", width=None, nrows=1, ncols=1, aspect=None, overrides=None)
+    - name: get_style
+      signature: ptk.get_style(style, palette="okabe_ito", width=None, nrows=1, ncols=1, aspect=None, overrides=None)
+    - name: figure_size
+      signature: ptk.figure_size(width="single", nrows=1, ncols=1, aspect=0.7, panel_height=None)
+  colors:
+    - name: get_palette
+      signature: ptk.get_palette(palette, n=None, reverse=False, source="auto")
+    - name: list_available_palettes
+      signature: ptk.list_available_palettes(include_ctc=True, include_builtin=True)
+    - name: adjust_palette
+      signature: ptk.adjust_palette(palette, lightness=0.0, saturation=0.0, alpha=None, n=None, reverse=False, source="auto")
+    - name: interpolate_colors
+      signature: ptk.interpolate_colors(colors, n)
+    - name: palette_to_cmap
+      signature: ptk.palette_to_cmap(palette, n=None, reverse=False, source="auto", name="plotoolkits")
+    - name: preview_palette
+      signature: ptk.preview_palette(palette, n=None, reverse=False, source="auto", title=None, ax=None)
+  layouts:
+    - name: create_figure_grid
+      signature: ptk.create_figure_grid(nrows=1, ncols=1, width="single", aspect=0.7, sharex=False, sharey=False, squeeze=False, constrained_layout=True)
+    - name: add_panel_labels
+      signature: ptk.add_panel_labels(axes, labels=None, x=-0.08, y=1.02)
+    - name: annotate_grid
+      signature: ptk.annotate_grid(axes, row_labels=None, col_labels=None, row_pad=0.02, col_pad=0.02)
+    - name: add_shared_legend
+      signature: ptk.add_shared_legend(fig, axes, loc="upper center", bbox_to_anchor=None, ncol=None, frameon=False)
+    - name: add_shared_colorbar
+      signature: ptk.add_shared_colorbar(fig, mappable, axes, location="right", fraction=0.05, pad=0.02, label=None)
+    - name: compose_svg_files
+      signature: ptk.compose_svg_files(plot_files, output_file, ncols=None, nrows=None, scale=1.0, padding=12.0, labels=None)
+
+agent_defaults:
+  single_panel_manuscript:
+    style: journal
+    palette: okabe_ito
+    width: single
+    layout:
+      nrows: 1
+      ncols: 1
+  multi_panel_manuscript:
+    style: journal
+    palette: okabe_ito
+    width: double
+    layout:
+      nrows: 2
+      ncols: 2
+      add_panel_labels: true
+  talk_figure:
+    style: presentation
+    palette: tableau10
+    width: presentation
+  poster_figure:
+    style: poster
+    palette: tableau10
+    width: poster
+  exploratory_notebook:
+    style: notebook
+    palette: okabe_ito
+
+common_snippets:
+  local_style:
+    code: |
+      with ptk.context("journal", palette="okabe_ito"):
+          ...
+  manuscript_grid:
+    code: |
+      fig, axes = ptk.create_figure_grid(nrows=2, ncols=2, width="double")
+      ptk.add_panel_labels(axes, labels=["A", "B", "C", "D"])
+  svg_montage:
+    code: |
+      ptk.compose_svg_files(
+          ["panel_a.svg", "panel_b.svg", "panel_c.svg", "panel_d.svg"],
+          "figure_final.svg",
+          ncols=2,
+          labels=["A", "B", "C", "D"],
+      )

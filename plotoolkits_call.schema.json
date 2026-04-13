@@ -1,0 +1,325 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/plotoolkits_call.schema.json",
+  "title": "plotoolkits AI Call Spec",
+  "description": "Structured, AI-friendly call description for plotoolkits-driven plotting workflows.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "style",
+    "palette",
+    "layout"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "style": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "enum": [
+            "journal",
+            "report",
+            "notebook",
+            "presentation",
+            "poster"
+          ]
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "context",
+            "global"
+          ],
+          "default": "context"
+        },
+        "width": {
+          "oneOf": [
+            {
+              "type": "string",
+              "enum": [
+                "single",
+                "double",
+                "journal",
+                "presentation",
+                "poster"
+              ]
+            },
+            {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          ]
+        },
+        "aspect": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "use_seaborn": {
+          "type": "boolean",
+          "default": false
+        },
+        "overrides": {
+          "type": "object",
+          "description": "Optional rcParams overrides."
+        }
+      }
+    },
+    "palette": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value"
+      ],
+      "properties": {
+        "value": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "source": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "builtin",
+            "ctc"
+          ],
+          "default": "auto"
+        },
+        "n": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "reverse": {
+          "type": "boolean",
+          "default": false
+        },
+        "lightness": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1
+        },
+        "saturation": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1
+        },
+        "alpha": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "as_cmap": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "layout": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "nrows",
+        "ncols"
+      ],
+      "properties": {
+        "nrows": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "ncols": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sharex": {
+          "type": "boolean",
+          "default": false
+        },
+        "sharey": {
+          "type": "boolean",
+          "default": false
+        },
+        "squeeze": {
+          "type": "boolean",
+          "default": false
+        },
+        "constrained_layout": {
+          "type": "boolean",
+          "default": true
+        },
+        "width_ratios": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        },
+        "height_ratios": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        }
+      }
+    },
+    "annotations": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "panel_labels": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "row_labels": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "col_labels": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "shared_legend": {
+          "type": "boolean",
+          "default": false
+        },
+        "shared_colorbar": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "location": {
+              "type": "string",
+              "enum": [
+                "left",
+                "right",
+                "top",
+                "bottom"
+              ],
+              "default": "right"
+            },
+            "fraction": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "pad": {
+              "type": "number",
+              "minimum": 0
+            },
+            "label": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "svg_compose": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "enabled"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "plot_files": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "output_file": {
+          "type": "string"
+        },
+        "nrows": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "ncols": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "scale": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "padding": {
+          "type": "number",
+          "minimum": 0
+        },
+        "labels": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "enabled": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "plot_files",
+              "output_file"
+            ]
+          }
+        }
+      ]
+    },
+    "export": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "type": "string",
+          "enum": [
+            "png",
+            "pdf",
+            "svg"
+          ],
+          "default": "pdf"
+        },
+        "dpi": {
+          "type": "integer",
+          "minimum": 72
+        },
+        "path": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,263 @@
+---
+title: "plotoolkits Manual"
+author: "Dawntown"
+date: today
+jupyter: python3
+format:
+  html:
+    toc: true
+  pdf:
+    toc: true
+    number-sections: true
+---
+
+## Introduction
+
+`plotoolkits` is a practical toolkit for scientific plotting. It does not try to replace `matplotlib`; instead it organizes the decisions that make figures publication-ready:
+
+- palette selection
+- palette interpolation and adjustment
+- style presets for different communication settings
+- layout helpers for multi-panel figures
+- SVG-based figure composition
+
+The package is intentionally small and interoperable. You can use one helper at a time or adopt the full workflow.
+
+## Installation
+
+```bash
+pip install plotoolkits
+```
+
+For the full visualization and documentation stack:
+
+```bash
+pip install "plotoolkits[viz,test,docs]"
+```
+
+## 1. Colors and palettes
+
+### Built-in palettes
+
+The package includes curated built-in palettes that are broadly useful in scientific visualization.
+
+```{python}
+import plotoolkits as ptk
+
+ptk.list_builtin_palettes()
+```
+
+```{python}
+import matplotlib.pyplot as plt
+
+fig, axes = plt.subplots(4, 1, figsize=(8, 4.5), constrained_layout=True)
+for ax, palette_name in zip(
+    axes,
+    ["okabe_ito", "tol_muted", "viridis5", "blue_orange"],
+):
+    ptk.preview_palette(palette_name, source="builtin", title=palette_name, ax=ax)
+plt.show()
+```
+
+### China Traditional Color palettes
+
+The existing palette dataset is preserved and remains accessible through the same package.
+
+```{python}
+ctc_info = ptk.list_available_palettes()
+ctc_info[ctc_info["source"] == "ctc"].head()
+```
+
+```{python}
+fig, axes = plt.subplots(2, 1, figsize=(8, 2.6), constrained_layout=True)
+ptk.preview_palette("seq08", source="ctc", title="CTC seq08", ax=axes[0])
+ptk.preview_palette("seq03", source="ctc", title="CTC seq03", ax=axes[1])
+plt.show()
+```
+
+### Color interpolation
+
+Interpolation is useful when your base palette is shorter than the number of values that need encoding.
+
+```{python}
+base = ["#3B4CC0", "#F7F7F7", "#B40426"]
+ptk.interpolate_colors(base, n=7)
+```
+
+### Color adjustment
+
+For figure refinements, it is often enough to lighten or slightly desaturate a palette instead of replacing it.
+
+```{python}
+original = ptk.get_palette("okabe_ito", n=5)
+adjusted = ptk.adjust_palette("okabe_ito", n=5, lightness=0.06, saturation=-0.08)
+
+fig, axes = plt.subplots(2, 1, figsize=(8, 2.4), constrained_layout=True)
+ptk.preview_palette(original, title="Original", ax=axes[0])
+ptk.preview_palette(adjusted, title="Adjusted", ax=axes[1])
+plt.show()
+```
+
+### Matplotlib integration
+
+```{python}
+import numpy as np
+
+x = np.linspace(0, 4 * np.pi, 300)
+cmap = ptk.palette_to_cmap("blue_orange")
+cycler = ptk.palette_to_cycler("okabe_ito", n=4)
+
+with ptk.context("journal"):
+    fig, axes = plt.subplots(1, 2, figsize=(8.4, 3.2), constrained_layout=True)
+    axes[0].set_prop_cycle(cycler)
+    for shift in [0.0, 0.5, 1.0, 1.5]:
+        axes[0].plot(x, np.sin(x + shift), label=f"shift={shift}")
+    axes[0].legend()
+
+    image = axes[1].imshow(np.outer(np.sin(x[:80]), np.cos(x[:80])), cmap=cmap, aspect="auto")
+    fig.colorbar(image, ax=axes[1], shrink=0.8)
+    plt.show()
+```
+
+## 2. Style presets
+
+The style layer standardizes typography, line widths, spacing, export defaults, and default color cycling.
+
+```{python}
+ptk.available_styles()
+```
+
+### Journal vs presentation vs poster
+
+```{python}
+import numpy as np
+
+x = np.linspace(0, 2 * np.pi, 200)
+
+for style_name in ["journal", "presentation", "poster"]:
+    with ptk.context(style_name):
+        fig, ax = plt.subplots()
+        ax.plot(x, np.sin(x), label="signal")
+        ax.plot(x, np.cos(x), label="reference")
+        ax.set_title(f"{style_name.title()} preset")
+        ax.set_xlabel("Angle")
+        ax.set_ylabel("Response")
+        ax.legend()
+        plt.show()
+```
+
+### Figure sizing
+
+Use `figure_size(...)` when you want repeatable panel geometry.
+
+```{python}
+ptk.figure_size("single", nrows=2, ncols=2)
+```
+
+```{python}
+ptk.figure_size("double", nrows=1, ncols=3, aspect=0.5)
+```
+
+## 3. Layouts and multi-panel composition
+
+The layout API reduces manual grid bookkeeping for scientific figures.
+
+### Multi-panel layout with labels
+
+```{python}
+rng = np.random.default_rng(42)
+
+with ptk.context("journal"):
+    fig, axes = ptk.create_figure_grid(nrows=2, ncols=2, width="double")
+    axes = np.asarray(axes)
+
+    axes[0, 0].plot(np.linspace(0, 1, 30), np.linspace(0, 1, 30), label="trend")
+    axes[0, 1].scatter(rng.normal(size=80), rng.normal(size=80), s=14, label="samples")
+    heat = axes[1, 0].imshow(rng.normal(size=(15, 20)), cmap=ptk.palette_to_cmap("blue_orange"))
+    axes[1, 1].bar(["A", "B", "C"], [3.2, 1.8, 2.5], color=ptk.get_palette("tableau10", n=3))
+
+    ptk.add_panel_labels(axes)
+    ptk.annotate_grid(axes, row_labels=["Raw", "Summary"], col_labels=["Signals", "Aggregates"])
+    ptk.add_shared_legend(fig, axes, bbox_to_anchor=(0.5, 1.03))
+    ptk.add_shared_colorbar(fig, heat, axes[1, 0], label="Intensity")
+    plt.show()
+```
+
+### SVG figure montage
+
+If you export panels from different scripts, `compose_svg_files(...)` can assemble the final figure.
+
+```python
+from plotoolkits import compose_svg_files
+
+compose_svg_files(
+    ["panel_a.svg", "panel_b.svg", "panel_c.svg", "panel_d.svg"],
+    "final_figure.svg",
+    ncols=2,
+    labels=["A", "B", "C", "D"],
+)
+```
+
+## 4. Best practices in scientific visualization
+
+### Match the palette to the data type
+
+- categories: qualitative palettes such as `okabe_ito`
+- monotonic magnitude: sequential palettes such as `viridis5`
+- signed effects around zero: diverging palettes such as `blue_orange`
+
+### Use one visual hierarchy
+
+- panel labels should be prominent
+- axes labels should be readable but not oversized
+- legends should not dominate the plot
+- grid lines should guide reading without attracting attention
+
+### Prefer direct uncertainty communication
+
+```{python}
+rng = np.random.default_rng(7)
+y = rng.uniform(2.0, 7.0, size=6)
+err = rng.uniform(0.2, 0.7, size=6)
+
+with ptk.context("journal"):
+    fig, ax = plt.subplots()
+    ax.bar(range(6), y, yerr=err, capsize=2, color=ptk.get_palette("okabe_ito", n=6))
+    ax.set_xlabel("Condition")
+    ax.set_ylabel("Response")
+    ax.set_title("Show uncertainty directly")
+    plt.show()
+```
+
+### Keep export predictable
+
+The default presets already encourage:
+
+- vector export for line art
+- embedded editable fonts in PDF/SVG
+- compact but readable spacing
+- clean axes without unnecessary spines
+
+## 5. Suggested workflow
+
+1. Pick a style preset for the communication target.
+2. Choose a palette that matches the data structure.
+3. Build the figure grid with `create_figure_grid(...)`.
+4. Add panel labels, a shared legend, and shared colorbars where needed.
+5. Export panels or combine them with `compose_svg_files(...)`.
+6. Reuse the same style and palette settings across the whole figure set.
+
+## 6. Example scripts shipped with the package
+
+The repository includes ready-to-run scripts in `examples/`:
+
+- `palettes_demo.py`
+- `styles_demo.py`
+- `layouts_demo.py`
+- `best_practices_demo.py`
+
+These provide a compact starting point for your own figure pipeline.
+
+## Closing notes
+
+`plotoolkits` v1 is designed as a practical foundation. The most effective use is to adopt the style and layout helpers early in a project so the full figure set evolves consistently from the beginning.

@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "plotoolkits"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: api.qmd
+        text: API
+      - href: best-practices.qmd
+        text: Best Practices
+      - href: manual.qmd
+        text: Manual
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-fold: false
+    code-tools: true
+
+execute:
+  echo: true
+  warning: false
+  message: false
+  freeze: auto

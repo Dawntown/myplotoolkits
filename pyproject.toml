@@ -5,23 +5,53 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "plotoolkits"
 version = "0.1.0"
-description = "plotting tools for scientific data visualization"
+description = "Scientific visualization helpers for colors, layouts, and styles."
 readme = "README.md"
 authors = [{ name = "Dawntown", email = "xcchow@126.com" }]
 license = { file = "LICENSE" }
 requires-python = ">=3.8"
 dependencies = [
   "matplotlib>=3.5",
+  "numpy>=1.21",
   "pandas>=1.1"
 ]
 
 [project.optional-dependencies]
-viz = ["seaborn>=0.12"]
+viz = [
+  "seaborn>=0.12",
+  "svgutils>=0.3.4"
+]
+test = [
+  "pytest>=7.0"
+]
+docs = [
+  "jupyter>=1.0",
+  "seaborn>=0.12",
+  "svgutils>=0.3.4"
+]
+dev = [
+  "jupyter>=1.0",
+  "pytest>=7.0",
+  "seaborn>=0.12",
+  "svgutils>=0.3.4"
+]
+
+[project.urls]
+Homepage = "https://github.com/Dawntown/myplotoolkits"
 
 [tool.setuptools]
-packages = ["plotoolkits"]
+include-package-data = true
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.setuptools.packages.find]
+where = ["src"]
 
 [tool.setuptools.package-data]
 plotoolkits = ["data/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
 
 

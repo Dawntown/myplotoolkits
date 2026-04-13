@@ -1,0 +1,92 @@
+---
+title: "plotoolkits v1"
+subtitle: "Scientific visualization helpers for colors, layouts, and styles"
+jupyter: python3
+---
+
+## Overview
+
+`plotoolkits` is a lightweight Python toolkit for scientific visualization with `matplotlib` at the center and `seaborn`-friendly defaults around it. Version 1 focuses on four practical layers:
+
+- color and palette selection
+- palette adjustment and interpolation
+- publication-style figure layout and panel composition
+- reusable style presets for journal, presentation, poster, and notebook workflows
+
+## Why this package
+
+Scientific figures usually fail for ordinary reasons: unclear color choices, inconsistent typography, cramped multi-panel layouts, and too much repeated `rcParams` boilerplate. `plotoolkits` provides one place to solve those issues with reusable helpers.
+
+## Quick start
+
+```{python}
+import numpy as np
+import matplotlib.pyplot as plt
+
+import plotoolkits as ptk
+```
+
+```{python}
+with ptk.context("journal", palette="okabe_ito"):
+    x = np.linspace(0, 2 * np.pi, 300)
+    fig, axes = ptk.create_figure_grid(nrows=1, ncols=2, width="double")
+    axes = np.asarray(axes).ravel()
+
+    axes[0].plot(x, np.sin(x), label="sin(x)")
+    axes[0].plot(x, np.cos(x), label="cos(x)")
+    axes[0].set_xlabel("Angle")
+    axes[0].set_ylabel("Value")
+    axes[0].legend()
+
+    image = axes[1].imshow(
+        np.outer(np.sin(x[:60]), np.cos(x[:60])),
+        cmap=ptk.palette_to_cmap("blue_orange"),
+        aspect="auto",
+    )
+    axes[1].set_xlabel("X")
+    axes[1].set_ylabel("Y")
+
+    ptk.add_panel_labels(axes, labels=["A", "B"])
+    ptk.add_shared_colorbar(fig, image, axes[1], label="Intensity")
+    plt.show()
+```
+
+## Palette preview
+
+```{python}
+fig, axes = plt.subplots(3, 1, figsize=(8, 3.5), constrained_layout=True)
+ptk.preview_palette("okabe_ito", source="builtin", title="Okabe-Ito", ax=axes[0])
+ptk.preview_palette("blue_orange", source="builtin", title="Blue-Orange", ax=axes[1])
+ptk.preview_palette("seq08", source="ctc", title="CTC: Amber Dawn", ax=axes[2])
+plt.show()
+```
+
+## Style presets
+
+```{python}
+ptk.available_styles()
+```
+
+The main presets are:
+
+- `journal`: compact, publication-oriented defaults
+- `presentation`: larger typography and line widths for talks
+- `poster`: large-format figures for posters
+- `notebook`: readable defaults for exploration
+- `report`: a bridge preset that preserves backward compatibility with the previous API
+
+## Layout helpers
+
+The layout layer is designed to reduce repetitive figure assembly code:
+
+- `create_figure_grid(...)` creates grids with science-friendly default sizing
+- `add_panel_labels(...)` adds `A/B/C/...` panel markers
+- `add_shared_legend(...)` builds one figure-level legend from all axes
+- `add_shared_colorbar(...)` creates one shared colorbar
+- `compose_svg_files(...)` combines exported SVG panels into a final annotated figure
+
+## Next steps
+
+- Read the [API reference](api.qmd) for the main function groups.
+- Read the [best practices](best-practices.qmd) page for plotting guidance.
+- Open the [manual](manual.qmd) for a longer tutorial that can also be rendered to PDF.
