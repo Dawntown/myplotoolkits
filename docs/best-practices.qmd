@@ -7,6 +7,14 @@ jupyter: python3
 
 Good scientific visualization is usually a combination of small correct choices rather than one advanced plotting trick.
 
+### 0. Treat this package as the shared plotting contract
+
+`plotoolkits` is a cross-project exchange medium. When a project discovers a
+generic requirement for a palette, font, layout, export rule, or Agent
+workflow, generalize it here with code, tests, and machine-readable guidance.
+Keep data-specific plotting logic and fixed project paths in the owning
+project.
+
 ### 1. Choose colors with a job
 
 - qualitative palettes for categories
@@ -84,3 +92,21 @@ with ptk.context("journal"):
 - shared legends and colorbars to reduce repeated ink
 
 The defaults in `plotoolkits.styles` and `plotoolkits.layouts` are designed to encode those choices directly into the workflow.
+
+### 6. Separate preview from retained output
+
+The shared presets deliberately use a lower `figure.dpi` for notebook previews
+and a higher `savefig.dpi` for external files. Keep notebook outputs compact
+and save retained figures under the current task's relative `figures/`
+directory:
+
+```{python}
+with ptk.context("notebook"):
+    fig, ax = plt.subplots()
+    ax.plot([0, 1], [0, 1])
+    plt.show()
+    fig.savefig("figures/example.pdf")
+```
+
+Use PDF or SVG for line art and editable text. Use high-resolution PNG when
+the figure is raster-heavy.

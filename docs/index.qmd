@@ -13,6 +13,11 @@ jupyter: python3
 - publication-style figure layout and panel composition
 - reusable style presets for journal, presentation, poster, and notebook workflows
 
+The package is also a cross-project exchange medium. Generic plotting
+requirements should be generalized here with implementation, tests, and
+Agent-facing guidance, while project-specific data logic stays in the owning
+project.
+
 ## Why this package
 
 Scientific figures usually fail for ordinary reasons: unclear color choices, inconsistent typography, cramped multi-panel layouts, and too much repeated `rcParams` boilerplate. `plotoolkits` provides one place to solve those issues with reusable helpers.
@@ -84,6 +89,16 @@ The layout layer is designed to reduce repetitive figure assembly code:
 - `add_shared_legend(...)` builds one figure-level legend from all axes
 - `add_shared_colorbar(...)` creates one shared colorbar
 - `compose_svg_files(...)` combines exported SVG panels into a final annotated figure
+
+## Preview and export policy
+
+The presets use a lower `figure.dpi` for compact notebook previews and a higher
+`savefig.dpi` for retained figures. Use the current task's relative
+`figures/` directory for report-ready files. Prefer PDF/SVG for line art and
+editable text, and high-resolution PNG for dense raster plots.
+
+The optional R/ggplot2/Quarto companion is available at
+`r/plotoolkits_style.R`.
 
 ## Next steps
 

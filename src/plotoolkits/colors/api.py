@@ -201,6 +201,19 @@ def palette_to_cycler(
     return cycler(color=get_palette(palette, n=n, reverse=reverse, source=source))
 
 
+def set_mpl_cycle(
+    palette: PaletteInput,
+    n: Optional[int] = None,
+    reverse: bool = False,
+    source: str = "auto",
+) -> None:
+    """Set Matplotlib's default color cycle from a resolved palette."""
+
+    plt.rcParams["axes.prop_cycle"] = palette_to_cycler(
+        palette, n=n, reverse=reverse, source=source
+    )
+
+
 def preview_palette(
     palette: PaletteInput,
     n: Optional[int] = None,

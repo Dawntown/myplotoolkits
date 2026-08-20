@@ -46,9 +46,16 @@
   "svg_compose": {
     "enabled": false
   },
+  "preview": {
+    "format": "png",
+    "dpi": 120,
+    "retain": false
+  },
   "export": {
     "format": "pdf",
     "dpi": 300,
-    "path": "figures/manuscript_figure.pdf"
+    "figures_dir": "figures",
+    "path": "figures/manuscript_figure.pdf",
+    "retain": true
   }
 }

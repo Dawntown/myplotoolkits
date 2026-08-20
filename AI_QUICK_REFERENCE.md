@@ -14,6 +14,11 @@ Full feature set:
 pip install "plotoolkits[viz]"
 ```
 
+This package is a cross-project plotting standards medium. Reusable plotting
+requirements discovered in one project should be generalized here so other
+projects can reuse the same API, palette catalog, export policy, and Agent
+guidance.
+
 ## Import
 
 ```python
@@ -64,6 +69,14 @@ with ptk.context("journal", palette="okabe_ito"):
 
 ```python
 ptk.use("presentation", palette="tableau10")
+```
+
+For Chinese labels, register available font files when needed and apply the
+resolved family to an axis:
+
+```python
+ptk.register_fonts(["path/to/NotoSansSC-Regular.ttf"])
+ptk.apply_font_to_axis(ax)
 ```
 
 ### 3. Get a palette
@@ -169,6 +182,10 @@ palettes:
     best_for: "two-sided comparisons with neutral midpoint"
 ```
 
+Project-integrated palettes include `integrated_journal_6`,
+`integrated_journal_8`, `integrated_presentation_10`, Nature-derived families,
+`nature_all_66`, and `script_china_selected_30`.
+
 ## Suggested agent policy
 
 ```yaml
@@ -199,3 +216,12 @@ agent_defaults:
 - For manuscript heatmaps or signed effects, prefer a diverging palette only when zero or a neutral midpoint is meaningful.
 - For categorical plots, prefer qualitative palettes and avoid interpolating them unless category count exceeds the base palette length.
 - `compose_svg_files(...)` requires `svgutils`.
+- Shared presets use `figure.dpi=120` for compact notebook previews and a
+  higher `savefig.dpi` for retained files. `fig.savefig(path)` inherits the
+  saved DPI unless explicitly overridden.
+- Keep inline plots for inspection. Save retained or report-ready figures to
+  the current task's relative `figures/` directory.
+- Prefer PDF/SVG for line art and text; use high-resolution PNG for dense
+  raster plots such as heatmaps and large scatter plots.
+- The R companion is `r/plotoolkits_style.R`; it provides the same preview and
+  export policy for ggplot2, knitr, and Quarto without requiring an R package.

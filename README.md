@@ -2,6 +2,12 @@
 
 `plotoolkits` is a Python toolkit for scientific visualization built around `matplotlib` and compatible with common `seaborn` workflows.
 
+It is also a cross-project exchange medium for reusable plotting contracts.
+Generic requirements discovered in one project should be generalized here so
+other projects can reuse the same API, palette catalog, export policy, and
+Agent guidance. Project-specific analysis code and fixed output paths remain
+in the owning project.
+
 Version 1 focuses on:
 
 - curated color palettes for scientific plots
@@ -90,6 +96,18 @@ with ptk.context("journal", palette="okabe_ito"):
 - `use(...)`
 - `context(...)`
 - `set(...)` for backward compatibility
+- `register_fonts(...)` and `apply_font_to_axis(...)`
+
+Notebook preview and retained figure policy:
+
+- `figure.dpi` defaults to `120` for compact inline previews.
+- `savefig.dpi` is higher, normally `300` or `450`, for retained figures.
+- Save report-ready figures explicitly under the current task's relative
+  `figures/` directory.
+- Prefer PDF/SVG for line art and editable text, and high-resolution PNG for
+  dense raster plots.
+
+The optional R/ggplot2/Quarto companion is `r/plotoolkits_style.R`.
 
 ## Examples
 
@@ -120,4 +138,3 @@ Render the PDF manual with:
 ```bash
 quarto render docs/manual.qmd --to pdf
 ```
-

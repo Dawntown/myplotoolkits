@@ -24,3 +24,11 @@ def test_palette_listing_contains_builtin_and_ctc():
     df = ptk.list_available_palettes()
     assert "source" in df.columns
     assert {"builtin", "ctc"}.issubset(set(df["source"]))
+
+
+def test_integrated_palettes_are_available_as_builtins():
+    colors = ptk.get_palette("integrated_journal_8")
+    assert len(colors) == 8
+    assert ptk.get_palette("nature_blue_6", n=3) == ["#15274E", "#1B4581", "#2C68A5"]
+    assert len(ptk.get_palette("nature_all_66")) == 66
+    assert len(ptk.get_palette("script_china_selected_30")) == 30

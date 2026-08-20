@@ -4,6 +4,7 @@ from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
+import pytest
 
 import plotoolkits as ptk
 
@@ -23,6 +24,7 @@ def test_add_panel_labels_writes_text():
 
 
 def test_compose_svg_files_creates_output(tmp_path: Path):
+    pytest.importorskip("svgutils")
     svg1 = tmp_path / "a.svg"
     svg2 = tmp_path / "b.svg"
     content = "<svg xmlns='http://www.w3.org/2000/svg' width='100pt' height='80pt'><rect width='100pt' height='80pt' fill='red'/></svg>"

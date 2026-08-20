@@ -11,6 +11,7 @@ from .colors import (
     palette_to_cmap,
     palette_to_cycler,
     preview_palette,
+    set_mpl_cycle,
 )
 from .layouts import (
     add_panel_labels,
@@ -20,6 +21,15 @@ from .layouts import (
     compose_svg_files,
     create_figure_grid,
 )
+from .fonts import (
+    apply_font_to_axis,
+    font_chain,
+    installed_font_names,
+    preferred_font,
+    register_fonts,
+    sync_plotnine_fonts,
+)
+from .palettes import list_palettes
 from .styles import (
     CM,
     MM,
@@ -30,6 +40,7 @@ from .styles import (
     get_style,
     set,
     use,
+    use_style,
 )
 
 __version__ = "0.1.0"
@@ -44,21 +55,30 @@ __all__ = [
     "add_shared_legend",
     "adjust_color",
     "adjust_palette",
+    "apply_font_to_axis",
     "annotate_grid",
     "available_styles",
     "compose_svg_files",
     "context",
     "create_figure_grid",
     "figure_size",
+    "font_chain",
     "find_closest_color",
     "get_palette",
     "get_style",
     "interpolate_colors",
+    "installed_font_names",
     "list_available_palettes",
+    "list_palettes",
     "list_builtin_palettes",
     "palette_to_cmap",
     "palette_to_cycler",
     "preview_palette",
+    "preferred_font",
+    "register_fonts",
     "set",
+    "set_mpl_cycle",
     "use",
+    "use_style",
+    "sync_plotnine_fonts",
 ]

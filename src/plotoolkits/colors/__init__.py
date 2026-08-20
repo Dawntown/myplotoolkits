@@ -11,6 +11,7 @@ from .api import (
     palette_to_cmap,
     palette_to_cycler,
     preview_palette,
+    set_mpl_cycle,
 )
 from .builtin import BUILTIN_PALETTES
 
@@ -26,4 +27,5 @@ __all__ = [
     "palette_to_cmap",
     "palette_to_cycler",
     "preview_palette",
+    "set_mpl_cycle",
 ]

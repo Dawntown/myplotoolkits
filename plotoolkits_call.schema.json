@@ -299,6 +299,26 @@
         }
       ]
     },
+    "preview": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "type": "string",
+          "const": "png",
+          "default": "png"
+        },
+        "dpi": {
+          "type": "integer",
+          "minimum": 1,
+          "default": 120
+        },
+        "retain": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
     "export": {
       "type": "object",
       "additionalProperties": false,
@@ -316,8 +336,17 @@
           "type": "integer",
           "minimum": 72
         },
+        "figures_dir": {
+          "type": "string",
+          "default": "figures",
+          "description": "Task-relative directory for retained figures."
+        },
         "path": {
           "type": "string"
+        },
+        "retain": {
+          "type": "boolean",
+          "default": true
         }
       }
     }

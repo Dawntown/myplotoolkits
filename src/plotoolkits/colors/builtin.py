@@ -1,5 +1,7 @@
 """Curated palettes that are broadly useful in scientific figures."""
 
+from .integrated import INTEGRATED_PALETTES
+
 BUILTIN_PALETTES = {
     "okabe_ito": {
         "display_name": "Okabe-Ito",
@@ -94,3 +96,5 @@ BUILTIN_PALETTES = {
         "description": "Neutral palette for controls and structure.",
     },
 }
+
+BUILTIN_PALETTES.update(INTEGRATED_PALETTES)

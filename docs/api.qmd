@@ -23,6 +23,7 @@ ptk.list_builtin_palettes().head()
 - `palette_to_cycler(...)`: create a property cycler for `axes.prop_cycle`
 - `preview_palette(...)`: plot a palette preview strip
 - `find_closest_color(...)`: retrieve the nearest color in the built-in color dataset
+- `set_mpl_cycle(...)`: apply a palette as Matplotlib's default color cycle
 
 ```{python}
 ptk.get_palette("tol_muted", n=5)
@@ -50,6 +51,10 @@ with ptk.context("presentation"):
 - Use `context(...)` in notebooks and analysis scripts to keep changes local.
 - Use `use(...)` when building a whole batch of figures in one style.
 - Use `figure_size(...)` when you want exact control over the panel geometry.
+- Use `register_fonts(...)` for explicit font files and `apply_font_to_axis(...)`
+  when labels contain Chinese text.
+- `figure.dpi` controls inline preview size; `savefig.dpi` controls the default
+  raster export size.
 
 ## Layouts
 

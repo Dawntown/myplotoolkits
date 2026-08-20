@@ -8,6 +8,9 @@ from typing import Optional
 
 import matplotlib as mpl
 
+from plotoolkits.colors import palette_to_cycler
+from plotoolkits.fonts import font_chain, sync_plotnine_fonts
+
 CM = 1 / 2.54
 MM = CM / 10
 
@@ -20,7 +23,7 @@ _WIDTHS_CM = {
 }
 
 _BASE_STYLE = {
-    "figure.dpi": 150,
+    "figure.dpi": 120,
     "savefig.dpi": 300,
     "figure.constrained_layout.use": True,
     "figure.constrained_layout.h_pad": 2 / 72,
@@ -90,6 +93,7 @@ STYLE_PRESETS = {
         **paper_style,
         "axes.grid": False,
         "figure.figsize": (8.6 * CM, 6.0 * CM),
+        "savefig.dpi": 450,
     },
     "report": {
         **paper_style,
@@ -133,7 +137,7 @@ STYLE_PRESETS = {
         "xtick.major.size": 5,
         "ytick.major.size": 5,
         "axes.grid": True,
-        "savefig.dpi": 220,
+        "savefig.dpi": 300,
     },
     "poster": {
         **_BASE_STYLE,
@@ -234,12 +238,9 @@ def get_style(
             aspect=aspect or 0.7,
         )
         rc["figure.figsize"] = (fig_width, fig_height)
-    try:
-        from plotoolkits.colors import palette_to_cycler
-
-        rc["axes.prop_cycle"] = palette_to_cycler(palette)
-    except Exception:
-        pass
+    rc["font.family"] = ["sans-serif"]
+    rc["font.sans-serif"] = font_chain()
+    rc["axes.prop_cycle"] = palette_to_cycler(palette)
     if overrides:
         rc.update(overrides)
     return rc
@@ -253,6 +254,7 @@ def use(style: str = "journal", **kwargs) -> dict:
     if use_seaborn:
         _maybe_use_seaborn(_normalize_style_name(style))
     mpl.rcParams.update(rc)
+    sync_plotnine_fonts(rc["font.sans-serif"])
     return rc
 
 
@@ -272,6 +274,12 @@ def set(style: str = "report", **kwargs) -> dict:
     return use(style=style, use_seaborn=True, **kwargs)
 
 
+def use_style(style: str = "presentation", **kwargs) -> dict:
+    """Compatibility alias for project helpers that used ``use_style``."""
+
+    return use(style=style, **kwargs)
+
+
 __all__ = [
     "CM",
     "MM",
@@ -283,4 +291,5 @@ __all__ = [
     "paper_style",
     "set",
     "use",
+    "use_style",
 ]

@@ -7,6 +7,13 @@ package:
     minimal: pip install plotoolkits
     full: pip install "plotoolkits[viz]"
 
+governance:
+  role: cross-project exchange medium for reusable plotting tools and standards
+  synchronization:
+    - generalize new reusable plotting requirements discovered in a project
+    - synchronize the generalized contract, implementation, tests, and agent guidance here
+    - keep job-specific data, scripts, manifests, and fixed paths in the project
+
 preferred_usage:
   local_style_scope:
     pattern: 'with ptk.context(style_name, palette=palette_name):'
@@ -60,6 +67,23 @@ styles:
     font_size_pt: 24
     grid: true
 
+resolution_policy:
+  preview:
+    format: png
+    dpi: 120
+    retain: false
+  export:
+    default_format: pdf
+    dpi: 300
+    figures_dir: figures
+    retain: true
+  rules:
+    - figure.dpi must be lower than savefig.dpi
+    - use fig.savefig(path) for retained task figures
+    - keep the figures directory relative to the current task
+    - prefer PDF or SVG for line art and editable text
+    - use high-resolution PNG for dense raster plots
+
 width_aliases:
   single: 8.6 cm
   double: 17.8 cm
@@ -104,6 +128,23 @@ builtin_palettes:
   purple_green:
     type: diverging
     best_for: two-sided comparisons with neutral midpoint
+
+integrated_palettes:
+  integrated_journal_8:
+    type: qualitative
+    best_for: compact multi-series scientific figures
+  integrated_presentation_10:
+    type: qualitative
+    best_for: talks and screen projection
+  integrated_diverging_blue_red_7:
+    type: diverging
+    best_for: signed effects around zero
+  integrated_seq_blue_6:
+    type: sequential
+    best_for: ordered magnitude and heatmaps
+  nature_all_66:
+    type: qualitative
+    best_for: explicit Nature-derived swatch lookup
 
 top_level_calls:
   style:
@@ -187,3 +228,9 @@ common_snippets:
           ncols=2,
           labels=["A", "B", "C", "D"],
       )
+  font_and_preview:
+    code: |
+      ptk.register_fonts(font_paths)
+      with ptk.context("notebook", palette="okabe_ito"):
+          ...
+      fig.savefig(task_figures / "figure_1.pdf")
