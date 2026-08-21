@@ -1,0 +1,173 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "---\n",
+        "title: \"API Guide\"\n",
+        "jupyter: python3\n",
+        "---\n",
+        "\n",
+        "## Colors\n",
+        "\n",
+        "The color API centers on palette lookup and transformation."
+      ],
+      "id": "4eb7c8e8"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "import plotoolkits as ptk\n",
+        "\n",
+        "ptk.list_builtin_palettes().head()"
+      ],
+      "id": "2f425a07",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Main functions\n",
+        "\n",
+        "- `get_palette(...)`: resolve a palette from built-in palettes, the China Traditional Color collection, or a custom list\n",
+        "- `list_available_palettes(...)`: inspect palette metadata\n",
+        "- `interpolate_colors(...)`: resample a palette to a new size\n",
+        "- `adjust_color(...)` and `adjust_palette(...)`: tune lightness, saturation, or alpha\n",
+        "- `palette_to_cmap(...)`: create a Matplotlib colormap\n",
+        "- `palette_to_cycler(...)`: create a property cycler for `axes.prop_cycle`\n",
+        "- `preview_palette(...)`: plot a palette preview strip\n",
+        "- `find_closest_color(...)`: retrieve the nearest color in the built-in color dataset\n",
+        "- `set_mpl_cycle(...)`: apply a palette as Matplotlib's default color cycle"
+      ],
+      "id": "056ccc57"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "ptk.get_palette(\"tol_muted\", n=5)"
+      ],
+      "id": "56ef943d",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "ptk.adjust_palette(\"okabe_ito\", lightness=0.08, saturation=-0.05, n=5)"
+      ],
+      "id": "2c35e0e9",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "## Styles\n",
+        "\n",
+        "The style system returns regular Matplotlib `rcParams` dictionaries and can be applied globally or temporarily."
+      ],
+      "id": "260be1f4"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "ptk.get_style(\"journal\", width=\"double\", nrows=2, ncols=2)"
+      ],
+      "id": "120c4024",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "with ptk.context(\"presentation\"):\n",
+        "    pass"
+      ],
+      "id": "57acaace",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Recommended usage\n",
+        "\n",
+        "- Use `context(...)` in notebooks and analysis scripts to keep changes local.\n",
+        "- Use `use(...)` when building a whole batch of figures in one style.\n",
+        "- Use `figure_size(...)` when you want exact control over the panel geometry.\n",
+        "- Use `register_fonts(...)` for explicit font files and `apply_font_to_axis(...)`\n",
+        "  when labels contain Chinese text.\n",
+        "- `figure.dpi` controls inline preview size; `savefig.dpi` controls the default\n",
+        "  raster export size.\n",
+        "\n",
+        "## Layouts"
+      ],
+      "id": "079f0707"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "import numpy as np\n",
+        "import matplotlib.pyplot as plt\n",
+        "\n",
+        "with ptk.context(\"journal\"):\n",
+        "    fig, axes = ptk.create_figure_grid(nrows=2, ncols=2, width=\"double\")\n",
+        "    axes = np.asarray(axes)\n",
+        "    for idx, ax in enumerate(axes.ravel(), start=1):\n",
+        "        ax.plot([0, 1, 2], [idx, idx + 0.2, idx - 0.2], label=f\"Series {idx}\")\n",
+        "    ptk.add_panel_labels(axes)\n",
+        "    ptk.add_shared_legend(fig, axes, bbox_to_anchor=(0.5, 1.02))\n",
+        "    plt.show()"
+      ],
+      "id": "9b3cb42d",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Main functions\n",
+        "\n",
+        "- `create_figure_grid(...)`\n",
+        "- `add_panel_labels(...)`\n",
+        "- `annotate_grid(...)`\n",
+        "- `add_shared_legend(...)`\n",
+        "- `add_shared_colorbar(...)`\n",
+        "- `compose_svg_files(...)`\n",
+        "\n",
+        "## Compatibility layer\n",
+        "\n",
+        "`plotoolkits` still exposes the original palette and montage modules:\n",
+        "\n",
+        "- `plotoolkits.palettes.ctc_palette(...)`\n",
+        "- `plotoolkits.palettes.mpl_cmap(...)`\n",
+        "- `plotoolkits.images.combine_plots(...)`\n",
+        "- `plotoolkits.styles.set(...)`\n",
+        "\n",
+        "These are preserved so older scripts continue to work while the new high-level API becomes the preferred interface."
+      ],
+      "id": "7c117ced"
+    }
+  ],
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Python 3",
+      "language": "python",
+      "name": "python3"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 5
+}

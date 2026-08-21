@@ -1,0 +1,421 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "---\n",
+        "title: \"plotoolkits Manual\"\n",
+        "author: \"Dawntown\"\n",
+        "date: today\n",
+        "jupyter: python3\n",
+        "format:\n",
+        "  html:\n",
+        "    toc: true\n",
+        "  pdf:\n",
+        "    toc: true\n",
+        "    number-sections: true\n",
+        "---\n",
+        "\n",
+        "## Introduction\n",
+        "\n",
+        "`plotoolkits` is a practical toolkit for scientific plotting. It does not try to replace `matplotlib`; instead it organizes the decisions that make figures publication-ready:\n",
+        "\n",
+        "- palette selection\n",
+        "- palette interpolation and adjustment\n",
+        "- style presets for different communication settings\n",
+        "- layout helpers for multi-panel figures\n",
+        "- SVG-based figure composition\n",
+        "\n",
+        "The package is intentionally small and interoperable. You can use one helper at a time or adopt the full workflow.\n",
+        "\n",
+        "## Installation\n",
+        "\n",
+        "```bash\n",
+        "pip install plotoolkits\n",
+        "```\n",
+        "\n",
+        "For the full visualization and documentation stack:\n",
+        "\n",
+        "```bash\n",
+        "pip install \"plotoolkits[viz,test,docs]\"\n",
+        "```\n",
+        "\n",
+        "## 1. Colors and palettes\n",
+        "\n",
+        "### Built-in palettes\n",
+        "\n",
+        "The package includes curated built-in palettes that are broadly useful in scientific visualization."
+      ],
+      "id": "f6e22782"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "import plotoolkits as ptk\n",
+        "\n",
+        "ptk.list_builtin_palettes()"
+      ],
+      "id": "04d9d585",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "import matplotlib.pyplot as plt\n",
+        "\n",
+        "fig, axes = plt.subplots(4, 1, figsize=(8, 4.5), constrained_layout=True)\n",
+        "for ax, palette_name in zip(\n",
+        "    axes,\n",
+        "    [\"okabe_ito\", \"tol_muted\", \"viridis5\", \"blue_orange\"],\n",
+        "):\n",
+        "    ptk.preview_palette(palette_name, source=\"builtin\", title=palette_name, ax=ax)\n",
+        "plt.show()"
+      ],
+      "id": "3944975e",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### China Traditional Color palettes\n",
+        "\n",
+        "The existing palette dataset is preserved and remains accessible through the same package."
+      ],
+      "id": "c4524456"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "ctc_info = ptk.list_available_palettes()\n",
+        "ctc_info[ctc_info[\"source\"] == \"ctc\"].head()"
+      ],
+      "id": "cdceed59",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "fig, axes = plt.subplots(2, 1, figsize=(8, 2.6), constrained_layout=True)\n",
+        "ptk.preview_palette(\"seq08\", source=\"ctc\", title=\"CTC seq08\", ax=axes[0])\n",
+        "ptk.preview_palette(\"seq03\", source=\"ctc\", title=\"CTC seq03\", ax=axes[1])\n",
+        "plt.show()"
+      ],
+      "id": "9663ceab",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Color interpolation\n",
+        "\n",
+        "Interpolation is useful when your base palette is shorter than the number of values that need encoding."
+      ],
+      "id": "129a2d8a"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "base = [\"#3B4CC0\", \"#F7F7F7\", \"#B40426\"]\n",
+        "ptk.interpolate_colors(base, n=7)"
+      ],
+      "id": "c25786c9",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Color adjustment\n",
+        "\n",
+        "For figure refinements, it is often enough to lighten or slightly desaturate a palette instead of replacing it."
+      ],
+      "id": "954d142a"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "original = ptk.get_palette(\"okabe_ito\", n=5)\n",
+        "adjusted = ptk.adjust_palette(\"okabe_ito\", n=5, lightness=0.06, saturation=-0.08)\n",
+        "\n",
+        "fig, axes = plt.subplots(2, 1, figsize=(8, 2.4), constrained_layout=True)\n",
+        "ptk.preview_palette(original, title=\"Original\", ax=axes[0])\n",
+        "ptk.preview_palette(adjusted, title=\"Adjusted\", ax=axes[1])\n",
+        "plt.show()"
+      ],
+      "id": "65581f85",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Matplotlib integration"
+      ],
+      "id": "6dcd78f8"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "x = np.linspace(0, 4 * np.pi, 300)\n",
+        "cmap = ptk.palette_to_cmap(\"blue_orange\")\n",
+        "cycler = ptk.palette_to_cycler(\"okabe_ito\", n=4)\n",
+        "\n",
+        "with ptk.context(\"journal\"):\n",
+        "    fig, axes = plt.subplots(1, 2, figsize=(8.4, 3.2), constrained_layout=True)\n",
+        "    axes[0].set_prop_cycle(cycler)\n",
+        "    for shift in [0.0, 0.5, 1.0, 1.5]:\n",
+        "        axes[0].plot(x, np.sin(x + shift), label=f\"shift={shift}\")\n",
+        "    axes[0].legend()\n",
+        "\n",
+        "    image = axes[1].imshow(np.outer(np.sin(x[:80]), np.cos(x[:80])), cmap=cmap, aspect=\"auto\")\n",
+        "    fig.colorbar(image, ax=axes[1], shrink=0.8)\n",
+        "    plt.show()"
+      ],
+      "id": "7c1c46b9",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "## 2. Style presets\n",
+        "\n",
+        "The style layer standardizes typography, line widths, spacing, export defaults, and default color cycling."
+      ],
+      "id": "c227df05"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "ptk.available_styles()"
+      ],
+      "id": "e2f04795",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Journal vs presentation vs poster"
+      ],
+      "id": "1567a76b"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "x = np.linspace(0, 2 * np.pi, 200)\n",
+        "\n",
+        "for style_name in [\"journal\", \"presentation\", \"poster\"]:\n",
+        "    with ptk.context(style_name):\n",
+        "        fig, ax = plt.subplots()\n",
+        "        ax.plot(x, np.sin(x), label=\"signal\")\n",
+        "        ax.plot(x, np.cos(x), label=\"reference\")\n",
+        "        ax.set_title(f\"{style_name.title()} preset\")\n",
+        "        ax.set_xlabel(\"Angle\")\n",
+        "        ax.set_ylabel(\"Response\")\n",
+        "        ax.legend()\n",
+        "        plt.show()"
+      ],
+      "id": "ab4c8bad",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Figure sizing\n",
+        "\n",
+        "Use `figure_size(...)` when you want repeatable panel geometry."
+      ],
+      "id": "9251a68f"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "ptk.figure_size(\"single\", nrows=2, ncols=2)"
+      ],
+      "id": "d1a426ce",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "ptk.figure_size(\"double\", nrows=1, ncols=3, aspect=0.5)"
+      ],
+      "id": "031270a2",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "## 3. Layouts and multi-panel composition\n",
+        "\n",
+        "The layout API reduces manual grid bookkeeping for scientific figures.\n",
+        "\n",
+        "### Multi-panel layout with labels"
+      ],
+      "id": "44853f35"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "rng = np.random.default_rng(42)\n",
+        "\n",
+        "with ptk.context(\"journal\"):\n",
+        "    fig, axes = ptk.create_figure_grid(nrows=2, ncols=2, width=\"double\")\n",
+        "    axes = np.asarray(axes)\n",
+        "\n",
+        "    axes[0, 0].plot(np.linspace(0, 1, 30), np.linspace(0, 1, 30), label=\"trend\")\n",
+        "    axes[0, 1].scatter(rng.normal(size=80), rng.normal(size=80), s=14, label=\"samples\")\n",
+        "    heat = axes[1, 0].imshow(rng.normal(size=(15, 20)), cmap=ptk.palette_to_cmap(\"blue_orange\"))\n",
+        "    axes[1, 1].bar([\"A\", \"B\", \"C\"], [3.2, 1.8, 2.5], color=ptk.get_palette(\"tableau10\", n=3))\n",
+        "\n",
+        "    ptk.add_panel_labels(axes)\n",
+        "    ptk.annotate_grid(axes, row_labels=[\"Raw\", \"Summary\"], col_labels=[\"Signals\", \"Aggregates\"])\n",
+        "    ptk.add_shared_legend(fig, axes, bbox_to_anchor=(0.5, 1.03))\n",
+        "    ptk.add_shared_colorbar(fig, heat, axes[1, 0], label=\"Intensity\")\n",
+        "    plt.show()"
+      ],
+      "id": "bb5d7fc7",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### SVG figure montage\n",
+        "\n",
+        "If you export panels from different scripts, `compose_svg_files(...)` can assemble the final figure.\n",
+        "\n",
+        "```python\n",
+        "from plotoolkits import compose_svg_files\n",
+        "\n",
+        "compose_svg_files(\n",
+        "    [\"panel_a.svg\", \"panel_b.svg\", \"panel_c.svg\", \"panel_d.svg\"],\n",
+        "    \"final_figure.svg\",\n",
+        "    ncols=2,\n",
+        "    labels=[\"A\", \"B\", \"C\", \"D\"],\n",
+        ")\n",
+        "```\n",
+        "\n",
+        "## 4. Best practices in scientific visualization\n",
+        "\n",
+        "### Match the palette to the data type\n",
+        "\n",
+        "- categories: qualitative palettes such as `okabe_ito`\n",
+        "- monotonic magnitude: sequential palettes such as `viridis5`\n",
+        "- signed effects around zero: diverging palettes such as `blue_orange`\n",
+        "\n",
+        "### Use one visual hierarchy\n",
+        "\n",
+        "- panel labels should be prominent\n",
+        "- axes labels should be readable but not oversized\n",
+        "- legends should not dominate the plot\n",
+        "- grid lines should guide reading without attracting attention\n",
+        "\n",
+        "### Prefer direct uncertainty communication"
+      ],
+      "id": "626ef325"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "rng = np.random.default_rng(7)\n",
+        "y = rng.uniform(2.0, 7.0, size=6)\n",
+        "err = rng.uniform(0.2, 0.7, size=6)\n",
+        "\n",
+        "with ptk.context(\"journal\"):\n",
+        "    fig, ax = plt.subplots()\n",
+        "    ax.bar(range(6), y, yerr=err, capsize=2, color=ptk.get_palette(\"okabe_ito\", n=6))\n",
+        "    ax.set_xlabel(\"Condition\")\n",
+        "    ax.set_ylabel(\"Response\")\n",
+        "    ax.set_title(\"Show uncertainty directly\")\n",
+        "    plt.show()"
+      ],
+      "id": "4d9a4ecb",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Keep export predictable\n",
+        "\n",
+        "The default presets already encourage:\n",
+        "\n",
+        "- vector export for line art\n",
+        "- embedded editable fonts in PDF/SVG\n",
+        "- compact but readable spacing\n",
+        "- clean axes without unnecessary spines\n",
+        "\n",
+        "## 5. Suggested workflow\n",
+        "\n",
+        "1. Pick a style preset for the communication target.\n",
+        "2. Choose a palette that matches the data structure.\n",
+        "3. Build the figure grid with `create_figure_grid(...)`.\n",
+        "4. Add panel labels, a shared legend, and shared colorbars where needed.\n",
+        "5. Export panels or combine them with `compose_svg_files(...)`.\n",
+        "6. Reuse the same style and palette settings across the whole figure set.\n",
+        "\n",
+        "## 6. Example scripts shipped with the package\n",
+        "\n",
+        "The repository includes ready-to-run scripts in `examples/`:\n",
+        "\n",
+        "- `palettes_demo.py`\n",
+        "- `styles_demo.py`\n",
+        "- `layouts_demo.py`\n",
+        "- `best_practices_demo.py`\n",
+        "\n",
+        "These provide a compact starting point for your own figure pipeline.\n",
+        "\n",
+        "## Closing notes\n",
+        "\n",
+        "`plotoolkits` v1 is designed as a practical foundation. The most effective use is to adopt the style and layout helpers early in a project so the full figure set evolves consistently from the beginning."
+      ],
+      "id": "c78e20a1"
+    }
+  ],
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Python 3",
+      "language": "python",
+      "name": "python3"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 5
+}

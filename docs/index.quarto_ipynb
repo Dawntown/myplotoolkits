@@ -1,0 +1,169 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "---\n",
+        "title: \"plotoolkits v1\"\n",
+        "subtitle: \"Scientific visualization helpers for colors, layouts, and styles\"\n",
+        "jupyter: python3\n",
+        "---\n",
+        "\n",
+        "## Overview\n",
+        "\n",
+        "`plotoolkits` is a lightweight Python toolkit for scientific visualization with `matplotlib` at the center and `seaborn`-friendly defaults around it. Version 1 focuses on four practical layers:\n",
+        "\n",
+        "- color and palette selection\n",
+        "- palette adjustment and interpolation\n",
+        "- publication-style figure layout and panel composition\n",
+        "- reusable style presets for journal, presentation, poster, and notebook workflows\n",
+        "\n",
+        "The package is also a cross-project exchange medium. Generic plotting\n",
+        "requirements should be generalized here with implementation, tests, and\n",
+        "Agent-facing guidance, while project-specific data logic stays in the owning\n",
+        "project.\n",
+        "\n",
+        "## Why this package\n",
+        "\n",
+        "Scientific figures usually fail for ordinary reasons: unclear color choices, inconsistent typography, cramped multi-panel layouts, and too much repeated `rcParams` boilerplate. `plotoolkits` provides one place to solve those issues with reusable helpers.\n",
+        "\n",
+        "## Quick start"
+      ],
+      "id": "6eadf9b7"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "import numpy as np\n",
+        "import matplotlib.pyplot as plt\n",
+        "\n",
+        "import plotoolkits as ptk"
+      ],
+      "id": "63346647",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "with ptk.context(\"journal\", palette=\"okabe_ito\"):\n",
+        "    x = np.linspace(0, 2 * np.pi, 300)\n",
+        "    fig, axes = ptk.create_figure_grid(nrows=1, ncols=2, width=\"double\")\n",
+        "    axes = np.asarray(axes).ravel()\n",
+        "\n",
+        "    axes[0].plot(x, np.sin(x), label=\"sin(x)\")\n",
+        "    axes[0].plot(x, np.cos(x), label=\"cos(x)\")\n",
+        "    axes[0].set_xlabel(\"Angle\")\n",
+        "    axes[0].set_ylabel(\"Value\")\n",
+        "    axes[0].legend()\n",
+        "\n",
+        "    image = axes[1].imshow(\n",
+        "        np.outer(np.sin(x[:60]), np.cos(x[:60])),\n",
+        "        cmap=ptk.palette_to_cmap(\"blue_orange\"),\n",
+        "        aspect=\"auto\",\n",
+        "    )\n",
+        "    axes[1].set_xlabel(\"X\")\n",
+        "    axes[1].set_ylabel(\"Y\")\n",
+        "\n",
+        "    ptk.add_panel_labels(axes, labels=[\"A\", \"B\"])\n",
+        "    ptk.add_shared_colorbar(fig, image, axes[1], label=\"Intensity\")\n",
+        "    plt.show()"
+      ],
+      "id": "4d0a4fdd",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "## Palette preview"
+      ],
+      "id": "a21700d2"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "fig, axes = plt.subplots(3, 1, figsize=(8, 3.5), constrained_layout=True)\n",
+        "ptk.preview_palette(\"okabe_ito\", source=\"builtin\", title=\"Okabe-Ito\", ax=axes[0])\n",
+        "ptk.preview_palette(\"blue_orange\", source=\"builtin\", title=\"Blue-Orange\", ax=axes[1])\n",
+        "ptk.preview_palette(\"seq08\", source=\"ctc\", title=\"CTC: Amber Dawn\", ax=axes[2])\n",
+        "plt.show()"
+      ],
+      "id": "434b384e",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "## Style presets"
+      ],
+      "id": "bb8b416e"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "ptk.available_styles()"
+      ],
+      "id": "c8c3abfd",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "The main presets are:\n",
+        "\n",
+        "- `journal`: compact, publication-oriented defaults\n",
+        "- `presentation`: larger typography and line widths for talks\n",
+        "- `poster`: large-format figures for posters\n",
+        "- `notebook`: readable defaults for exploration\n",
+        "- `report`: a bridge preset that preserves backward compatibility with the previous API\n",
+        "\n",
+        "## Layout helpers\n",
+        "\n",
+        "The layout layer is designed to reduce repetitive figure assembly code:\n",
+        "\n",
+        "- `create_figure_grid(...)` creates grids with science-friendly default sizing\n",
+        "- `add_panel_labels(...)` adds `A/B/C/...` panel markers\n",
+        "- `add_shared_legend(...)` builds one figure-level legend from all axes\n",
+        "- `add_shared_colorbar(...)` creates one shared colorbar\n",
+        "- `compose_svg_files(...)` combines exported SVG panels into a final annotated figure\n",
+        "\n",
+        "## Preview and export policy\n",
+        "\n",
+        "The presets use a lower `figure.dpi` for compact notebook previews and a higher\n",
+        "`savefig.dpi` for retained figures. Use the current task's relative\n",
+        "`figures/` directory for report-ready files. Prefer PDF/SVG for line art and\n",
+        "editable text, and high-resolution PNG for dense raster plots.\n",
+        "\n",
+        "The optional R/ggplot2/Quarto companion is available at\n",
+        "`r/plotoolkits_style.R`.\n",
+        "\n",
+        "## Next steps\n",
+        "\n",
+        "- Read the [API reference](api.qmd) for the main function groups.\n",
+        "- Read the [best practices](best-practices.qmd) page for plotting guidance.\n",
+        "- Open the [manual](manual.qmd) for a longer tutorial that can also be rendered to PDF."
+      ],
+      "id": "4719211c"
+    }
+  ],
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Python 3",
+      "language": "python",
+      "name": "python3"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 5
+}

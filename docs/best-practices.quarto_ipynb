@@ -1,0 +1,192 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "---\n",
+        "title: \"Best Practices\"\n",
+        "jupyter: python3\n",
+        "---\n",
+        "\n",
+        "## Principles\n",
+        "\n",
+        "Good scientific visualization is usually a combination of small correct choices rather than one advanced plotting trick.\n",
+        "\n",
+        "### 0. Treat this package as the shared plotting contract\n",
+        "\n",
+        "`plotoolkits` is a cross-project exchange medium. When a project discovers a\n",
+        "generic requirement for a palette, font, layout, export rule, or Agent\n",
+        "workflow, generalize it here with code, tests, and machine-readable guidance.\n",
+        "Keep data-specific plotting logic and fixed project paths in the owning\n",
+        "project.\n",
+        "\n",
+        "### 1. Choose colors with a job\n",
+        "\n",
+        "- qualitative palettes for categories\n",
+        "- sequential palettes for ordered magnitude\n",
+        "- diverging palettes for signed effects around a meaningful center"
+      ],
+      "id": "c41c2c6b"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "import matplotlib.pyplot as plt\n",
+        "import plotoolkits as ptk\n",
+        "\n",
+        "fig, axes = plt.subplots(3, 1, figsize=(8, 3.5), constrained_layout=True)\n",
+        "ptk.preview_palette(\"okabe_ito\", source=\"builtin\", title=\"Qualitative\", ax=axes[0])\n",
+        "ptk.preview_palette(\"viridis5\", source=\"builtin\", title=\"Sequential\", ax=axes[1])\n",
+        "ptk.preview_palette(\"blue_orange\", source=\"builtin\", title=\"Diverging\", ax=axes[2])\n",
+        "plt.show()"
+      ],
+      "id": "77831d67",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### 2. Use style presets consistently"
+      ],
+      "id": "57d0952c"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "x = np.linspace(0, 10, 200)\n",
+        "\n",
+        "for style_name in [\"journal\", \"presentation\", \"poster\"]:\n",
+        "    with ptk.context(style_name):\n",
+        "        fig, ax = plt.subplots()\n",
+        "        ax.plot(x, np.sin(x), label=\"signal\")\n",
+        "        ax.plot(x, np.cos(x / 2), label=\"trend\")\n",
+        "        ax.set_title(style_name.title())\n",
+        "        ax.legend()\n",
+        "        plt.show()"
+      ],
+      "id": "188c04ba",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### 3. Prefer aligned multi-panel figures"
+      ],
+      "id": "6f838818"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "with ptk.context(\"journal\"):\n",
+        "    fig, axes = ptk.create_figure_grid(nrows=2, ncols=2, width=\"double\")\n",
+        "    for idx, ax in enumerate(np.asarray(axes).ravel(), start=1):\n",
+        "        ax.plot(np.linspace(0, 1, 10), np.linspace(idx, idx + 1, 10))\n",
+        "        ax.set_xlabel(\"X\")\n",
+        "        ax.set_ylabel(\"Y\")\n",
+        "    ptk.add_panel_labels(axes)\n",
+        "    ptk.annotate_grid(axes, row_labels=[\"Experiment 1\", \"Experiment 2\"], col_labels=[\"Control\", \"Treatment\"])\n",
+        "    plt.show()"
+      ],
+      "id": "72862bd9",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### 4. Reduce chart junk\n",
+        "\n",
+        "- remove unnecessary top and right spines\n",
+        "- keep grid lines light\n",
+        "- show uncertainty directly when possible\n",
+        "- annotate only what the reader truly needs"
+      ],
+      "id": "e294c83a"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "rng = np.random.default_rng(10)\n",
+        "y = rng.uniform(1.5, 6.0, size=6)\n",
+        "err = rng.uniform(0.2, 0.6, size=6)\n",
+        "\n",
+        "with ptk.context(\"journal\"):\n",
+        "    fig, ax = plt.subplots()\n",
+        "    ax.bar(range(len(y)), y, yerr=err, color=ptk.get_palette(\"okabe_ito\", n=len(y)), capsize=2)\n",
+        "    ax.set_xlabel(\"Condition\")\n",
+        "    ax.set_ylabel(\"Measurement\")\n",
+        "    ax.set_title(\"Uncertainty shown directly\")\n",
+        "    plt.show()"
+      ],
+      "id": "c03cf6f6",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### 5. Design for export\n",
+        "\n",
+        "- vector first for line art and text\n",
+        "- embedded editable fonts for PDF/SVG when possible\n",
+        "- consistent figure width for single-column and double-column layouts\n",
+        "- shared legends and colorbars to reduce repeated ink\n",
+        "\n",
+        "The defaults in `plotoolkits.styles` and `plotoolkits.layouts` are designed to encode those choices directly into the workflow.\n",
+        "\n",
+        "### 6. Separate preview from retained output\n",
+        "\n",
+        "The shared presets deliberately use a lower `figure.dpi` for notebook previews\n",
+        "and a higher `savefig.dpi` for external files. Keep notebook outputs compact\n",
+        "and save retained figures under the current task's relative `figures/`\n",
+        "directory:"
+      ],
+      "id": "c79b58f3"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "with ptk.context(\"notebook\"):\n",
+        "    fig, ax = plt.subplots()\n",
+        "    ax.plot([0, 1], [0, 1])\n",
+        "    plt.show()\n",
+        "    fig.savefig(\"figures/example.pdf\")"
+      ],
+      "id": "e8530d56",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "Use PDF or SVG for line art and editable text. Use high-resolution PNG when\n",
+        "the figure is raster-heavy."
+      ],
+      "id": "96d3f184"
+    }
+  ],
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Python 3",
+      "language": "python",
+      "name": "python3"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 5
+}
