@@ -21,6 +21,7 @@ from .layouts import (
     compose_svg_files,
     create_figure_grid,
 )
+from .images import DEFAULT_PREVIEW_MAX_PIXELS, resize_raster_preview
 from .fonts import (
     apply_font_to_axis,
     font_chain,
@@ -61,6 +62,7 @@ __all__ = [
     "compose_svg_files",
     "context",
     "create_figure_grid",
+    "DEFAULT_PREVIEW_MAX_PIXELS",
     "figure_size",
     "font_chain",
     "find_closest_color",
@@ -76,6 +78,7 @@ __all__ = [
     "preview_palette",
     "preferred_font",
     "register_fonts",
+    "resize_raster_preview",
     "set",
     "set_mpl_cycle",
     "use",
