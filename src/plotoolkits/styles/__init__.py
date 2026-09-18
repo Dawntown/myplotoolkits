@@ -18,6 +18,7 @@ _WIDTHS_CM = {
     "single": 8.6,
     "double": 17.8,
     "journal": 17.8,
+    "conference": 8.6,
     "presentation": 24.0,
     "poster": 32.0,
 }
@@ -89,6 +90,26 @@ paper_style = {
 }
 
 STYLE_PRESETS = {
+    "conference": {
+        **paper_style,
+        "figure.figsize": (8.6 * CM, 6.0 * CM),
+        "font.size": 10,
+        "axes.titlesize": 10,
+        "axes.labelsize": 10,
+        "figure.titlesize": 10,
+        "xtick.labelsize": 9,
+        "ytick.labelsize": 9,
+        "legend.fontsize": 9,
+        "lines.linewidth": 1.1,
+        "lines.markersize": 4,
+        "axes.linewidth": 0.7,
+        "xtick.major.width": 0.7,
+        "ytick.major.width": 0.7,
+        "xtick.minor.width": 0.7,
+        "ytick.minor.width": 0.7,
+        "axes.grid": False,
+        "savefig.dpi": 450,
+    },
     "journal": {
         **paper_style,
         "axes.grid": False,
@@ -202,6 +223,7 @@ def _normalize_style_name(style: str) -> str:
 
 def _maybe_use_seaborn(style: str):
     seaborn_style = {
+        "conference": "ticks",
         "journal": "ticks",
         "report": "whitegrid",
         "notebook": "whitegrid",

@@ -32,6 +32,14 @@ styles:
     width_hint: single
     font_size_pt: 8
     grid: false
+  conference:
+    use_for:
+      - conference paper figure (not slides)
+    width_hint: custom (numeric inches from venue template)
+    font_size_pt: 10
+    tick_and_legend_size_pt: 9
+    grid: false
+    save_dpi: 450
   report:
     use_for:
       - internal report
@@ -88,6 +96,7 @@ width_aliases:
   single: 8.6 cm
   double: 17.8 cm
   journal: 17.8 cm
+  conference: 8.6 cm (fallback; override with actual venue width)
   presentation: 24.0 cm
   poster: 32.0 cm
 

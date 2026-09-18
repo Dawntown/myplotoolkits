@@ -5,12 +5,13 @@ import struct
 
 import matplotlib as mpl
 import matplotlib.pyplot as plt
+import pytest
 
 import plotoolkits as ptk
 
 
 def test_available_styles_contains_expected_presets():
-    assert {"journal", "notebook", "poster", "presentation", "report"}.issubset(set(ptk.available_styles()))
+    assert {"conference", "journal", "notebook", "poster", "presentation", "report"}.issubset(set(ptk.available_styles()))
 
 
 def test_get_style_uses_palette_cycle():
@@ -49,3 +50,52 @@ def test_use_style_compatibility_alias():
     rc = ptk.use_style("presentation")
     assert rc["figure.dpi"] == 120
     assert rc["savefig.dpi"] == 300
+
+
+def test_conference_context_preserves_palette_overrides_and_restores_settings():
+    original = mpl.rcParams.copy()
+    with ptk.context("conference", palette="tol_bright", overrides={"axes.labelsize": 11}):
+        assert mpl.rcParams["axes.prop_cycle"].by_key()["color"] == ptk.get_palette("tol_bright")
+        assert mpl.rcParams["axes.labelsize"] == 11
+        assert mpl.rcParams["font.size"] == 10
+        assert mpl.rcParams["xtick.labelsize"] == 9
+        assert mpl.rcParams["lines.linewidth"] == 1.1
+        assert not mpl.rcParams["axes.grid"]
+    for key in ("axes.prop_cycle", "axes.labelsize", "font.size", "lines.linewidth", "axes.grid"):
+        assert mpl.rcParams[key] == original[key]
+
+
+def test_conference_geometry_uses_final_width_in_inches():
+    assert ptk.get_style("conference")["figure.figsize"] == pytest.approx((8.6 / 2.54, 6 / 2.54))
+    assert ptk.get_style("conference", aspect=0.5)["figure.figsize"] == pytest.approx((8.6 / 2.54, 4.3 / 2.54))
+    assert ptk.get_style("conference", width=5.5, nrows=2, ncols=2, aspect=0.5)["figure.figsize"] == (5.5, 2.75)
+
+
+def test_conference_seaborn_theme_keeps_preset_authority(monkeypatch):
+    sns = pytest.importorskip("seaborn")
+    calls = []
+    monkeypatch.setattr(sns, "set_theme", lambda **kwargs: calls.append(kwargs))
+    with mpl.rc_context():
+        ptk.use("conference", use_seaborn=True)
+        assert calls == [{"style": "ticks"}]
+        assert mpl.rcParams["axes.linewidth"] == 0.7
+        assert not mpl.rcParams["axes.grid"]
+
+
+def test_conference_exports_pdf_and_png_at_requested_geometry():
+    with ptk.context("conference", width=2, aspect=0.5, overrides={"savefig.bbox": None}):
+        figure, ax = plt.subplots()
+        try:
+            ax.plot([0, 1], [0, 1], label="Result")
+            for extension in ("pdf", "png"):
+                output = BytesIO()
+                figure.savefig(output, format=extension)
+                content = output.getvalue()
+                if extension == "pdf":
+                    assert content.startswith(b"%PDF-")
+                    assert b"/MediaBox [ 0 0 144 72 ]" in content
+                    assert b"/FontFile2" in content
+                else:
+                    assert struct.unpack(">II", content[16:24]) == (900, 450)
+        finally:
+            plt.close(figure)

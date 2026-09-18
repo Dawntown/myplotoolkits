@@ -13,7 +13,7 @@ Version 1 focuses on:
 - curated color palettes for scientific plots
 - palette interpolation and color adjustment
 - multi-panel figure layout helpers
-- journal, presentation, poster, and notebook style presets
+- journal, conference, report, presentation, poster, and notebook style presets
 - SVG montage composition for final figure assembly
 
 ## Installation
@@ -66,6 +66,36 @@ with ptk.context("journal", palette="okabe_ito"):
     ptk.add_shared_colorbar(fig, image, axes[1], label="Intensity")
     plt.show()
 ```
+
+## Conference paper figures
+
+`conference` is a toolkit preset for paper figures, separate from the `presentation`
+slide preset. It uses 10 pt labels/titles, 9 pt ticks/legends, 1.1 pt data lines,
+and no grid. It inherits the toolkit font configuration and accepts the project's
+chosen palette; it is not a universal venue specification.
+
+```python
+# width is in inches; obtain it from the target paper template.
+with ptk.context("conference", width=5.5, aspect=0.45, palette="okabe_ito"):
+    fig, ax = plt.subplots()
+    ax.plot([0, 1, 2], [0.2, 0.6, 0.9], marker="o")
+    ax.set(xlabel="Iteration", ylabel="Score")
+    fig.savefig("conference.pdf", bbox_inches=None)
+```
+
+The values above are illustrative. Render at the intended physical width and
+height; resizing in LaTeX also resizes text and strokes. Use `bbox_inches=None`
+when the canvas must keep its exact dimensions. Prefer vector PDF for data plots;
+the 450 dpi export setting applies to raster output/layers. Panel counts belong
+to the project layout brief, not the style preset. For R, use
+`use_plotoolkits_style("conference", showtext = FALSE)` with `cairo_pdf` when
+embedded, searchable font text is required; set `ggsave` dimensions explicitly.
+
+## References
+
+- [ICML 2026 author instructions](https://icml.cc/Conferences/2026/AuthorInstructions)
+- [CVPR 2026 author guidelines](https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines)
+- [ACL formatting guidance](https://acl-org.github.io/ACLPUB/formatting.html)
 
 ## Main API
 

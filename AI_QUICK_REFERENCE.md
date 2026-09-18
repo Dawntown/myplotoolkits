@@ -34,6 +34,11 @@ styles:
     default_size_in: [3.39, 2.36]
     font_size_pt: 8
     grid: false
+  conference:
+    use_for: "conference paper figures; use actual venue width in inches"
+    font_size_pt: 10
+    tick_and_legend_size_pt: 9
+    grid: false
   report:
     use_for: "internal reports, notebooks exported to PDF"
     default_size_in: [7.09, 4.72]

@@ -24,16 +24,18 @@ register_plotoolkits_fonts <- function(font_paths = character(), quiet = FALSE) 
 }
 
 use_plotoolkits_style <- function(
-    style = c("journal", "report", "notebook", "presentation", "poster"),
+    style = c("journal", "conference", "report", "notebook", "presentation", "poster"),
     font_size = NULL,
     preview_dpi = 120,
-    save_dpi = 300,
+    save_dpi = NULL,
     font_paths = character(),
     showtext = TRUE
 ) {
   style <- match.arg(style)
+  save_dpi <- save_dpi %||% if (style == "conference") 450 else 300
   defaults <- list(
     journal = list(size = 8, grid = FALSE),
+    conference = list(size = 10, grid = FALSE),
     report = list(size = 10, grid = TRUE),
     notebook = list(size = 10, grid = TRUE),
     presentation = list(size = 18, grid = TRUE),
@@ -63,7 +65,7 @@ use_plotoolkits_style <- function(
     ggplot2::theme_set(
       ggplot2::theme_minimal(base_family = family, base_size = font_size) +
         ggplot2::theme(
-          plot.title = ggplot2::element_text(size = font_size + 1),
+          plot.title = ggplot2::element_text(size = font_size + if (style == "conference") 0 else 1),
           axis.title = ggplot2::element_text(size = font_size),
           axis.text = ggplot2::element_text(size = max(font_size - 1, 1)),
           legend.title = ggplot2::element_text(size = font_size),

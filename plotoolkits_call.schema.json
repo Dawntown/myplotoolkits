@@ -27,6 +27,7 @@
           "type": "string",
           "enum": [
             "journal",
+            "conference",
             "report",
             "notebook",
             "presentation",
@@ -49,6 +50,7 @@
                 "single",
                 "double",
                 "journal",
+                "conference",
                 "presentation",
                 "poster"
               ]
