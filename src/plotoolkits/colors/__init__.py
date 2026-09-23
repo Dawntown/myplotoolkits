@@ -14,8 +14,22 @@ from .api import (
     set_mpl_cycle,
 )
 from .builtin import BUILTIN_PALETTES
+from .families import (
+    FAMILY_REGISTRY,
+    SCIENCE_PALETTES,
+    JOURNAL_PALETTES,
+    CHINA_PALETTES,
+    STANDARDS_REGISTRY,
+    list_families,
+    list_standards,
+    get_family,
+    get_standard_metadata,
+    get_palette_from_family,
+    all_palettes_flat,
+)
 
 __all__ = [
+    # Existing API (backward compat)
     "BUILTIN_PALETTES",
     "adjust_color",
     "adjust_palette",
@@ -28,4 +42,16 @@ __all__ = [
     "palette_to_cycler",
     "preview_palette",
     "set_mpl_cycle",
+    # New family API
+    "FAMILY_REGISTRY",
+    "SCIENCE_PALETTES",
+    "JOURNAL_PALETTES",
+    "CHINA_PALETTES",
+    "STANDARDS_REGISTRY",
+    "list_families",
+    "list_standards",
+    "get_family",
+    "get_standard_metadata",
+    "get_palette_from_family",
+    "all_palettes_flat",
 ]

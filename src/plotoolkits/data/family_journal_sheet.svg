@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="860" viewBox="0 0 980 860" style="background:#FAFAFA">
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }</style>
+<text x="20" y="50" font-size="24" fill="#1A1A1A" font-weight="700" text-anchor="start">Journal Family Palettes</text>
+<text x="20" y="75" font-size="12" fill="#666666" font-weight="400" text-anchor="start">Publisher brand colors and user-collected journal figure palettes. Add new journal palettes here.</text>
+<text x="20" y="145" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start">Nature Portfolio Brand</text>
+<text x="20" y="162" font-size="9" fill="#999999" font-weight="400" text-anchor="start">nature_brand · qualitative</text>
+<rect x="240" y="125" width="60" height="50" fill="#1169AE" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="300" y="125" width="60" height="50" fill="#9DE5FF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="360" y="125" width="60" height="50" fill="#01324B" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="20" y="205" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start">Nature Neutral</text>
+<text x="20" y="222" font-size="9" fill="#999999" font-weight="400" text-anchor="start">nature_neutral · sequential</text>
+<rect x="240" y="185" width="60" height="50" fill="#585443" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="300" y="185" width="60" height="50" fill="#7C785F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="360" y="185" width="60" height="50" fill="#9D997E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="185" width="60" height="50" fill="#BEBA9F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="480" y="185" width="60" height="50" fill="#DFDBC9" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="540" y="185" width="60" height="50" fill="#F7F4ED" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="20" y="265" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start">Nature Red</text>
+<text x="20" y="282" font-size="9" fill="#999999" font-weight="400" text-anchor="start">nature_red · sequential</text>
+<rect x="240" y="245" width="60" height="50" fill="#611F19" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="300" y="245" width="60" height="50" fill="#862E27" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="360" y="245" width="60" height="50" fill="#B4433E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="245" width="60" height="50" fill="#CA655F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="480" y="245" width="60" height="50" fill="#DF9E9F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="540" y="245" width="60" height="50" fill="#F1CBC8" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="20" y="325" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start">Nature Orange</text>
+<text x="20" y="342" font-size="9" fill="#999999" font-weight="400" text-anchor="start">nature_orange · sequential</text>
+<rect x="240" y="305" width="60" height="50" fill="#703215" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="300" y="305" width="60" height="50" fill="#A24E24" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="360" y="305" width="60" height="50" fill="#D96B28" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="305" width="60" height="50" fill="#E7954F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="480" y="305" width="60" height="50" fill="#F1BB7E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="540" y="305" width="60" height="50" fill="#F7DCBA" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="20" y="385" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start">Nature Green</text>
+<text x="20" y="402" font-size="9" fill="#999999" font-weight="400" text-anchor="start">nature_green · sequential</text>
+<rect x="240" y="365" width="60" height="50" fill="#1E331E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="300" y="365" width="60" height="50" fill="#366632" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="360" y="365" width="60" height="50" fill="#52893E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="365" width="60" height="50" fill="#6BA84B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="480" y="365" width="60" height="50" fill="#9FC278" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="540" y="365" width="60" height="50" fill="#D7E4C3" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="20" y="445" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start">Nature Teal</text>
+<text x="20" y="462" font-size="9" fill="#999999" font-weight="400" text-anchor="start">nature_teal · sequential</text>
+<rect x="240" y="425" width="60" height="50" fill="#113143" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="300" y="425" width="60" height="50" fill="#275B6C" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="360" y="425" width="60" height="50" fill="#3E8D97" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="425" width="60" height="50" fill="#63B1B4" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="480" y="425" width="60" height="50" fill="#9ACBCD" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="540" y="425" width="60" height="50" fill="#CCE2EA" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="20" y="505" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start">Nature Blue</text>
+<text x="20" y="522" font-size="9" fill="#999999" font-weight="400" text-anchor="start">nature_blue · sequential</text>
+<rect x="240" y="485" width="60" height="50" fill="#15274E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="300" y="485" width="60" height="50" fill="#1B4581" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="360" y="485" width="60" height="50" fill="#2C68A5" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="485" width="60" height="50" fill="#5D8EC5" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="480" y="485" width="60" height="50" fill="#9DC3E5" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="540" y="485" width="60" height="50" fill="#C9E3F6" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="20" y="565" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start">Nature Purple</text>
+<text x="20" y="582" font-size="9" fill="#999999" font-weight="400" text-anchor="start">nature_purple · sequential</text>
+<rect x="240" y="545" width="60" height="50" fill="#3A1844" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="300" y="545" width="60" height="50" fill="#662C66" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="360" y="545" width="60" height="50" fill="#934B86" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="545" width="60" height="50" fill="#A974A8" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="480" y="545" width="60" height="50" fill="#C7A2C9" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="540" y="545" width="60" height="50" fill="#E5D1E6" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="20" y="625" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start">Nature Slate</text>
+<text x="20" y="642" font-size="9" fill="#999999" font-weight="400" text-anchor="start">nature_slate · sequential</text>
+<rect x="240" y="605" width="60" height="50" fill="#232C3D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="300" y="605" width="60" height="50" fill="#444D60" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="360" y="605" width="60" height="50" fill="#677184" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="605" width="60" height="50" fill="#9099AA" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="480" y="605" width="60" height="50" fill="#C2C6D3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="540" y="605" width="60" height="50" fill="#E2E2EA" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="20" y="685" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start">Nature Gold</text>
+<text x="20" y="702" font-size="9" fill="#999999" font-weight="400" text-anchor="start">nature_gold · sequential</text>
+<rect x="240" y="665" width="60" height="50" fill="#5D4C1F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="300" y="665" width="60" height="50" fill="#8C6E2B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="360" y="665" width="60" height="50" fill="#BD963D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="665" width="60" height="50" fill="#E2C05D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="480" y="665" width="60" height="50" fill="#F0D88B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="540" y="665" width="60" height="50" fill="#FCF0C2" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="20" y="745" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start">Nature Yellow-Green</text>
+<text x="20" y="762" font-size="9" fill="#999999" font-weight="400" text-anchor="start">nature_yellow_green · sequential</text>
+<rect x="240" y="725" width="60" height="50" fill="#333D1F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="300" y="725" width="60" height="50" fill="#5F6B2F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="360" y="725" width="60" height="50" fill="#929A38" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="725" width="60" height="50" fill="#C3BF3B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="480" y="725" width="60" height="50" fill="#DBD76F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="540" y="725" width="60" height="50" fill="#F1EEB1" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="20" y="805" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start">Nature Earth</text>
+<text x="20" y="822" font-size="9" fill="#999999" font-weight="400" text-anchor="start">nature_earth · sequential</text>
+<rect x="240" y="785" width="60" height="50" fill="#39291F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="300" y="785" width="60" height="50" fill="#65493C" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="360" y="785" width="60" height="50" fill="#826151" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="785" width="60" height="50" fill="#B09076" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="480" y="785" width="60" height="50" fill="#D3B79D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="540" y="785" width="60" height="50" fill="#F3E2D3" stroke="#CCCCCC" stroke-width="0.5"/>
+</svg>

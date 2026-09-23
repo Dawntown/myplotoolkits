@@ -1,0 +1,71 @@
+{
+  "_meta": {
+    "family": "china",
+    "description": "Traditional Chinese colors, organized by theme. Add new palettes here."
+  },
+  "palettes": {
+    "china_main": {
+      "display_name": "China Main",
+      "type": "qualitative",
+      "hex": [
+        "#9AA7B1",
+        "#5DA39D",
+        "#EF845D",
+        "#6F94CD",
+        "#DD6B7B",
+        "#A67EB7"
+      ],
+      "source": "scCTC project (traditional Chinese colors)"
+    },
+    "china_light": {
+      "display_name": "China Light",
+      "type": "qualitative",
+      "hex": [
+        "#E0EEE8",
+        "#6CA8AF",
+        "#D3B17D",
+        "#8BA3C7",
+        "#D9A0B3",
+        "#9B8EA9"
+      ],
+      "source": "scCTC project (traditional Chinese colors)"
+    },
+    "china_selected_30": {
+      "display_name": "China Selected 30",
+      "type": "qualitative",
+      "hex": [
+        "#7C5B3E",
+        "#81663B",
+        "#6CA8AF",
+        "#5DA39D",
+        "#5AA4AE",
+        "#E0EEE8",
+        "#98B6C2",
+        "#9AA7B1",
+        "#8BA3C7",
+        "#8AABCC",
+        "#88ABDA",
+        "#6E9BC5",
+        "#6F94CD",
+        "#757CBB",
+        "#A67EB7",
+        "#9B8EA9",
+        "#91828F",
+        "#CE93BF",
+        "#DE82A7",
+        "#D9A0B3",
+        "#DD6B7B",
+        "#DC6B82",
+        "#CD7372",
+        "#BA5B49",
+        "#B15A43",
+        "#BA5140",
+        "#F18F60",
+        "#EF845D",
+        "#F0C239",
+        "#D3B17D"
+      ],
+      "source": "scCTC project (traditional Chinese colors)"
+    }
+  }
+}

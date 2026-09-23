@@ -1,0 +1,162 @@
+{
+  "_meta": {
+    "family": "journal",
+    "description": "Publisher brand colors and user-collected journal figure palettes. Add new journal palettes here."
+  },
+  "palettes": {
+    "nature_brand": {
+      "display_name": "Nature Portfolio Brand",
+      "type": "qualitative",
+      "hex": [
+        "#1169AE",
+        "#9DE5FF",
+        "#01324B"
+      ],
+      "description": "Official Nature brand colors: Denim, Anakiwa, Prussian Blue.",
+      "source": "Springer Nature style guide"
+    },
+    "nature_neutral": {
+      "display_name": "Nature Neutral",
+      "type": "sequential",
+      "hex": [
+        "#585443",
+        "#7C785F",
+        "#9D997E",
+        "#BEBA9F",
+        "#DFDBC9",
+        "#F7F4ED"
+      ],
+      "source": "Nature-branded SVG catalog (user-collected)"
+    },
+    "nature_red": {
+      "display_name": "Nature Red",
+      "type": "sequential",
+      "hex": [
+        "#611F19",
+        "#862E27",
+        "#B4433E",
+        "#CA655F",
+        "#DF9E9F",
+        "#F1CBC8"
+      ],
+      "source": "Nature-branded SVG catalog (user-collected)"
+    },
+    "nature_orange": {
+      "display_name": "Nature Orange",
+      "type": "sequential",
+      "hex": [
+        "#703215",
+        "#A24E24",
+        "#D96B28",
+        "#E7954F",
+        "#F1BB7E",
+        "#F7DCBA"
+      ],
+      "source": "Nature-branded SVG catalog (user-collected)"
+    },
+    "nature_green": {
+      "display_name": "Nature Green",
+      "type": "sequential",
+      "hex": [
+        "#1E331E",
+        "#366632",
+        "#52893E",
+        "#6BA84B",
+        "#9FC278",
+        "#D7E4C3"
+      ],
+      "source": "Nature-branded SVG catalog (user-collected)"
+    },
+    "nature_teal": {
+      "display_name": "Nature Teal",
+      "type": "sequential",
+      "hex": [
+        "#113143",
+        "#275B6C",
+        "#3E8D97",
+        "#63B1B4",
+        "#9ACBCD",
+        "#CCE2EA"
+      ],
+      "source": "Nature-branded SVG catalog (user-collected)"
+    },
+    "nature_blue": {
+      "display_name": "Nature Blue",
+      "type": "sequential",
+      "hex": [
+        "#15274E",
+        "#1B4581",
+        "#2C68A5",
+        "#5D8EC5",
+        "#9DC3E5",
+        "#C9E3F6"
+      ],
+      "source": "Nature-branded SVG catalog (user-collected)"
+    },
+    "nature_purple": {
+      "display_name": "Nature Purple",
+      "type": "sequential",
+      "hex": [
+        "#3A1844",
+        "#662C66",
+        "#934B86",
+        "#A974A8",
+        "#C7A2C9",
+        "#E5D1E6"
+      ],
+      "source": "Nature-branded SVG catalog (user-collected)"
+    },
+    "nature_slate": {
+      "display_name": "Nature Slate",
+      "type": "sequential",
+      "hex": [
+        "#232C3D",
+        "#444D60",
+        "#677184",
+        "#9099AA",
+        "#C2C6D3",
+        "#E2E2EA"
+      ],
+      "source": "Nature-branded SVG catalog (user-collected)"
+    },
+    "nature_gold": {
+      "display_name": "Nature Gold",
+      "type": "sequential",
+      "hex": [
+        "#5D4C1F",
+        "#8C6E2B",
+        "#BD963D",
+        "#E2C05D",
+        "#F0D88B",
+        "#FCF0C2"
+      ],
+      "source": "Nature-branded SVG catalog (user-collected)"
+    },
+    "nature_yellow_green": {
+      "display_name": "Nature Yellow-Green",
+      "type": "sequential",
+      "hex": [
+        "#333D1F",
+        "#5F6B2F",
+        "#929A38",
+        "#C3BF3B",
+        "#DBD76F",
+        "#F1EEB1"
+      ],
+      "source": "Nature-branded SVG catalog (user-collected)"
+    },
+    "nature_earth": {
+      "display_name": "Nature Earth",
+      "type": "sequential",
+      "hex": [
+        "#39291F",
+        "#65493C",
+        "#826151",
+        "#B09076",
+        "#D3B79D",
+        "#F3E2D3"
+      ],
+      "source": "Nature-branded SVG catalog (user-collected)"
+    }
+  }
+}

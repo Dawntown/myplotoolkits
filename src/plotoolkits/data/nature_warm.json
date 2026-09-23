@@ -1,0 +1,516 @@
+{
+  "_meta": {
+    "standard_name": "nature_warm",
+    "display_name": "Nature Warm",
+    "description": "Nature Portfolio warm palette: terracotta neutrals, coral-orange accent. Merges nature_red + nature_orange.",
+    "emotion": "energetic, approachable, warm",
+    "use_cases": [
+      "life sciences",
+      "health visualization",
+      "warm-toned figures"
+    ],
+    "generated_by": "build_china_journal_standards.py"
+  },
+  "ramps": {
+    "neutral": {
+      "name": "neutral",
+      "type": "sequential",
+      "steps": {
+        "50": {
+          "hex": "#F7F7F7",
+          "L": 0.975,
+          "C": 0,
+          "h": 40
+        },
+        "100": {
+          "hex": "#E2DEDD",
+          "L": 0.904,
+          "C": 0.004,
+          "h": 40
+        },
+        "200": {
+          "hex": "#CDC7C4",
+          "L": 0.833,
+          "C": 0.008,
+          "h": 40
+        },
+        "300": {
+          "hex": "#B9AFAC",
+          "L": 0.762,
+          "C": 0.012,
+          "h": 40
+        },
+        "400": {
+          "hex": "#A59994",
+          "L": 0.691,
+          "C": 0.016,
+          "h": 40
+        },
+        "500": {
+          "hex": "#91827D",
+          "L": 0.62,
+          "C": 0.02,
+          "h": 40
+        },
+        "600": {
+          "hex": "#7A6E6A",
+          "L": 0.549,
+          "C": 0.016,
+          "h": 40
+        },
+        "700": {
+          "hex": "#635B58",
+          "L": 0.478,
+          "C": 0.012,
+          "h": 40
+        },
+        "800": {
+          "hex": "#4E4846",
+          "L": 0.407,
+          "C": 0.008,
+          "h": 40
+        },
+        "900": {
+          "hex": "#393635",
+          "L": 0.336,
+          "C": 0.004,
+          "h": 40
+        },
+        "950": {
+          "hex": "#252525",
+          "L": 0.265,
+          "C": 0,
+          "h": 40
+        }
+      }
+    },
+    "accent": {
+      "name": "accent",
+      "type": "sequential",
+      "steps": {
+        "50": {
+          "hex": "#F7F7F7",
+          "L": 0.975,
+          "C": 0,
+          "h": 35
+        },
+        "100": {
+          "hex": "#F0DAD4",
+          "L": 0.904,
+          "C": 0.026,
+          "h": 35
+        },
+        "200": {
+          "hex": "#E8BDB2",
+          "L": 0.833,
+          "C": 0.052,
+          "h": 35
+        },
+        "300": {
+          "hex": "#DEA090",
+          "L": 0.762,
+          "C": 0.078,
+          "h": 35
+        },
+        "400": {
+          "hex": "#D4846F",
+          "L": 0.691,
+          "C": 0.104,
+          "h": 35
+        },
+        "500": {
+          "hex": "#C8664E",
+          "L": 0.62,
+          "C": 0.13,
+          "h": 35
+        },
+        "600": {
+          "hex": "#A55946",
+          "L": 0.549,
+          "C": 0.104,
+          "h": 35
+        },
+        "700": {
+          "hex": "#834C3E",
+          "L": 0.478,
+          "C": 0.078,
+          "h": 35
+        },
+        "800": {
+          "hex": "#623F36",
+          "L": 0.407,
+          "C": 0.052,
+          "h": 35
+        },
+        "900": {
+          "hex": "#43322E",
+          "L": 0.336,
+          "C": 0.026,
+          "h": 35
+        },
+        "950": {
+          "hex": "#252525",
+          "L": 0.265,
+          "C": 0,
+          "h": 35
+        }
+      }
+    },
+    "success": {
+      "name": "success",
+      "type": "sequential",
+      "steps": {
+        "50": {
+          "hex": "#F7F7F7",
+          "L": 0.975,
+          "C": 0,
+          "h": 140
+        },
+        "100": {
+          "hex": "#DAE2D8",
+          "L": 0.904,
+          "C": 0.016,
+          "h": 140
+        },
+        "200": {
+          "hex": "#BECEBA",
+          "L": 0.833,
+          "C": 0.032,
+          "h": 140
+        },
+        "300": {
+          "hex": "#A2BA9D",
+          "L": 0.762,
+          "C": 0.048,
+          "h": 140
+        },
+        "400": {
+          "hex": "#87A680",
+          "L": 0.691,
+          "C": 0.064,
+          "h": 140
+        },
+        "500": {
+          "hex": "#6C9264",
+          "L": 0.62,
+          "C": 0.08,
+          "h": 140
+        },
+        "600": {
+          "hex": "#5D7B57",
+          "L": 0.549,
+          "C": 0.064,
+          "h": 140
+        },
+        "700": {
+          "hex": "#4F644A",
+          "L": 0.478,
+          "C": 0.048,
+          "h": 140
+        },
+        "800": {
+          "hex": "#414E3E",
+          "L": 0.407,
+          "C": 0.032,
+          "h": 140
+        },
+        "900": {
+          "hex": "#333931",
+          "L": 0.336,
+          "C": 0.016,
+          "h": 140
+        },
+        "950": {
+          "hex": "#252525",
+          "L": 0.265,
+          "C": 0,
+          "h": 140
+        }
+      }
+    },
+    "warning": {
+      "name": "warning",
+      "type": "sequential",
+      "steps": {
+        "50": {
+          "hex": "#F7F7F7",
+          "L": 0.975,
+          "C": 0,
+          "h": 60
+        },
+        "100": {
+          "hex": "#EBDCD1",
+          "L": 0.904,
+          "C": 0.022,
+          "h": 60
+        },
+        "200": {
+          "hex": "#DEC2AC",
+          "L": 0.833,
+          "C": 0.044,
+          "h": 60
+        },
+        "300": {
+          "hex": "#D2A888",
+          "L": 0.762,
+          "C": 0.066,
+          "h": 60
+        },
+        "400": {
+          "hex": "#C48F63",
+          "L": 0.691,
+          "C": 0.088,
+          "h": 60
+        },
+        "500": {
+          "hex": "#B6753B",
+          "L": 0.62,
+          "C": 0.11,
+          "h": 60
+        },
+        "600": {
+          "hex": "#976439",
+          "L": 0.549,
+          "C": 0.088,
+          "h": 60
+        },
+        "700": {
+          "hex": "#795436",
+          "L": 0.478,
+          "C": 0.066,
+          "h": 60
+        },
+        "800": {
+          "hex": "#5B4431",
+          "L": 0.407,
+          "C": 0.044,
+          "h": 60
+        },
+        "900": {
+          "hex": "#40342C",
+          "L": 0.336,
+          "C": 0.022,
+          "h": 60
+        },
+        "950": {
+          "hex": "#252525",
+          "L": 0.265,
+          "C": 0,
+          "h": 60
+        }
+      }
+    },
+    "danger": {
+      "name": "danger",
+      "type": "sequential",
+      "steps": {
+        "50": {
+          "hex": "#F7F7F7",
+          "L": 0.975,
+          "C": 0,
+          "h": 25
+        },
+        "100": {
+          "hex": "#F2D9D6",
+          "L": 0.904,
+          "C": 0.028,
+          "h": 25
+        },
+        "200": {
+          "hex": "#EBBBB6",
+          "L": 0.833,
+          "C": 0.056,
+          "h": 25
+        },
+        "300": {
+          "hex": "#E29D97",
+          "L": 0.762,
+          "C": 0.084,
+          "h": 25
+        },
+        "400": {
+          "hex": "#D87F78",
+          "L": 0.691,
+          "C": 0.112,
+          "h": 25
+        },
+        "500": {
+          "hex": "#CD605A",
+          "L": 0.62,
+          "C": 0.14,
+          "h": 25
+        },
+        "600": {
+          "hex": "#A9544F",
+          "L": 0.549,
+          "C": 0.112,
+          "h": 25
+        },
+        "700": {
+          "hex": "#864945",
+          "L": 0.478,
+          "C": 0.084,
+          "h": 25
+        },
+        "800": {
+          "hex": "#653D3A",
+          "L": 0.407,
+          "C": 0.056,
+          "h": 25
+        },
+        "900": {
+          "hex": "#443130",
+          "L": 0.336,
+          "C": 0.028,
+          "h": 25
+        },
+        "950": {
+          "hex": "#252525",
+          "L": 0.265,
+          "C": 0,
+          "h": 25
+        }
+      }
+    }
+  },
+  "semantic_tokens": {
+    "page_bg": "#F7F7F7",
+    "subtle_bg": "#E2DEDD",
+    "component_bg": "#CDC7C4",
+    "border": "#B9AFAC",
+    "solid": "#A55946",
+    "solid_hover": "#834C3E",
+    "text": "#393635",
+    "text_secondary": "#635B58",
+    "link": "#A55946",
+    "link_hover": "#834C3E",
+    "accent": "#A55946"
+  },
+  "sequential": {
+    "hex": [
+      "#F0DAD4",
+      "#E8BDB2",
+      "#DEA090",
+      "#C8664E",
+      "#834C3E",
+      "#43322E"
+    ]
+  },
+  "diverging": {
+    "steps": [
+      "#864945",
+      "#CD605A",
+      "#E29D97",
+      "#F2D9D6",
+      "#E2DEDD",
+      "#DAE2D8",
+      "#A2BA9D",
+      "#6C9264",
+      "#4F644A"
+    ],
+    "_superseded_by": "diverging_set"
+  },
+  "verification": {
+    "contrast_ratios": {
+      "text_on_page": 11.18,
+      "text_on_component": 7.17,
+      "solid_on_page": 4.76,
+      "link_on_page": 4.76
+    }
+  },
+  "categorical": {
+    "hex": [
+      "#862E27",
+      "#A24E24",
+      "#8C6E2B",
+      "#366632",
+      "#275B6C",
+      "#662C66"
+    ],
+    "family": "nature_warm",
+    "type": "qualitative",
+    "min_pairwise_dE_ok": 8.6,
+    "_use": "Use in this order. Add shape/hatch channel for >6 series."
+  },
+  "paired": {
+    "hex": [
+      "#F3C4BD",
+      "#862E27",
+      "#F1C6B3",
+      "#A24E24",
+      "#DECFB3",
+      "#8C6E2B",
+      "#C1D9BF",
+      "#366632",
+      "#BED6DE",
+      "#275B6C",
+      "#E4C6E3",
+      "#662C66"
+    ],
+    "type": "qualitative",
+    "_use": "Light/dark of same hue. Compare two groups within each category (e.g. method A vs B across 6 conditions).",
+    "_note": "Interleaved [light1, dark1, light2, dark2, ...]. Light at even indices, dark at odd."
+  },
+  "diverging_set": {
+    "accent_vs_success": {
+      "steps": [
+        "#623F36",
+        "#A55946",
+        "#D4846F",
+        "#DEA090",
+        "#E2DEDD",
+        "#A2BA9D",
+        "#87A680",
+        "#5D7B57",
+        "#414E3E"
+      ],
+      "_use": "accent (negative) vs success (positive)",
+      "_note": "Symmetric and monotonic in lightness; survives CVD as lightness ramp."
+    },
+    "red_vs_green": {
+      "steps": [
+        "#611F19",
+        "#B4433E",
+        "#DF9E9F",
+        "#F1CBC8",
+        "#E2DEDD",
+        "#D7E4C3",
+        "#9FC278",
+        "#52893E",
+        "#1E331E"
+      ],
+      "_use": "red vs green",
+      "_note": "Symmetric and monotonic in lightness."
+    },
+    "orange_vs_teal": {
+      "steps": [
+        "#703215",
+        "#D96B28",
+        "#F1BB7E",
+        "#F7DCBA",
+        "#E2DEDD",
+        "#CCE2EA",
+        "#9ACBCD",
+        "#3E8D97",
+        "#113143"
+      ],
+      "_use": "orange vs teal",
+      "_note": "Symmetric and monotonic in lightness."
+    },
+    "gold_vs_purple": {
+      "steps": [
+        "#5D4C1F",
+        "#BD963D",
+        "#F0D88B",
+        "#FCF0C2",
+        "#E2DEDD",
+        "#E5D1E6",
+        "#C7A2C9",
+        "#934B86",
+        "#3A1844"
+      ],
+      "_use": "gold vs purple",
+      "_note": "Symmetric and monotonic in lightness."
+    }
+  }
+}

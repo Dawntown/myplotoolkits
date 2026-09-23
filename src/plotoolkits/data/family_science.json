@@ -1,0 +1,50 @@
+{
+  "_meta": {
+    "family": "science",
+    "description": "Palettes NOT already available in matplotlib/seaborn. Add only palettes missing from both.",
+    "audit_note": "Removed: okabe_ito (mpl), viridis5 (mpl:viridis), magma5 (mpl:magma), blue_orange (mpl:RdBu_r), purple_green (mpl:PRGn), grays5 (mpl:Greys), tableau10 (mpl:tab10). These are all natively accessible; no need to duplicate them here.",
+    "mpl_seaborn_shortcuts": {
+      "okabe_ito": "plt.colormaps['okabe_ito'] or sns.color_palette('okabe_ito')",
+      "viridis": "plt.colormaps['viridis'] or sns.color_palette('viridis')",
+      "magma": "plt.colormaps['magma'] or sns.color_palette('magma')",
+      "blue_orange_diverging": "plt.colormaps['RdBu_r'] or sns.color_palette('RdBu_r', as_cmap=True)",
+      "purple_green_diverging": "plt.colormaps['PRGn'] or sns.color_palette('PRGn', as_cmap=True)",
+      "grays": "plt.colormaps['Greys'] or sns.color_palette('Greys')",
+      "tableau10": "plt.colormaps['tab10'] or sns.color_palette('tab10')"
+    }
+  },
+  "palettes": {
+    "tol_bright": {
+      "display_name": "Tol Bright",
+      "type": "qualitative",
+      "hex": [
+        "#4477AA",
+        "#EE6677",
+        "#228833",
+        "#CCBB44",
+        "#66CCEE",
+        "#AA3377",
+        "#BBBBBB"
+      ],
+      "description": "Balanced bright palette for categorical comparisons. Not in matplotlib/seaborn.",
+      "source": "Paul Tol's Notes (https://personal.sron.nl/~pault/)"
+    },
+    "tol_muted": {
+      "display_name": "Tol Muted",
+      "type": "qualitative",
+      "hex": [
+        "#332288",
+        "#88CCEE",
+        "#44AA99",
+        "#117733",
+        "#999933",
+        "#DDCC77",
+        "#CC6677",
+        "#882255",
+        "#AA4499"
+      ],
+      "description": "Muted qualitative palette for dense scientific figures. Not in matplotlib/seaborn.",
+      "source": "Paul Tol's Notes (https://personal.sron.nl/~pault/)"
+    }
+  }
+}

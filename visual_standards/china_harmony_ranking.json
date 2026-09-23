@@ -1,0 +1,2417 @@
+[
+  {
+    "id": "seq15",
+    "name": "晴岚碧水",
+    "type": "sequential",
+    "count": 7,
+    "spacing_uniformity": 0.311,
+    "chroma_uniformity": 0.94,
+    "lightness_span": 0.417,
+    "span_score": 1.0,
+    "avg_distinguishability": 18.9,
+    "dist_score": 0.943,
+    "harmony_score": 0.733,
+    "_consecutive_dEs": [
+      5.6,
+      7.6,
+      5.7,
+      7.4,
+      9.5,
+      9.1
+    ],
+    "_chromas": [
+      0.023,
+      0.037,
+      0.053,
+      0.06,
+      0.075,
+      0.097,
+      0.091
+    ],
+    "_lightnesses": [
+      0.912,
+      0.858,
+      0.785,
+      0.728,
+      0.675,
+      0.582,
+      0.496
+    ]
+  },
+  {
+    "id": "seq19",
+    "name": "古陶温光",
+    "type": "sequential",
+    "count": 8,
+    "spacing_uniformity": 0.211,
+    "chroma_uniformity": 0.979,
+    "lightness_span": 0.447,
+    "span_score": 1.0,
+    "avg_distinguishability": 18.4,
+    "dist_score": 0.918,
+    "harmony_score": 0.702,
+    "_consecutive_dEs": [
+      8.3,
+      9.9,
+      4.5,
+      4.0,
+      5.9,
+      7.3,
+      6.2
+    ],
+    "_chromas": [
+      0.012,
+      0.03,
+      0.045,
+      0.058,
+      0.043,
+      0.051,
+      0.05,
+      0.06
+    ],
+    "_lightnesses": [
+      0.961,
+      0.88,
+      0.782,
+      0.74,
+      0.705,
+      0.648,
+      0.575,
+      0.514
+    ]
+  },
+  {
+    "id": "seq13",
+    "name": "翠隐山庭",
+    "type": "sequential",
+    "count": 9,
+    "spacing_uniformity": 0.161,
+    "chroma_uniformity": 0.928,
+    "lightness_span": 0.439,
+    "span_score": 1.0,
+    "avg_distinguishability": 20.0,
+    "dist_score": 1.0,
+    "harmony_score": 0.689,
+    "_consecutive_dEs": [
+      7.9,
+      7.9,
+      7.8,
+      8.6,
+      7.3,
+      5.3,
+      2.8,
+      2.5
+    ],
+    "_chromas": [
+      0.027,
+      0.042,
+      0.044,
+      0.048,
+      0.095,
+      0.104,
+      0.073,
+      0.089,
+      0.102
+    ],
+    "_lightnesses": [
+      0.921,
+      0.843,
+      0.765,
+      0.687,
+      0.62,
+      0.548,
+      0.506,
+      0.482,
+      0.482
+    ]
+  },
+  {
+    "id": "seq09",
+    "name": "翠微森语",
+    "type": "sequential",
+    "count": 10,
+    "spacing_uniformity": 0.066,
+    "chroma_uniformity": 0.956,
+    "lightness_span": 0.46,
+    "span_score": 1.0,
+    "avg_distinguishability": 21.7,
+    "dist_score": 1.0,
+    "harmony_score": 0.662,
+    "_consecutive_dEs": [
+      4.4,
+      3.8,
+      4.2,
+      3.9,
+      7.5,
+      13.9,
+      12.4,
+      3.5,
+      4.1
+    ],
+    "_chromas": [
+      0.07,
+      0.105,
+      0.107,
+      0.12,
+      0.089,
+      0.093,
+      0.11,
+      0.046,
+      0.073,
+      0.102
+    ],
+    "_lightnesses": [
+      0.942,
+      0.915,
+      0.877,
+      0.837,
+      0.844,
+      0.769,
+      0.632,
+      0.528,
+      0.506,
+      0.482
+    ]
+  },
+  {
+    "id": "seq16",
+    "name": "云碧深渊",
+    "type": "sequential",
+    "count": 7,
+    "spacing_uniformity": 0.033,
+    "chroma_uniformity": 0.972,
+    "lightness_span": 0.558,
+    "span_score": 1.0,
+    "avg_distinguishability": 22.8,
+    "dist_score": 1.0,
+    "harmony_score": 0.655,
+    "_consecutive_dEs": [
+      6.4,
+      9.9,
+      9.5,
+      8.2,
+      14.7,
+      22.6
+    ],
+    "_chromas": [
+      0.055,
+      0.061,
+      0.075,
+      0.097,
+      0.104,
+      0.091,
+      0.08
+    ],
+    "_lightnesses": [
+      0.835,
+      0.772,
+      0.675,
+      0.582,
+      0.639,
+      0.496,
+      0.278
+    ]
+  },
+  {
+    "id": "div06",
+    "name": "烟翠古韵",
+    "type": "diverging",
+    "count": 8,
+    "spacing_uniformity": 0.037,
+    "chroma_uniformity": 0.969,
+    "lightness_span": 0.494,
+    "span_score": 1.0,
+    "avg_distinguishability": 21.8,
+    "dist_score": 1.0,
+    "harmony_score": 0.655,
+    "_consecutive_dEs": [
+      15.8,
+      8.5,
+      17.8,
+      3.0,
+      13.2,
+      16.6,
+      17.3
+    ],
+    "_chromas": [
+      0.064,
+      0.033,
+      0.022,
+      0.003,
+      0.019,
+      0.009,
+      0.015,
+      0.031
+    ],
+    "_lightnesses": [
+      0.553,
+      0.708,
+      0.789,
+      0.965,
+      0.941,
+      0.809,
+      0.643,
+      0.471
+    ]
+  },
+  {
+    "id": "seq03",
+    "name": "紫韵花影",
+    "type": "sequential",
+    "count": 8,
+    "spacing_uniformity": 0.041,
+    "chroma_uniformity": 0.955,
+    "lightness_span": 0.624,
+    "span_score": 1.0,
+    "avg_distinguishability": 27.3,
+    "dist_score": 1.0,
+    "harmony_score": 0.653,
+    "_consecutive_dEs": [
+      3.7,
+      3.7,
+      8.9,
+      9.8,
+      14.8,
+      7.4,
+      17.4
+    ],
+    "_chromas": [
+      0.045,
+      0.042,
+      0.063,
+      0.066,
+      0.094,
+      0.092,
+      0.1,
+      0.093
+    ],
+    "_lightnesses": [
+      0.888,
+      0.855,
+      0.83,
+      0.746,
+      0.652,
+      0.505,
+      0.432,
+      0.265
+    ]
+  },
+  {
+    "id": "seq11",
+    "name": "柔沙古调",
+    "type": "sequential",
+    "count": 7,
+    "spacing_uniformity": 0.05,
+    "chroma_uniformity": 0.949,
+    "lightness_span": 0.463,
+    "span_score": 1.0,
+    "avg_distinguishability": 19.8,
+    "dist_score": 0.992,
+    "harmony_score": 0.653,
+    "_consecutive_dEs": [
+      4.5,
+      4.6,
+      4.4,
+      10.2,
+      7.4,
+      16.5
+    ],
+    "_chromas": [
+      0.012,
+      0.026,
+      0.041,
+      0.055,
+      0.077,
+      0.078,
+      0.061
+    ],
+    "_lightnesses": [
+      0.961,
+      0.918,
+      0.875,
+      0.833,
+      0.734,
+      0.66,
+      0.498
+    ]
+  },
+  {
+    "id": "seq08",
+    "name": "金缕朝霞",
+    "type": "sequential",
+    "count": 8,
+    "spacing_uniformity": 0.033,
+    "chroma_uniformity": 0.955,
+    "lightness_span": 0.523,
+    "span_score": 1.0,
+    "avg_distinguishability": 24.5,
+    "dist_score": 1.0,
+    "harmony_score": 0.65,
+    "_consecutive_dEs": [
+      7.3,
+      5.8,
+      8.2,
+      4.3,
+      22.0,
+      7.3,
+      9.0
+    ],
+    "_chromas": [
+      0.116,
+      0.147,
+      0.125,
+      0.13,
+      0.09,
+      0.158,
+      0.156,
+      0.118
+    ],
+    "_lightnesses": [
+      0.962,
+      0.9,
+      0.85,
+      0.772,
+      0.785,
+      0.594,
+      0.52,
+      0.439
+    ]
+  },
+  {
+    "id": "seq10",
+    "name": "琥珀流光",
+    "type": "sequential",
+    "count": 7,
+    "spacing_uniformity": 0.022,
+    "chroma_uniformity": 0.97,
+    "lightness_span": 0.512,
+    "span_score": 1.0,
+    "avg_distinguishability": 21.9,
+    "dist_score": 1.0,
+    "harmony_score": 0.65,
+    "_consecutive_dEs": [
+      4.1,
+      4.4,
+      8.6,
+      7.4,
+      7.2,
+      23.6
+    ],
+    "_chromas": [
+      0.067,
+      0.083,
+      0.098,
+      0.123,
+      0.102,
+      0.1,
+      0.115
+    ],
+    "_lightnesses": [
+      0.979,
+      0.941,
+      0.899,
+      0.817,
+      0.747,
+      0.675,
+      0.467
+    ]
+  },
+  {
+    "id": "seq17",
+    "name": "碧霄流澈",
+    "type": "sequential",
+    "count": 8,
+    "spacing_uniformity": 0.066,
+    "chroma_uniformity": 0.907,
+    "lightness_span": 0.553,
+    "span_score": 1.0,
+    "avg_distinguishability": 22.7,
+    "dist_score": 1.0,
+    "harmony_score": 0.65,
+    "_consecutive_dEs": [
+      5.6,
+      7.6,
+      5.8,
+      7.3,
+      4.2,
+      14.5,
+      13.6
+    ],
+    "_chromas": [
+      0.023,
+      0.037,
+      0.053,
+      0.079,
+      0.095,
+      0.104,
+      0.108,
+      0.11
+    ],
+    "_lightnesses": [
+      0.912,
+      0.858,
+      0.785,
+      0.733,
+      0.662,
+      0.639,
+      0.494,
+      0.36
+    ]
+  },
+  {
+    "id": "div11",
+    "name": "秋林暖阳",
+    "type": "diverging",
+    "count": 8,
+    "spacing_uniformity": 0.092,
+    "chroma_uniformity": 0.871,
+    "lightness_span": 0.319,
+    "span_score": 1.0,
+    "avg_distinguishability": 20.1,
+    "dist_score": 1.0,
+    "harmony_score": 0.65,
+    "_consecutive_dEs": [
+      12.4,
+      13.9,
+      7.5,
+      8.9,
+      16.2,
+      7.5,
+      12.8
+    ],
+    "_chromas": [
+      0.046,
+      0.11,
+      0.093,
+      0.089,
+      0.068,
+      0.133,
+      0.149,
+      0.167
+    ],
+    "_lightnesses": [
+      0.528,
+      0.632,
+      0.769,
+      0.844,
+      0.847,
+      0.698,
+      0.658,
+      0.532
+    ]
+  },
+  {
+    "id": "seq12",
+    "name": "缥缈青岚",
+    "type": "sequential",
+    "count": 7,
+    "spacing_uniformity": 0.081,
+    "chroma_uniformity": 0.976,
+    "lightness_span": 0.375,
+    "span_score": 1.0,
+    "avg_distinguishability": 17.4,
+    "dist_score": 0.872,
+    "harmony_score": 0.647,
+    "_consecutive_dEs": [
+      1.2,
+      3.7,
+      7.9,
+      7.9,
+      7.8,
+      11.7
+    ],
+    "_chromas": [
+      0.009,
+      0.006,
+      0.027,
+      0.042,
+      0.044,
+      0.048,
+      0.026
+    ],
+    "_lightnesses": [
+      0.945,
+      0.947,
+      0.921,
+      0.843,
+      0.765,
+      0.687,
+      0.572
+    ]
+  },
+  {
+    "id": "div09",
+    "name": "青翠田野",
+    "type": "diverging",
+    "count": 8,
+    "spacing_uniformity": 0.033,
+    "chroma_uniformity": 0.943,
+    "lightness_span": 0.46,
+    "span_score": 1.0,
+    "avg_distinguishability": 21.2,
+    "dist_score": 1.0,
+    "harmony_score": 0.647,
+    "_consecutive_dEs": [
+      8.2,
+      17.9,
+      7.4,
+      2.1,
+      16.7,
+      15.2,
+      14.0
+    ],
+    "_chromas": [
+      0.108,
+      0.142,
+      0.107,
+      0.07,
+      0.054,
+      0.093,
+      0.095,
+      0.102
+    ],
+    "_lightnesses": [
+      0.637,
+      0.704,
+      0.877,
+      0.942,
+      0.93,
+      0.769,
+      0.62,
+      0.482
+    ]
+  },
+  {
+    "id": "div16",
+    "name": "黛影流沙",
+    "type": "diverging",
+    "count": 7,
+    "spacing_uniformity": 0.014,
+    "chroma_uniformity": 0.963,
+    "lightness_span": 0.605,
+    "span_score": 1.0,
+    "avg_distinguishability": 28.3,
+    "dist_score": 1.0,
+    "harmony_score": 0.646,
+    "_consecutive_dEs": [
+      10.5,
+      34.2,
+      17.3,
+      24.8,
+      9.5,
+      18.4
+    ],
+    "_chromas": [
+      0.043,
+      0.058,
+      0.037,
+      0.006,
+      0.06,
+      0.067,
+      0.062
+    ],
+    "_lightnesses": [
+      0.32,
+      0.417,
+      0.758,
+      0.925,
+      0.684,
+      0.59,
+      0.406
+    ]
+  },
+  {
+    "id": "seq07",
+    "name": "焰霞飞舞",
+    "type": "sequential",
+    "count": 6,
+    "spacing_uniformity": 0.063,
+    "chroma_uniformity": 0.886,
+    "lightness_span": 0.553,
+    "span_score": 1.0,
+    "avg_distinguishability": 26.4,
+    "dist_score": 1.0,
+    "harmony_score": 0.644,
+    "_consecutive_dEs": [
+      17.7,
+      15.2,
+      6.7,
+      10.3,
+      13.0
+    ],
+    "_chromas": [
+      0.116,
+      0.098,
+      0.17,
+      0.203,
+      0.167,
+      0.129
+    ],
+    "_lightnesses": [
+      0.962,
+      0.813,
+      0.682,
+      0.628,
+      0.532,
+      0.409
+    ]
+  },
+  {
+    "id": "seq14",
+    "name": "苍林碧落",
+    "type": "sequential",
+    "count": 9,
+    "spacing_uniformity": 0.034,
+    "chroma_uniformity": 0.927,
+    "lightness_span": 0.673,
+    "span_score": 1.0,
+    "avg_distinguishability": 26.8,
+    "dist_score": 1.0,
+    "harmony_score": 0.644,
+    "_consecutive_dEs": [
+      10.1,
+      7.5,
+      13.9,
+      8.8,
+      5.3,
+      10.1,
+      9.5,
+      23.9
+    ],
+    "_chromas": [
+      0.07,
+      0.089,
+      0.093,
+      0.11,
+      0.104,
+      0.073,
+      0.04,
+      0.102,
+      0.024
+    ],
+    "_lightnesses": [
+      0.942,
+      0.844,
+      0.769,
+      0.632,
+      0.548,
+      0.506,
+      0.41,
+      0.482,
+      0.269
+    ]
+  },
+  {
+    "id": "seq18",
+    "name": "深海黛影",
+    "type": "sequential",
+    "count": 8,
+    "spacing_uniformity": 0.016,
+    "chroma_uniformity": 0.954,
+    "lightness_span": 0.561,
+    "span_score": 1.0,
+    "avg_distinguishability": 23.1,
+    "dist_score": 1.0,
+    "harmony_score": 0.644,
+    "_consecutive_dEs": [
+      17.1,
+      25.8,
+      10.2,
+      1.8,
+      4.9,
+      6.5,
+      4.2
+    ],
+    "_chromas": [
+      0.056,
+      0.079,
+      0.058,
+      0.093,
+      0.086,
+      0.06,
+      0.043,
+      0.022
+    ],
+    "_lightnesses": [
+      0.843,
+      0.673,
+      0.417,
+      0.321,
+      0.324,
+      0.282,
+      0.32,
+      0.307
+    ]
+  },
+  {
+    "id": "seq06",
+    "name": "曦光流金",
+    "type": "sequential",
+    "count": 5,
+    "spacing_uniformity": 0.033,
+    "chroma_uniformity": 0.921,
+    "lightness_span": 0.401,
+    "span_score": 1.0,
+    "avg_distinguishability": 21.5,
+    "dist_score": 1.0,
+    "harmony_score": 0.642,
+    "_consecutive_dEs": [
+      4.0,
+      7.3,
+      16.3,
+      16.3
+    ],
+    "_chromas": [
+      0.116,
+      0.148,
+      0.149,
+      0.142,
+      0.072
+    ],
+    "_lightnesses": [
+      0.962,
+      0.939,
+      0.867,
+      0.704,
+      0.561
+    ]
+  },
+  {
+    "id": "seq01",
+    "name": "樱霞晕彩",
+    "type": "sequential",
+    "count": 8,
+    "spacing_uniformity": 0.029,
+    "chroma_uniformity": 0.924,
+    "lightness_span": 0.531,
+    "span_score": 1.0,
+    "avg_distinguishability": 21.6,
+    "dist_score": 1.0,
+    "harmony_score": 0.641,
+    "_consecutive_dEs": [
+      4.4,
+      6.2,
+      3.7,
+      4.4,
+      15.5,
+      6.0,
+      19.1
+    ],
+    "_chromas": [
+      0.047,
+      0.051,
+      0.065,
+      0.072,
+      0.075,
+      0.145,
+      0.089,
+      0.085
+    ],
+    "_lightnesses": [
+      0.903,
+      0.86,
+      0.8,
+      0.765,
+      0.723,
+      0.585,
+      0.564,
+      0.373
+    ]
+  },
+  {
+    "id": "seq04",
+    "name": "绯影红裳",
+    "type": "sequential",
+    "count": 8,
+    "spacing_uniformity": 0.06,
+    "chroma_uniformity": 0.88,
+    "lightness_span": 0.444,
+    "span_score": 1.0,
+    "avg_distinguishability": 19.9,
+    "dist_score": 0.994,
+    "harmony_score": 0.64,
+    "_consecutive_dEs": [
+      1.7,
+      15.1,
+      9.6,
+      7.3,
+      6.5,
+      6.8,
+      11.7
+    ],
+    "_chromas": [
+      0.047,
+      0.045,
+      0.116,
+      0.143,
+      0.132,
+      0.075,
+      0.089,
+      0.136
+    ],
+    "_lightnesses": [
+      0.903,
+      0.888,
+      0.759,
+      0.667,
+      0.601,
+      0.63,
+      0.564,
+      0.459
+    ]
+  },
+  {
+    "id": "div05",
+    "name": "暮烟紫岚",
+    "type": "diverging",
+    "count": 8,
+    "spacing_uniformity": 0.035,
+    "chroma_uniformity": 0.933,
+    "lightness_span": 0.437,
+    "span_score": 1.0,
+    "avg_distinguishability": 19.0,
+    "dist_score": 0.952,
+    "harmony_score": 0.636,
+    "_consecutive_dEs": [
+      2.5,
+      9.9,
+      14.7,
+      6.3,
+      18.9,
+      10.0,
+      15.7
+    ],
+    "_chromas": [
+      0.073,
+      0.096,
+      0.079,
+      0.022,
+      0.016,
+      0.042,
+      0.037,
+      0.058
+    ],
+    "_lightnesses": [
+      0.561,
+      0.563,
+      0.661,
+      0.793,
+      0.854,
+      0.667,
+      0.572,
+      0.417
+    ]
+  },
+  {
+    "id": "qual17",
+    "name": "静谧行旅",
+    "type": "qualitative",
+    "count": 7,
+    "spacing_uniformity": 0.027,
+    "chroma_uniformity": 0.897,
+    "lightness_span": 0.405,
+    "span_score": 1.0,
+    "avg_distinguishability": 20.9,
+    "dist_score": 1.0,
+    "harmony_score": 0.634,
+    "_consecutive_dEs": [
+      24.3,
+      16.8,
+      20.0,
+      17.2,
+      9.3,
+      28.2
+    ],
+    "_chromas": [
+      0.015,
+      0.086,
+      0.108,
+      0.106,
+      0.078,
+      0.027,
+      0.082
+    ],
+    "_lightnesses": [
+      0.796,
+      0.568,
+      0.494,
+      0.525,
+      0.66,
+      0.661,
+      0.391
+    ]
+  },
+  {
+    "id": "div17",
+    "name": "海天沙影",
+    "type": "diverging",
+    "count": 9,
+    "spacing_uniformity": 0.022,
+    "chroma_uniformity": 0.893,
+    "lightness_span": 0.631,
+    "span_score": 1.0,
+    "avg_distinguishability": 26.9,
+    "dist_score": 1.0,
+    "harmony_score": 0.631,
+    "_consecutive_dEs": [
+      16.2,
+      20.6,
+      9.7,
+      19.8,
+      27.5,
+      9.5,
+      12.4,
+      6.6
+    ],
+    "_chromas": [
+      0.093,
+      0.134,
+      0.079,
+      0.037,
+      0.0,
+      0.06,
+      0.067,
+      0.063,
+      0.062
+    ],
+    "_lightnesses": [
+      0.321,
+      0.476,
+      0.673,
+      0.758,
+      0.952,
+      0.684,
+      0.59,
+      0.469,
+      0.406
+    ]
+  },
+  {
+    "id": "qual07",
+    "name": "柔绿粉蓝",
+    "type": "qualitative",
+    "count": 4,
+    "spacing_uniformity": 0.024,
+    "chroma_uniformity": 0.93,
+    "lightness_span": 0.284,
+    "span_score": 0.945,
+    "avg_distinguishability": 20.2,
+    "dist_score": 1.0,
+    "harmony_score": 0.63,
+    "_consecutive_dEs": [
+      31.5,
+      18.5,
+      17.7
+    ],
+    "_chromas": [
+      0.047,
+      0.095,
+      0.114,
+      0.056
+    ],
+    "_lightnesses": [
+      0.903,
+      0.62,
+      0.781,
+      0.843
+    ]
+  },
+  {
+    "id": "div12",
+    "name": "林火秋晖",
+    "type": "diverging",
+    "count": 9,
+    "spacing_uniformity": 0.047,
+    "chroma_uniformity": 0.821,
+    "lightness_span": 0.533,
+    "span_score": 1.0,
+    "avg_distinguishability": 26.6,
+    "dist_score": 1.0,
+    "harmony_score": 0.622,
+    "_consecutive_dEs": [
+      13.3,
+      21.3,
+      10.1,
+      7.0,
+      10.0,
+      16.2,
+      14.1,
+      18.8
+    ],
+    "_chromas": [
+      0.073,
+      0.11,
+      0.089,
+      0.07,
+      0.006,
+      0.068,
+      0.133,
+      0.178,
+      0.129
+    ],
+    "_lightnesses": [
+      0.506,
+      0.632,
+      0.844,
+      0.942,
+      0.925,
+      0.847,
+      0.698,
+      0.59,
+      0.409
+    ]
+  },
+  {
+    "id": "qual08",
+    "name": "花园晨曲",
+    "type": "qualitative",
+    "count": 6,
+    "spacing_uniformity": 0.021,
+    "chroma_uniformity": 0.936,
+    "lightness_span": 0.28,
+    "span_score": 0.934,
+    "avg_distinguishability": 19.4,
+    "dist_score": 0.972,
+    "harmony_score": 0.622,
+    "_consecutive_dEs": [
+      22.7,
+      29.9,
+      15.1,
+      10.7,
+      14.3
+    ],
+    "_chromas": [
+      0.116,
+      0.147,
+      0.095,
+      0.079,
+      0.066,
+      0.098
+    ],
+    "_lightnesses": [
+      0.759,
+      0.9,
+      0.62,
+      0.673,
+      0.746,
+      0.813
+    ]
+  },
+  {
+    "id": "qual10",
+    "name": "春日花语",
+    "type": "qualitative",
+    "count": 7,
+    "spacing_uniformity": 0.037,
+    "chroma_uniformity": 0.902,
+    "lightness_span": 0.356,
+    "span_score": 1.0,
+    "avg_distinguishability": 18.3,
+    "dist_score": 0.916,
+    "harmony_score": 0.621,
+    "_consecutive_dEs": [
+      8.9,
+      17.9,
+      15.5,
+      14.8,
+      24.1,
+      22.9
+    ],
+    "_chromas": [
+      0.07,
+      0.023,
+      0.051,
+      0.066,
+      0.123,
+      0.083,
+      0.117
+    ],
+    "_lightnesses": [
+      0.942,
+      0.912,
+      0.743,
+      0.854,
+      0.817,
+      0.586,
+      0.767
+    ]
+  },
+  {
+    "id": "qual11",
+    "name": "晨露花园",
+    "type": "qualitative",
+    "count": 7,
+    "spacing_uniformity": 0.023,
+    "chroma_uniformity": 0.851,
+    "lightness_span": 0.329,
+    "span_score": 1.0,
+    "avg_distinguishability": 22.8,
+    "dist_score": 1.0,
+    "harmony_score": 0.621,
+    "_consecutive_dEs": [
+      11.9,
+      16.6,
+      32.8,
+      20.3,
+      24.3,
+      22.2
+    ],
+    "_chromas": [
+      0.105,
+      0.023,
+      0.147,
+      0.083,
+      0.142,
+      0.055,
+      0.11
+    ],
+    "_lightnesses": [
+      0.915,
+      0.912,
+      0.9,
+      0.586,
+      0.692,
+      0.835,
+      0.662
+    ]
+  },
+  {
+    "id": "qual15",
+    "name": "花园晨曦",
+    "type": "qualitative",
+    "count": 8,
+    "spacing_uniformity": 0.031,
+    "chroma_uniformity": 0.834,
+    "lightness_span": 0.436,
+    "span_score": 1.0,
+    "avg_distinguishability": 22.3,
+    "dist_score": 1.0,
+    "harmony_score": 0.62,
+    "_consecutive_dEs": [
+      31.4,
+      23.8,
+      29.1,
+      17.4,
+      30.6,
+      19.8,
+      18.4
+    ],
+    "_chromas": [
+      0.07,
+      0.11,
+      0.195,
+      0.093,
+      0.116,
+      0.073,
+      0.042,
+      0.142
+    ],
+    "_lightnesses": [
+      0.942,
+      0.632,
+      0.573,
+      0.769,
+      0.759,
+      0.506,
+      0.667,
+      0.704
+    ]
+  },
+  {
+    "id": "seq02",
+    "name": "桃影轻霞",
+    "type": "sequential",
+    "count": 7,
+    "spacing_uniformity": 0.031,
+    "chroma_uniformity": 0.834,
+    "lightness_span": 0.434,
+    "span_score": 1.0,
+    "avg_distinguishability": 22.5,
+    "dist_score": 1.0,
+    "harmony_score": 0.619,
+    "_consecutive_dEs": [
+      9.1,
+      3.9,
+      17.7,
+      15.6,
+      3.6,
+      5.3
+    ],
+    "_chromas": [
+      0.047,
+      0.073,
+      0.066,
+      0.132,
+      0.174,
+      0.153,
+      0.123
+    ],
+    "_lightnesses": [
+      0.903,
+      0.817,
+      0.854,
+      0.69,
+      0.541,
+      0.512,
+      0.469
+    ]
+  },
+  {
+    "id": "qual05",
+    "name": "柔彩暖夏",
+    "type": "qualitative",
+    "count": 6,
+    "spacing_uniformity": 0.009,
+    "chroma_uniformity": 0.862,
+    "lightness_span": 0.43,
+    "span_score": 1.0,
+    "avg_distinguishability": 27.4,
+    "dist_score": 1.0,
+    "harmony_score": 0.619,
+    "_consecutive_dEs": [
+      47.1,
+      45.5,
+      31.3,
+      22.7,
+      24.4
+    ],
+    "_chromas": [
+      0.187,
+      0.116,
+      0.14,
+      0.068,
+      0.079,
+      0.138
+    ],
+    "_lightnesses": [
+      0.532,
+      0.962,
+      0.572,
+      0.847,
+      0.673,
+      0.796
+    ]
+  },
+  {
+    "id": "qual13",
+    "name": "炫动花火",
+    "type": "qualitative",
+    "count": 8,
+    "spacing_uniformity": 0.006,
+    "chroma_uniformity": 0.863,
+    "lightness_span": 0.522,
+    "span_score": 1.0,
+    "avg_distinguishability": 29.0,
+    "dist_score": 1.0,
+    "harmony_score": 0.618,
+    "_consecutive_dEs": [
+      52.6,
+      57.3,
+      31.8,
+      26.7,
+      28.2,
+      28.6,
+      21.5
+    ],
+    "_chromas": [
+      0.098,
+      0.093,
+      0.163,
+      0.11,
+      0.089,
+      0.203,
+      0.079,
+      0.123
+    ],
+    "_lightnesses": [
+      0.813,
+      0.321,
+      0.843,
+      0.662,
+      0.482,
+      0.628,
+      0.733,
+      0.817
+    ]
+  },
+  {
+    "id": "div10",
+    "name": "晨曦海岸",
+    "type": "diverging",
+    "count": 8,
+    "spacing_uniformity": 0.025,
+    "chroma_uniformity": 0.832,
+    "lightness_span": 0.536,
+    "span_score": 1.0,
+    "avg_distinguishability": 23.8,
+    "dist_score": 1.0,
+    "harmony_score": 0.617,
+    "_consecutive_dEs": [
+      7.7,
+      6.2,
+      15.0,
+      18.4,
+      12.3,
+      17.1,
+      25.8
+    ],
+    "_chromas": [
+      0.147,
+      0.083,
+      0.026,
+      0.018,
+      0.0,
+      0.056,
+      0.079,
+      0.094
+    ],
+    "_lightnesses": [
+      0.9,
+      0.941,
+      0.918,
+      0.769,
+      0.952,
+      0.843,
+      0.673,
+      0.416
+    ]
+  },
+  {
+    "id": "qual04",
+    "name": "烈彩纷呈",
+    "type": "qualitative",
+    "count": 8,
+    "spacing_uniformity": 0.007,
+    "chroma_uniformity": 0.848,
+    "lightness_span": 0.579,
+    "span_score": 1.0,
+    "avg_distinguishability": 27.4,
+    "dist_score": 1.0,
+    "harmony_score": 0.614,
+    "_consecutive_dEs": [
+      35.0,
+      44.5,
+      10.0,
+      25.3,
+      41.4,
+      32.2,
+      16.8
+    ],
+    "_chromas": [
+      0.206,
+      0.093,
+      0.142,
+      0.11,
+      0.14,
+      0.147,
+      0.067,
+      0.079
+    ],
+    "_lightnesses": [
+      0.531,
+      0.321,
+      0.704,
+      0.632,
+      0.572,
+      0.9,
+      0.59,
+      0.673
+    ]
+  },
+  {
+    "id": "qual16",
+    "name": "秋暮深调",
+    "type": "qualitative",
+    "count": 7,
+    "spacing_uniformity": 0.007,
+    "chroma_uniformity": 0.898,
+    "lightness_span": 0.314,
+    "span_score": 1.0,
+    "avg_distinguishability": 18.7,
+    "dist_score": 0.933,
+    "harmony_score": 0.614,
+    "_consecutive_dEs": [
+      9.3,
+      8.4,
+      7.4,
+      28.9,
+      33.8,
+      31.6
+    ],
+    "_chromas": [
+      0.096,
+      0.091,
+      0.013,
+      0.063,
+      0.123,
+      0.045,
+      0.063
+    ],
+    "_lightnesses": [
+      0.656,
+      0.747,
+      0.733,
+      0.693,
+      0.469,
+      0.782,
+      0.469
+    ]
+  },
+  {
+    "id": "seq20",
+    "name": "山翠沉墨",
+    "type": "sequential",
+    "count": 8,
+    "spacing_uniformity": 0.069,
+    "chroma_uniformity": 0.757,
+    "lightness_span": 0.454,
+    "span_score": 1.0,
+    "avg_distinguishability": 23.0,
+    "dist_score": 1.0,
+    "harmony_score": 0.613,
+    "_consecutive_dEs": [
+      5.8,
+      10.7,
+      8.0,
+      16.0,
+      13.0,
+      6.5,
+      14.3
+    ],
+    "_chromas": [
+      0.018,
+      0.014,
+      0.051,
+      0.072,
+      0.071,
+      0.12,
+      0.178,
+      0.153
+    ],
+    "_lightnesses": [
+      0.441,
+      0.383,
+      0.483,
+      0.561,
+      0.717,
+      0.837,
+      0.819,
+      0.679
+    ]
+  },
+  {
+    "id": "seq05",
+    "name": "幽兰绀紫",
+    "type": "sequential",
+    "count": 7,
+    "spacing_uniformity": 0.043,
+    "chroma_uniformity": 0.784,
+    "lightness_span": 0.567,
+    "span_score": 1.0,
+    "avg_distinguishability": 29.0,
+    "dist_score": 1.0,
+    "harmony_score": 0.611,
+    "_consecutive_dEs": [
+      4.7,
+      16.1,
+      16.9,
+      13.6,
+      6.3,
+      9.5
+    ],
+    "_chromas": [
+      0.016,
+      0.045,
+      0.092,
+      0.14,
+      0.175,
+      0.142,
+      0.095
+    ],
+    "_lightnesses": [
+      0.854,
+      0.888,
+      0.734,
+      0.572,
+      0.442,
+      0.396,
+      0.321
+    ]
+  },
+  {
+    "id": "div13",
+    "name": "绿砂炽焰",
+    "type": "diverging",
+    "count": 7,
+    "spacing_uniformity": 0.014,
+    "chroma_uniformity": 0.826,
+    "lightness_span": 0.443,
+    "span_score": 1.0,
+    "avg_distinguishability": 24.0,
+    "dist_score": 1.0,
+    "harmony_score": 0.611,
+    "_consecutive_dEs": [
+      4.1,
+      13.3,
+      31.3,
+      10.0,
+      16.2,
+      10.1
+    ],
+    "_chromas": [
+      0.102,
+      0.073,
+      0.11,
+      0.006,
+      0.068,
+      0.133,
+      0.157
+    ],
+    "_lightnesses": [
+      0.482,
+      0.506,
+      0.632,
+      0.925,
+      0.847,
+      0.698,
+      0.608
+    ]
+  },
+  {
+    "id": "div07",
+    "name": "樱紫幻梦",
+    "type": "diverging",
+    "count": 9,
+    "spacing_uniformity": 0.013,
+    "chroma_uniformity": 0.823,
+    "lightness_span": 0.546,
+    "span_score": 1.0,
+    "avg_distinguishability": 25.5,
+    "dist_score": 1.0,
+    "harmony_score": 0.61,
+    "_consecutive_dEs": [
+      6.6,
+      12.4,
+      36.9,
+      15.3,
+      14.0,
+      11.4,
+      16.4,
+      8.9
+    ],
+    "_chromas": [
+      0.062,
+      0.063,
+      0.067,
+      0.0,
+      0.073,
+      0.132,
+      0.098,
+      0.175,
+      0.1
+    ],
+    "_lightnesses": [
+      0.406,
+      0.469,
+      0.59,
+      0.952,
+      0.817,
+      0.69,
+      0.583,
+      0.442,
+      0.432
+    ]
+  },
+  {
+    "id": "div19",
+    "name": "碧空炽阳",
+    "type": "diverging",
+    "count": 10,
+    "spacing_uniformity": 0.03,
+    "chroma_uniformity": 0.795,
+    "lightness_span": 0.644,
+    "span_score": 1.0,
+    "avg_distinguishability": 28.6,
+    "dist_score": 1.0,
+    "harmony_score": 0.609,
+    "_consecutive_dEs": [
+      16.2,
+      20.6,
+      17.1,
+      12.3,
+      1.4,
+      13.6,
+      11.4,
+      5.0,
+      10.1
+    ],
+    "_chromas": [
+      0.093,
+      0.134,
+      0.079,
+      0.056,
+      0.0,
+      0.003,
+      0.068,
+      0.109,
+      0.133,
+      0.157
+    ],
+    "_lightnesses": [
+      0.321,
+      0.476,
+      0.673,
+      0.843,
+      0.952,
+      0.965,
+      0.847,
+      0.741,
+      0.698,
+      0.608
+    ]
+  },
+  {
+    "id": "div18",
+    "name": "黛海玫瑰",
+    "type": "diverging",
+    "count": 10,
+    "spacing_uniformity": 0.019,
+    "chroma_uniformity": 0.802,
+    "lightness_span": 0.605,
+    "span_score": 1.0,
+    "avg_distinguishability": 28.9,
+    "dist_score": 1.0,
+    "harmony_score": 0.607,
+    "_consecutive_dEs": [
+      10.5,
+      25.8,
+      9.7,
+      17.3,
+      2.3,
+      18.7,
+      9.6,
+      7.3,
+      21.5
+    ],
+    "_chromas": [
+      0.043,
+      0.058,
+      0.079,
+      0.037,
+      0.006,
+      0.009,
+      0.116,
+      0.143,
+      0.132,
+      0.133
+    ],
+    "_lightnesses": [
+      0.32,
+      0.417,
+      0.673,
+      0.758,
+      0.925,
+      0.904,
+      0.759,
+      0.667,
+      0.601,
+      0.386
+    ]
+  },
+  {
+    "id": "div20",
+    "name": "碧紫流金",
+    "type": "diverging",
+    "count": 9,
+    "spacing_uniformity": 0.017,
+    "chroma_uniformity": 0.797,
+    "lightness_span": 0.644,
+    "span_score": 1.0,
+    "avg_distinguishability": 34.0,
+    "dist_score": 1.0,
+    "harmony_score": 0.605,
+    "_consecutive_dEs": [
+      16.2,
+      17.1,
+      29.0,
+      30.1,
+      14.9,
+      4.3,
+      19.7,
+      16.3
+    ],
+    "_chromas": [
+      0.093,
+      0.134,
+      0.142,
+      0.042,
+      0.003,
+      0.148,
+      0.147,
+      0.142,
+      0.072
+    ],
+    "_lightnesses": [
+      0.321,
+      0.476,
+      0.396,
+      0.667,
+      0.965,
+      0.939,
+      0.9,
+      0.704,
+      0.561
+    ]
+  },
+  {
+    "id": "qual12",
+    "name": "明丽初夏",
+    "type": "qualitative",
+    "count": 7,
+    "spacing_uniformity": 0.009,
+    "chroma_uniformity": 0.808,
+    "lightness_span": 0.406,
+    "span_score": 1.0,
+    "avg_distinguishability": 25.6,
+    "dist_score": 1.0,
+    "harmony_score": 0.605,
+    "_consecutive_dEs": [
+      47.4,
+      41.1,
+      21.7,
+      29.2,
+      26.5,
+      17.0
+    ],
+    "_chromas": [
+      0.108,
+      0.147,
+      0.187,
+      0.037,
+      0.123,
+      0.094,
+      0.051
+    ],
+    "_lightnesses": [
+      0.494,
+      0.9,
+      0.532,
+      0.572,
+      0.817,
+      0.652,
+      0.743
+    ]
+  },
+  {
+    "id": "div15",
+    "name": "秋水青岚",
+    "type": "diverging",
+    "count": 7,
+    "spacing_uniformity": 0.063,
+    "chroma_uniformity": 0.94,
+    "lightness_span": 0.326,
+    "span_score": 1.0,
+    "avg_distinguishability": 14.7,
+    "dist_score": 0.736,
+    "harmony_score": 0.604,
+    "_consecutive_dEs": [
+      11.3,
+      5.7,
+      14.0,
+      7.5,
+      9.9,
+      17.2
+    ],
+    "_chromas": [
+      0.031,
+      0.051,
+      0.004,
+      0.023,
+      0.02,
+      0.062,
+      0.083
+    ],
+    "_lightnesses": [
+      0.648,
+      0.743,
+      0.773,
+      0.912,
+      0.846,
+      0.757,
+      0.586
+    ]
+  },
+  {
+    "id": "qual18",
+    "name": "云霞远影",
+    "type": "qualitative",
+    "count": 6,
+    "spacing_uniformity": 0.016,
+    "chroma_uniformity": 0.788,
+    "lightness_span": 0.516,
+    "span_score": 1.0,
+    "avg_distinguishability": 29.4,
+    "dist_score": 1.0,
+    "harmony_score": 0.603,
+    "_consecutive_dEs": [
+      13.8,
+      18.8,
+      34.2,
+      13.1,
+      23.6
+    ],
+    "_chromas": [
+      0.021,
+      0.071,
+      0.095,
+      0.133,
+      0.142,
+      0.005
+    ],
+    "_lightnesses": [
+      0.902,
+      0.775,
+      0.662,
+      0.386,
+      0.396,
+      0.581
+    ]
+  },
+  {
+    "id": "qual09",
+    "name": "金夜之境",
+    "type": "qualitative",
+    "count": 6,
+    "spacing_uniformity": 0.003,
+    "chroma_uniformity": 0.803,
+    "lightness_span": 0.684,
+    "span_score": 1.0,
+    "avg_distinguishability": 36.8,
+    "dist_score": 1.0,
+    "harmony_score": 0.602,
+    "_consecutive_dEs": [
+      20.0,
+      22.9,
+      14.7,
+      21.4,
+      67.3
+    ],
+    "_chromas": [
+      0.116,
+      0.13,
+      0.14,
+      0.031,
+      0.08,
+      0.009
+    ],
+    "_lightnesses": [
+      0.962,
+      0.772,
+      0.566,
+      0.471,
+      0.278,
+      0.945
+    ]
+  },
+  {
+    "id": "div03",
+    "name": "绯绿相生",
+    "type": "diverging",
+    "count": 7,
+    "spacing_uniformity": 0.011,
+    "chroma_uniformity": 0.784,
+    "lightness_span": 0.579,
+    "span_score": 1.0,
+    "avg_distinguishability": 30.4,
+    "dist_score": 1.0,
+    "harmony_score": 0.6,
+    "_consecutive_dEs": [
+      13.2,
+      11.1,
+      38.7,
+      15.0,
+      21.3,
+      15.6
+    ],
+    "_chromas": [
+      0.133,
+      0.189,
+      0.132,
+      0.003,
+      0.089,
+      0.11,
+      0.102
+    ],
+    "_lightnesses": [
+      0.386,
+      0.505,
+      0.601,
+      0.965,
+      0.844,
+      0.632,
+      0.482
+    ]
+  },
+  {
+    "id": "qual06",
+    "name": "冷暖交融",
+    "type": "qualitative",
+    "count": 5,
+    "spacing_uniformity": 0.005,
+    "chroma_uniformity": 0.792,
+    "lightness_span": 0.62,
+    "span_score": 1.0,
+    "avg_distinguishability": 33.4,
+    "dist_score": 1.0,
+    "harmony_score": 0.6,
+    "_consecutive_dEs": [
+      33.8,
+      25.6,
+      35.6,
+      62.2
+    ],
+    "_chromas": [
+      0.021,
+      0.149,
+      0.093,
+      0.03,
+      0.019
+    ],
+    "_lightnesses": [
+      0.721,
+      0.427,
+      0.657,
+      0.321,
+      0.941
+    ]
+  },
+  {
+    "id": "qual03",
+    "name": "炫彩盛夏",
+    "type": "qualitative",
+    "count": 6,
+    "spacing_uniformity": 0.012,
+    "chroma_uniformity": 0.774,
+    "lightness_span": 0.4,
+    "span_score": 1.0,
+    "avg_distinguishability": 29.3,
+    "dist_score": 1.0,
+    "harmony_score": 0.598,
+    "_consecutive_dEs": [
+      43.4,
+      40.4,
+      19.4,
+      25.2,
+      30.7
+    ],
+    "_chromas": [
+      0.238,
+      0.149,
+      0.104,
+      0.079,
+      0.174,
+      0.098
+    ],
+    "_lightnesses": [
+      0.581,
+      0.941,
+      0.548,
+      0.673,
+      0.541,
+      0.813
+    ]
+  },
+  {
+    "id": "qual19",
+    "name": "炫彩远空",
+    "type": "qualitative",
+    "count": 6,
+    "spacing_uniformity": 0.016,
+    "chroma_uniformity": 0.761,
+    "lightness_span": 0.363,
+    "span_score": 1.0,
+    "avg_distinguishability": 28.6,
+    "dist_score": 1.0,
+    "harmony_score": 0.596,
+    "_consecutive_dEs": [
+      35.8,
+      37.1,
+      38.9,
+      41.4,
+      19.3
+    ],
+    "_chromas": [
+      0.116,
+      0.089,
+      0.238,
+      0.147,
+      0.14,
+      0.059
+    ],
+    "_lightnesses": [
+      0.537,
+      0.844,
+      0.581,
+      0.9,
+      0.572,
+      0.71
+    ]
+  },
+  {
+    "id": "div04",
+    "name": "焰阳流金",
+    "type": "diverging",
+    "count": 7,
+    "spacing_uniformity": 0.007,
+    "chroma_uniformity": 0.772,
+    "lightness_span": 0.556,
+    "span_score": 1.0,
+    "avg_distinguishability": 30.1,
+    "dist_score": 1.0,
+    "harmony_score": 0.595,
+    "_consecutive_dEs": [
+      13.0,
+      5.9,
+      41.5,
+      14.9,
+      7.3,
+      16.3
+    ],
+    "_chromas": [
+      0.129,
+      0.167,
+      0.178,
+      0.003,
+      0.148,
+      0.149,
+      0.142
+    ],
+    "_lightnesses": [
+      0.409,
+      0.532,
+      0.59,
+      0.965,
+      0.939,
+      0.867,
+      0.704
+    ]
+  },
+  {
+    "id": "div14",
+    "name": "森影深红",
+    "type": "diverging",
+    "count": 8,
+    "spacing_uniformity": 0.008,
+    "chroma_uniformity": 0.736,
+    "lightness_span": 0.566,
+    "span_score": 1.0,
+    "avg_distinguishability": 29.1,
+    "dist_score": 1.0,
+    "harmony_score": 0.587,
+    "_consecutive_dEs": [
+      4.1,
+      13.3,
+      33.9,
+      4.9,
+      33.1,
+      11.1,
+      13.2
+    ],
+    "_chromas": [
+      0.102,
+      0.073,
+      0.11,
+      0.0,
+      0.009,
+      0.132,
+      0.189,
+      0.133
+    ],
+    "_lightnesses": [
+      0.482,
+      0.506,
+      0.632,
+      0.952,
+      0.904,
+      0.601,
+      0.505,
+      0.386
+    ]
+  },
+  {
+    "id": "qual01",
+    "name": "炽彩律动",
+    "type": "qualitative",
+    "count": 7,
+    "spacing_uniformity": 0.015,
+    "chroma_uniformity": 0.734,
+    "lightness_span": 0.297,
+    "span_score": 0.991,
+    "avg_distinguishability": 23.0,
+    "dist_score": 1.0,
+    "harmony_score": 0.587,
+    "_consecutive_dEs": [
+      33.4,
+      19.3,
+      11.0,
+      20.4,
+      22.9,
+      33.7
+    ],
+    "_chromas": [
+      0.238,
+      0.097,
+      0.153,
+      0.078,
+      0.14,
+      0.133,
+      0.032
+    ],
+    "_lightnesses": [
+      0.581,
+      0.582,
+      0.679,
+      0.66,
+      0.572,
+      0.698,
+      0.401
+    ]
+  },
+  {
+    "id": "qual02",
+    "name": "沉稳古韵",
+    "type": "qualitative",
+    "count": 6,
+    "spacing_uniformity": 0.015,
+    "chroma_uniformity": 0.726,
+    "lightness_span": 0.642,
+    "span_score": 1.0,
+    "avg_distinguishability": 33.1,
+    "dist_score": 1.0,
+    "harmony_score": 0.587,
+    "_consecutive_dEs": [
+      33.7,
+      22.1,
+      46.6,
+      36.8,
+      28.7
+    ],
+    "_chromas": [
+      0.206,
+      0.086,
+      0.102,
+      0.083,
+      0.005,
+      0.05
+    ],
+    "_lightnesses": [
+      0.531,
+      0.324,
+      0.482,
+      0.941,
+      0.581,
+      0.299
+    ]
+  },
+  {
+    "id": "qual20",
+    "name": "夜金深影",
+    "type": "qualitative",
+    "count": 6,
+    "spacing_uniformity": 0.006,
+    "chroma_uniformity": 0.73,
+    "lightness_span": 0.426,
+    "span_score": 1.0,
+    "avg_distinguishability": 23.5,
+    "dist_score": 1.0,
+    "harmony_score": 0.585,
+    "_consecutive_dEs": [
+      47.9,
+      21.8,
+      17.6,
+      21.7,
+      10.6
+    ],
+    "_chromas": [
+      0.08,
+      0.142,
+      0.02,
+      0.187,
+      0.037,
+      0.04
+    ],
+    "_lightnesses": [
+      0.278,
+      0.704,
+      0.524,
+      0.532,
+      0.572,
+      0.654
+    ]
+  },
+  {
+    "id": "div01",
+    "name": "朱翠交辉",
+    "type": "diverging",
+    "count": 8,
+    "spacing_uniformity": 0.009,
+    "chroma_uniformity": 0.661,
+    "lightness_span": 0.555,
+    "span_score": 1.0,
+    "avg_distinguishability": 31.7,
+    "dist_score": 1.0,
+    "harmony_score": 0.568,
+    "_consecutive_dEs": [
+      8.9,
+      15.3,
+      37.6,
+      1.2,
+      14.2,
+      24.7,
+      18.1
+    ],
+    "_chromas": [
+      0.149,
+      0.189,
+      0.196,
+      0.003,
+      0.012,
+      0.071,
+      0.083,
+      0.04
+    ],
+    "_lightnesses": [
+      0.427,
+      0.505,
+      0.643,
+      0.965,
+      0.961,
+      0.833,
+      0.586,
+      0.41
+    ]
+  },
+  {
+    "id": "qual14",
+    "name": "晨光和风",
+    "type": "qualitative",
+    "count": 7,
+    "spacing_uniformity": 0.082,
+    "chroma_uniformity": 0.809,
+    "lightness_span": 0.221,
+    "span_score": 0.735,
+    "avg_distinguishability": 16.8,
+    "dist_score": 0.84,
+    "harmony_score": 0.546,
+    "_consecutive_dEs": [
+      17.9,
+      16.6,
+      25.6,
+      21.2,
+      15.5,
+      19.2
+    ],
+    "_chromas": [
+      0.051,
+      0.023,
+      0.147,
+      0.142,
+      0.02,
+      0.059,
+      0.089
+    ],
+    "_lightnesses": [
+      0.743,
+      0.912,
+      0.9,
+      0.692,
+      0.846,
+      0.71,
+      0.844
+    ]
+  },
+  {
+    "id": "div02",
+    "name": "炎青对映",
+    "type": "diverging",
+    "count": 8,
+    "spacing_uniformity": 0.005,
+    "chroma_uniformity": 0.569,
+    "lightness_span": 0.644,
+    "span_score": 1.0,
+    "avg_distinguishability": 32.6,
+    "dist_score": 1.0,
+    "harmony_score": 0.544,
+    "_consecutive_dEs": [
+      4.1,
+      8.6,
+      37.6,
+      1.4,
+      12.9,
+      16.3,
+      35.9
+    ],
+    "_chromas": [
+      0.204,
+      0.238,
+      0.196,
+      0.003,
+      0.0,
+      0.055,
+      0.075,
+      0.093
+    ],
+    "_lightnesses": [
+      0.559,
+      0.581,
+      0.643,
+      0.965,
+      0.952,
+      0.835,
+      0.675,
+      0.321
+    ]
+  },
+  {
+    "id": "div08",
+    "name": "青翠生辉",
+    "type": "diverging",
+    "count": 8,
+    "spacing_uniformity": 0.047,
+    "chroma_uniformity": 0.692,
+    "lightness_span": 0.183,
+    "span_score": 0.609,
+    "avg_distinguishability": 13.5,
+    "dist_score": 0.675,
+    "harmony_score": 0.446,
+    "_consecutive_dEs": [
+      6.2,
+      9.4,
+      3.9,
+      17.7,
+      2.9,
+      7.2,
+      7.1
+    ],
+    "_chromas": [
+      0.078,
+      0.06,
+      0.02,
+      0.004,
+      0.163,
+      0.178,
+      0.173,
+      0.153
+    ],
+    "_lightnesses": [
+      0.66,
+      0.72,
+      0.804,
+      0.773,
+      0.843,
+      0.819,
+      0.747,
+      0.679
+    ]
+  }
+]

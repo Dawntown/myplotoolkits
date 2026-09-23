@@ -1,0 +1,750 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="3120" viewBox="0 0 980 3120" style="background:#FAFAFA">
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }</style>
+<text x="20" y="50" font-size="20" fill="#1A1A1A" font-weight="700" text-anchor="start">中国色色板和谐度排名 · 60 套色板按和谐度排序</text>
+<text x="20" y="70" font-size="11" fill="#666666" font-weight="400" text-anchor="start">和谐度 = 0.35×间距均匀度 + 0.25×饱和度均匀度 + 0.20×亮度跨度 + 0.20×区分度</text>
+<text x="20" y="130" font-size="12" fill="#999999" font-weight="400" text-anchor="start">1</text>
+<text x="50" y="122" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">晴岚碧水</text>
+<text x="50" y="137" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq15 · sequential</text>
+<rect x="320" y="105" width="50" height="40" fill="#D4E5EF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="105" width="50" height="40" fill="#BCD4E7" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="105" width="50" height="40" fill="#A3BBDB" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="105" width="50" height="40" fill="#8AABCC" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="105" width="50" height="40" fill="#5AA4AE" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="105" width="50" height="40" fill="#108B96" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="105" width="50" height="40" fill="#006D87" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="122" font-size="14" fill="#0A8A5E" font-weight="700" text-anchor="start">0.733</text>
+<text x="840" y="137" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.31</text>
+<text x="20" y="180" font-size="12" fill="#999999" font-weight="400" text-anchor="start">2</text>
+<text x="50" y="172" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">古陶温光</text>
+<text x="50" y="187" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq19 · sequential</text>
+<rect x="320" y="155" width="50" height="40" fill="#F5F2E9" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="155" width="50" height="40" fill="#DFD7C2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="155" width="50" height="40" fill="#C4B798" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="155" width="50" height="40" fill="#BFA782" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="155" width="50" height="40" fill="#A9A082" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="155" width="50" height="40" fill="#9E8C6B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="155" width="50" height="40" fill="#887657" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="155" width="50" height="40" fill="#7C623F" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="172" font-size="14" fill="#0A8A5E" font-weight="700" text-anchor="start">0.702</text>
+<text x="840" y="187" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.21</text>
+<text x="20" y="230" font-size="12" fill="#999999" font-weight="400" text-anchor="start">3</text>
+<text x="50" y="222" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">翠隐山庭</text>
+<text x="50" y="237" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq13 · sequential</text>
+<rect x="320" y="205" width="50" height="40" fill="#D5EBE1" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="205" width="50" height="40" fill="#B1D5C8" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="205" width="50" height="40" fill="#99BCAC" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="205" width="50" height="40" fill="#80A492" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="205" width="50" height="40" fill="#68945C" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="205" width="50" height="40" fill="#4C8045" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="205" width="50" height="40" fill="#4F6F46" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="205" width="50" height="40" fill="#446A37" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="720" y="205" width="50" height="40" fill="#2A6E3F" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="222" font-size="14" fill="#0A8A5E" font-weight="700" text-anchor="start">0.689</text>
+<text x="840" y="237" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.16</text>
+<text x="20" y="280" font-size="12" fill="#999999" font-weight="400" text-anchor="start">4</text>
+<text x="50" y="272" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">翠微森语</text>
+<text x="50" y="287" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq09 · sequential</text>
+<rect x="320" y="255" width="50" height="40" fill="#EDF1BB" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="255" width="50" height="40" fill="#E3EB98" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="255" width="50" height="40" fill="#D8DE8A" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="255" width="50" height="40" fill="#CDD171" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="255" width="50" height="40" fill="#C0D695" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="255" width="50" height="40" fill="#A9BE7B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="255" width="50" height="40" fill="#779649" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="255" width="50" height="40" fill="#5D7259" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="720" y="255" width="50" height="40" fill="#4F6F46" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="770" y="255" width="50" height="40" fill="#2A6E3F" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="272" font-size="14" fill="#0A8A5E" font-weight="700" text-anchor="start">0.662</text>
+<text x="840" y="287" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.07</text>
+<text x="20" y="330" font-size="12" fill="#999999" font-weight="400" text-anchor="start">5</text>
+<text x="50" y="322" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">云碧深渊</text>
+<text x="50" y="337" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq16 · sequential</text>
+<rect x="320" y="305" width="50" height="40" fill="#A2D2E2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="305" width="50" height="40" fill="#87C0CA" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="305" width="50" height="40" fill="#5AA4AE" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="305" width="50" height="40" fill="#108B96" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="305" width="50" height="40" fill="#4994C4" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="305" width="50" height="40" fill="#006D87" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="305" width="50" height="40" fill="#12264F" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="322" font-size="14" fill="#0A8A5E" font-weight="700" text-anchor="start">0.655</text>
+<text x="840" y="337" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.03</text>
+<text x="20" y="380" font-size="12" fill="#999999" font-weight="400" text-anchor="start">6</text>
+<text x="50" y="372" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">烟翠古韵</text>
+<text x="50" y="387" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div06 · diverging</text>
+<rect x="320" y="355" width="50" height="40" fill="#896D47" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="355" width="50" height="40" fill="#AC9F8A" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="355" width="50" height="40" fill="#C8B5B3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="355" width="50" height="40" fill="#F5F3F2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="355" width="50" height="40" fill="#EBEDDF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="355" width="50" height="40" fill="#BEC2BC" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="355" width="50" height="40" fill="#86908A" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="355" width="50" height="40" fill="#555F4D" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="372" font-size="14" fill="#0A8A5E" font-weight="700" text-anchor="start">0.655</text>
+<text x="840" y="387" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.04</text>
+<text x="20" y="430" font-size="12" fill="#999999" font-weight="400" text-anchor="start">7</text>
+<text x="50" y="422" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">紫韵花影</text>
+<text x="50" y="437" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq03 · sequential</text>
+<rect x="320" y="405" width="50" height="40" fill="#F0CFE3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="405" width="50" height="40" fill="#DCC7E1" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="405" width="50" height="40" fill="#E4B8D5" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="405" width="50" height="40" fill="#BBA1CB" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="405" width="50" height="40" fill="#A67EB7" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="405" width="50" height="40" fill="#7D5284" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="405" width="50" height="40" fill="#663D74" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="405" width="50" height="40" fill="#420B2F" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="422" font-size="14" fill="#0A8A5E" font-weight="700" text-anchor="start">0.653</text>
+<text x="840" y="437" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.04</text>
+<text x="20" y="480" font-size="12" fill="#999999" font-weight="400" text-anchor="start">8</text>
+<text x="50" y="472" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">柔沙古调</text>
+<text x="50" y="487" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq11 · sequential</text>
+<rect x="320" y="455" width="50" height="40" fill="#F5F2E9" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="455" width="50" height="40" fill="#EAE4D1" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="455" width="50" height="40" fill="#DFD6B8" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="455" width="50" height="40" fill="#D5C8A0" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="455" width="50" height="40" fill="#BFA670" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="455" width="50" height="40" fill="#AA8E59" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="455" width="50" height="40" fill="#7C5B3E" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="472" font-size="14" fill="#0A8A5E" font-weight="700" text-anchor="start">0.653</text>
+<text x="840" y="487" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.05</text>
+<text x="20" y="530" font-size="12" fill="#999999" font-weight="400" text-anchor="start">9</text>
+<text x="50" y="522" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">金缕朝霞</text>
+<text x="50" y="537" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq08 · sequential</text>
+<rect x="320" y="505" width="50" height="40" fill="#FFF799" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="505" width="50" height="40" fill="#FEDC5E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="505" width="50" height="40" fill="#F2C867" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="505" width="50" height="40" fill="#E5A84B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="505" width="50" height="40" fill="#DDB078" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="505" width="50" height="40" fill="#CB523E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="505" width="50" height="40" fill="#B13B2E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="505" width="50" height="40" fill="#873424" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="522" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.650</text>
+<text x="840" y="537" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.03</text>
+<text x="20" y="580" font-size="12" fill="#999999" font-weight="400" text-anchor="start">10</text>
+<text x="50" y="572" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">琥珀流光</text>
+<text x="50" y="587" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq10 · sequential</text>
+<rect x="320" y="555" width="50" height="40" fill="#FFFBC7" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="555" width="50" height="40" fill="#F7EEAD" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="555" width="50" height="40" fill="#ECE093" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="555" width="50" height="40" fill="#D6C560" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="555" width="50" height="40" fill="#C0AD5E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="555" width="50" height="40" fill="#AA9649" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="555" width="50" height="40" fill="#8F3D2C" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="572" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.650</text>
+<text x="840" y="587" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.02</text>
+<text x="20" y="630" font-size="12" fill="#999999" font-weight="400" text-anchor="start">11</text>
+<text x="50" y="622" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">碧霄流澈</text>
+<text x="50" y="637" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq17 · sequential</text>
+<rect x="320" y="605" width="50" height="40" fill="#D4E5EF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="605" width="50" height="40" fill="#BCD4E7" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="605" width="50" height="40" fill="#A3BBDB" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="605" width="50" height="40" fill="#88ABDA" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="605" width="50" height="40" fill="#6F94CD" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="605" width="50" height="40" fill="#4994C4" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="605" width="50" height="40" fill="#106898" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="605" width="50" height="40" fill="#003D74" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="622" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.650</text>
+<text x="840" y="637" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.07</text>
+<text x="20" y="680" font-size="12" fill="#999999" font-weight="400" text-anchor="start">12</text>
+<text x="50" y="672" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">秋林暖阳</text>
+<text x="50" y="687" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div11 · diverging</text>
+<rect x="320" y="655" width="50" height="40" fill="#5D7259" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="655" width="50" height="40" fill="#779649" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="655" width="50" height="40" fill="#A9BE7B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="655" width="50" height="40" fill="#C0D695" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="655" width="50" height="40" fill="#F0C2A2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="655" width="50" height="40" fill="#D9883D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="655" width="50" height="40" fill="#DD6B4F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="655" width="50" height="40" fill="#B93A26" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="672" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.650</text>
+<text x="840" y="687" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.09</text>
+<text x="20" y="730" font-size="12" fill="#999999" font-weight="400" text-anchor="start">13</text>
+<text x="50" y="722" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">缥缈青岚</text>
+<text x="50" y="737" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq12 · sequential</text>
+<rect x="320" y="705" width="50" height="40" fill="#EBEEE8" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="705" width="50" height="40" fill="#EAEEF1" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="705" width="50" height="40" fill="#D5EBE1" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="705" width="50" height="40" fill="#B1D5C8" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="705" width="50" height="40" fill="#99BCAC" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="705" width="50" height="40" fill="#80A492" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="705" width="50" height="40" fill="#6B7D73" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="722" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.647</text>
+<text x="840" y="737" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.08</text>
+<text x="20" y="780" font-size="12" fill="#999999" font-weight="400" text-anchor="start">14</text>
+<text x="50" y="772" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">青翠田野</text>
+<text x="50" y="787" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div09 · diverging</text>
+<rect x="320" y="755" width="50" height="40" fill="#AA8534" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="755" width="50" height="40" fill="#B6A014" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="755" width="50" height="40" fill="#D8DE8A" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="755" width="50" height="40" fill="#EDF1BB" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="755" width="50" height="40" fill="#ECEBC2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="755" width="50" height="40" fill="#A9BE7B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="755" width="50" height="40" fill="#68945C" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="755" width="50" height="40" fill="#2A6E3F" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="772" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.647</text>
+<text x="840" y="787" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.03</text>
+<text x="20" y="830" font-size="12" fill="#999999" font-weight="400" text-anchor="start">15</text>
+<text x="50" y="822" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">黛影流沙</text>
+<text x="50" y="837" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div16 · diverging</text>
+<rect x="320" y="805" width="50" height="40" fill="#13393E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="805" width="50" height="40" fill="#354E6B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="805" width="50" height="40" fill="#98B6C2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="805" width="50" height="40" fill="#EAE5E3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="805" width="50" height="40" fill="#B49273" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="805" width="50" height="40" fill="#94784F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="805" width="50" height="40" fill="#5F4321" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="822" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.646</text>
+<text x="840" y="837" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="880" font-size="12" fill="#999999" font-weight="400" text-anchor="start">16</text>
+<text x="50" y="872" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">焰霞飞舞</text>
+<text x="50" y="887" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq07 · sequential</text>
+<rect x="320" y="855" width="50" height="40" fill="#FFF799" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="855" width="50" height="40" fill="#F5B087" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="855" width="50" height="40" fill="#ED6D3D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="855" width="50" height="40" fill="#E94829" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="855" width="50" height="40" fill="#B93A26" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="855" width="50" height="40" fill="#822327" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="872" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.644</text>
+<text x="840" y="887" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.06</text>
+<text x="20" y="930" font-size="12" fill="#999999" font-weight="400" text-anchor="start">17</text>
+<text x="50" y="922" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">苍林碧落</text>
+<text x="50" y="937" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq14 · sequential</text>
+<rect x="320" y="905" width="50" height="40" fill="#EDF1BB" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="905" width="50" height="40" fill="#C0D695" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="905" width="50" height="40" fill="#A9BE7B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="905" width="50" height="40" fill="#779649" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="905" width="50" height="40" fill="#4C8045" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="905" width="50" height="40" fill="#4F6F46" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="905" width="50" height="40" fill="#3F503B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="905" width="50" height="40" fill="#2A6E3F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="720" y="905" width="50" height="40" fill="#1E2732" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="922" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.644</text>
+<text x="840" y="937" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.03</text>
+<text x="20" y="980" font-size="12" fill="#999999" font-weight="400" text-anchor="start">18</text>
+<text x="50" y="972" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">深海黛影</text>
+<text x="50" y="987" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq18 · sequential</text>
+<rect x="320" y="955" width="50" height="40" fill="#AED0EE" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="955" width="50" height="40" fill="#6E9BC5" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="955" width="50" height="40" fill="#354E6B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="955" width="50" height="40" fill="#003460" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="955" width="50" height="40" fill="#19325F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="955" width="50" height="40" fill="#1A2847" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="955" width="50" height="40" fill="#13393E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="955" width="50" height="40" fill="#2C2F3B" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="972" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.644</text>
+<text x="840" y="987" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.02</text>
+<text x="20" y="1030" font-size="12" fill="#999999" font-weight="400" text-anchor="start">19</text>
+<text x="50" y="1022" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">曦光流金</text>
+<text x="50" y="1037" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq06 · sequential</text>
+<rect x="320" y="1005" width="50" height="40" fill="#FFF799" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1005" width="50" height="40" fill="#FFEE6F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1005" width="50" height="40" fill="#ECD452" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1005" width="50" height="40" fill="#B6A014" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1005" width="50" height="40" fill="#8B7042" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1022" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.642</text>
+<text x="840" y="1037" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.03</text>
+<text x="20" y="1080" font-size="12" fill="#999999" font-weight="400" text-anchor="start">20</text>
+<text x="50" y="1072" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">樱霞晕彩</text>
+<text x="50" y="1087" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq01 · sequential</text>
+<rect x="320" y="1055" width="50" height="40" fill="#F9D3E3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1055" width="50" height="40" fill="#EFC4CE" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1055" width="50" height="40" fill="#E3ADB9" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1055" width="50" height="40" fill="#D9A0B3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1055" width="50" height="40" fill="#CF929E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1055" width="50" height="40" fill="#C25160" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1055" width="50" height="40" fill="#A35F65" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="1055" width="50" height="40" fill="#662B2F" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1072" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.641</text>
+<text x="840" y="1087" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.03</text>
+<text x="20" y="1130" font-size="12" fill="#999999" font-weight="400" text-anchor="start">21</text>
+<text x="50" y="1122" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">绯影红裳</text>
+<text x="50" y="1137" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq04 · sequential</text>
+<rect x="320" y="1105" width="50" height="40" fill="#F9D3E3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1105" width="50" height="40" fill="#F0CFE3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1105" width="50" height="40" fill="#F091A0" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1105" width="50" height="40" fill="#DC6B82" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1105" width="50" height="40" fill="#C35C5D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1105" width="50" height="40" fill="#B27777" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1105" width="50" height="40" fill="#A35F65" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="1105" width="50" height="40" fill="#95302E" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1122" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.640</text>
+<text x="840" y="1137" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.06</text>
+<text x="20" y="1180" font-size="12" fill="#999999" font-weight="400" text-anchor="start">22</text>
+<text x="50" y="1172" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">暮烟紫岚</text>
+<text x="50" y="1187" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div05 · diverging</text>
+<rect x="320" y="1155" width="50" height="40" fill="#9A6655" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1155" width="50" height="40" fill="#A46244" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1155" width="50" height="40" fill="#BC836B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1155" width="50" height="40" fill="#C8B6BB" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1155" width="50" height="40" fill="#D3CCD6" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1155" width="50" height="40" fill="#9B8EA9" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1155" width="50" height="40" fill="#6B798E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="1155" width="50" height="40" fill="#354E6B" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1172" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.636</text>
+<text x="840" y="1187" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.04</text>
+<text x="20" y="1230" font-size="12" fill="#999999" font-weight="400" text-anchor="start">23</text>
+<text x="50" y="1222" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">静谧行旅</text>
+<text x="50" y="1237" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual17 · qualitative</text>
+<rect x="320" y="1205" width="50" height="40" fill="#B2BFC3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1205" width="50" height="40" fill="#5D8351" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1205" width="50" height="40" fill="#106898" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1205" width="50" height="40" fill="#9E4E56" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1205" width="50" height="40" fill="#AA8E59" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1205" width="50" height="40" fill="#9C8D9B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1205" width="50" height="40" fill="#68361A" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1222" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.634</text>
+<text x="840" y="1237" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.03</text>
+<text x="20" y="1280" font-size="12" fill="#999999" font-weight="400" text-anchor="start">24</text>
+<text x="50" y="1272" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">海天沙影</text>
+<text x="50" y="1287" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div17 · diverging</text>
+<rect x="320" y="1255" width="50" height="40" fill="#003460" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1255" width="50" height="40" fill="#2E59A7" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1255" width="50" height="40" fill="#6E9BC5" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1255" width="50" height="40" fill="#98B6C2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1255" width="50" height="40" fill="#EFEFEF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1255" width="50" height="40" fill="#B49273" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1255" width="50" height="40" fill="#94784F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="1255" width="50" height="40" fill="#775039" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="720" y="1255" width="50" height="40" fill="#5F4321" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1272" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.631</text>
+<text x="840" y="1287" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.02</text>
+<text x="20" y="1330" font-size="12" fill="#999999" font-weight="400" text-anchor="start">25</text>
+<text x="50" y="1322" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">柔绿粉蓝</text>
+<text x="50" y="1337" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual07 · qualitative</text>
+<rect x="320" y="1305" width="50" height="40" fill="#F9D3E3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1305" width="50" height="40" fill="#68945C" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1305" width="50" height="40" fill="#D5B45C" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1305" width="50" height="40" fill="#AED0EE" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1322" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.630</text>
+<text x="840" y="1337" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.02</text>
+<text x="20" y="1380" font-size="12" fill="#999999" font-weight="400" text-anchor="start">26</text>
+<text x="50" y="1372" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">林火秋晖</text>
+<text x="50" y="1387" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div12 · diverging</text>
+<rect x="320" y="1355" width="50" height="40" fill="#4F6F46" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1355" width="50" height="40" fill="#779649" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1355" width="50" height="40" fill="#C0D695" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1355" width="50" height="40" fill="#EDF1BB" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1355" width="50" height="40" fill="#EAE5E3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1355" width="50" height="40" fill="#F0C2A2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1355" width="50" height="40" fill="#D9883D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="1355" width="50" height="40" fill="#D24735" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="720" y="1355" width="50" height="40" fill="#822327" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1372" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.622</text>
+<text x="840" y="1387" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.05</text>
+<text x="20" y="1430" font-size="12" fill="#999999" font-weight="400" text-anchor="start">27</text>
+<text x="50" y="1422" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">花园晨曲</text>
+<text x="50" y="1437" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual08 · qualitative</text>
+<rect x="320" y="1405" width="50" height="40" fill="#F091A0" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1405" width="50" height="40" fill="#FEDC5E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1405" width="50" height="40" fill="#68945C" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1405" width="50" height="40" fill="#6E9BC5" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1405" width="50" height="40" fill="#BBA1CB" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1405" width="50" height="40" fill="#F5B087" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1422" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.622</text>
+<text x="840" y="1437" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.02</text>
+<text x="20" y="1480" font-size="12" fill="#999999" font-weight="400" text-anchor="start">28</text>
+<text x="50" y="1472" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">春日花语</text>
+<text x="50" y="1487" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual10 · qualitative</text>
+<rect x="320" y="1455" width="50" height="40" fill="#EDF1BB" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1455" width="50" height="40" fill="#D4E5EF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1455" width="50" height="40" fill="#9BB496" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1455" width="50" height="40" fill="#F6BEC8" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1455" width="50" height="40" fill="#D6C560" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1455" width="50" height="40" fill="#6C8650" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1455" width="50" height="40" fill="#F29A76" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1472" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.621</text>
+<text x="840" y="1487" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.04</text>
+<text x="20" y="1530" font-size="12" fill="#999999" font-weight="400" text-anchor="start">29</text>
+<text x="50" y="1522" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">晨露花园</text>
+<text x="50" y="1537" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual11 · qualitative</text>
+<rect x="320" y="1505" width="50" height="40" fill="#E3EB98" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1505" width="50" height="40" fill="#D4E5EF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1505" width="50" height="40" fill="#FEDC5E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1505" width="50" height="40" fill="#6C8650" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1505" width="50" height="40" fill="#E67762" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1505" width="50" height="40" fill="#A2D2E2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1505" width="50" height="40" fill="#BA79B1" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1522" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.621</text>
+<text x="840" y="1537" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.02</text>
+<text x="20" y="1580" font-size="12" fill="#999999" font-weight="400" text-anchor="start">30</text>
+<text x="50" y="1572" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">花园晨曦</text>
+<text x="50" y="1587" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual15 · qualitative</text>
+<rect x="320" y="1555" width="50" height="40" fill="#EDF1BB" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1555" width="50" height="40" fill="#779649" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1555" width="50" height="40" fill="#D23918" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1555" width="50" height="40" fill="#A9BE7B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1555" width="50" height="40" fill="#F091A0" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1555" width="50" height="40" fill="#4F6F46" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1555" width="50" height="40" fill="#9B8EA9" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="1555" width="50" height="40" fill="#B6A014" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1572" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.620</text>
+<text x="840" y="1587" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.03</text>
+<text x="20" y="1630" font-size="12" fill="#999999" font-weight="400" text-anchor="start">31</text>
+<text x="50" y="1622" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">桃影轻霞</text>
+<text x="50" y="1637" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq02 · sequential</text>
+<rect x="320" y="1605" width="50" height="40" fill="#F9D3E3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1605" width="50" height="40" fill="#ECB0C1" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1605" width="50" height="40" fill="#F6BEC8" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1605" width="50" height="40" fill="#DD7694" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1605" width="50" height="40" fill="#B83570" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1605" width="50" height="40" fill="#A73766" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1605" width="50" height="40" fill="#903754" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1622" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.619</text>
+<text x="840" y="1637" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.03</text>
+<text x="20" y="1680" font-size="12" fill="#999999" font-weight="400" text-anchor="start">32</text>
+<text x="50" y="1672" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">柔彩暖夏</text>
+<text x="50" y="1687" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual05 · qualitative</text>
+<rect x="320" y="1655" width="50" height="40" fill="#C12C1F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1655" width="50" height="40" fill="#FFF799" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1655" width="50" height="40" fill="#A6559D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1655" width="50" height="40" fill="#F0C2A2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1655" width="50" height="40" fill="#6E9BC5" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1655" width="50" height="40" fill="#D6BC46" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1672" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.619</text>
+<text x="840" y="1687" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="1730" font-size="12" fill="#999999" font-weight="400" text-anchor="start">33</text>
+<text x="50" y="1722" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">炫动花火</text>
+<text x="50" y="1737" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual13 · qualitative</text>
+<rect x="320" y="1705" width="50" height="40" fill="#F5B087" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1705" width="50" height="40" fill="#003460" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1705" width="50" height="40" fill="#C3D94E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1705" width="50" height="40" fill="#BA79B1" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1705" width="50" height="40" fill="#446A37" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1705" width="50" height="40" fill="#E94829" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1705" width="50" height="40" fill="#88ABDA" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="1705" width="50" height="40" fill="#D6C560" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1722" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.618</text>
+<text x="840" y="1737" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="1780" font-size="12" fill="#999999" font-weight="400" text-anchor="start">34</text>
+<text x="50" y="1772" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">晨曦海岸</text>
+<text x="50" y="1787" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div10 · diverging</text>
+<rect x="320" y="1755" width="50" height="40" fill="#FEDC5E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1755" width="50" height="40" fill="#F7EEAD" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1755" width="50" height="40" fill="#EAE4D1" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1755" width="50" height="40" fill="#BEB1AA" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1755" width="50" height="40" fill="#EFEFEF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1755" width="50" height="40" fill="#AED0EE" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1755" width="50" height="40" fill="#6E9BC5" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="1755" width="50" height="40" fill="#12507B" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1772" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.617</text>
+<text x="840" y="1787" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.03</text>
+<text x="20" y="1830" font-size="12" fill="#999999" font-weight="400" text-anchor="start">35</text>
+<text x="50" y="1822" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">烈彩纷呈</text>
+<text x="50" y="1837" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual04 · qualitative</text>
+<rect x="320" y="1805" width="50" height="40" fill="#C8161D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1805" width="50" height="40" fill="#003460" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1805" width="50" height="40" fill="#B6A014" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1805" width="50" height="40" fill="#779649" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1805" width="50" height="40" fill="#A6559D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1805" width="50" height="40" fill="#FEDC5E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1805" width="50" height="40" fill="#94784F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="1805" width="50" height="40" fill="#6E9BC5" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1822" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.614</text>
+<text x="840" y="1837" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="1880" font-size="12" fill="#999999" font-weight="400" text-anchor="start">36</text>
+<text x="50" y="1872" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">秋暮深调</text>
+<text x="50" y="1887" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual16 · qualitative</text>
+<rect x="320" y="1855" width="50" height="40" fill="#BD8253" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1855" width="50" height="40" fill="#D2A36C" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1855" width="50" height="40" fill="#A7AAA1" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1855" width="50" height="40" fill="#6CA8AF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1855" width="50" height="40" fill="#903754" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1855" width="50" height="40" fill="#C4B798" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1855" width="50" height="40" fill="#775039" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1872" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.614</text>
+<text x="840" y="1887" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="1930" font-size="12" fill="#999999" font-weight="400" text-anchor="start">37</text>
+<text x="50" y="1922" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">山翠沉墨</text>
+<text x="50" y="1937" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq20 · sequential</text>
+<rect x="320" y="1905" width="50" height="40" fill="#585248" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1905" width="50" height="40" fill="#46433B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1905" width="50" height="40" fill="#6D5C3D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1905" width="50" height="40" fill="#8B7042" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1905" width="50" height="40" fill="#A9A773" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1905" width="50" height="40" fill="#CDD171" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1905" width="50" height="40" fill="#B7D332" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="1905" width="50" height="40" fill="#84A729" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1922" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.613</text>
+<text x="840" y="1937" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.07</text>
+<text x="20" y="1980" font-size="12" fill="#999999" font-weight="400" text-anchor="start">38</text>
+<text x="50" y="1972" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">幽兰绀紫</text>
+<text x="50" y="1987" font-size="9" fill="#666666" font-weight="400" text-anchor="start">seq05 · sequential</text>
+<rect x="320" y="1955" width="50" height="40" fill="#D3CCD6" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="1955" width="50" height="40" fill="#F0CFE3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="1955" width="50" height="40" fill="#CE93BF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="1955" width="50" height="40" fill="#A6559D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="1955" width="50" height="40" fill="#8A1874" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="1955" width="50" height="40" fill="#6C216D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="1955" width="50" height="40" fill="#422256" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="1972" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.611</text>
+<text x="840" y="1987" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.04</text>
+<text x="20" y="2030" font-size="12" fill="#999999" font-weight="400" text-anchor="start">39</text>
+<text x="50" y="2022" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">绿砂炽焰</text>
+<text x="50" y="2037" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div13 · diverging</text>
+<rect x="320" y="2005" width="50" height="40" fill="#2A6E3F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2005" width="50" height="40" fill="#4F6F46" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2005" width="50" height="40" fill="#779649" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2005" width="50" height="40" fill="#EAE5E3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2005" width="50" height="40" fill="#F0C2A2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2005" width="50" height="40" fill="#D9883D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="2005" width="50" height="40" fill="#CC5D20" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2022" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.611</text>
+<text x="840" y="2037" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="2080" font-size="12" fill="#999999" font-weight="400" text-anchor="start">40</text>
+<text x="50" y="2072" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">樱紫幻梦</text>
+<text x="50" y="2087" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div07 · diverging</text>
+<rect x="320" y="2055" width="50" height="40" fill="#5F4321" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2055" width="50" height="40" fill="#775039" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2055" width="50" height="40" fill="#94784F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2055" width="50" height="40" fill="#EFEFEF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2055" width="50" height="40" fill="#ECB0C1" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2055" width="50" height="40" fill="#DD7694" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="2055" width="50" height="40" fill="#A76283" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="2055" width="50" height="40" fill="#8A1874" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="720" y="2055" width="50" height="40" fill="#663D74" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2072" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.610</text>
+<text x="840" y="2087" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="2130" font-size="12" fill="#999999" font-weight="400" text-anchor="start">41</text>
+<text x="50" y="2122" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">碧空炽阳</text>
+<text x="50" y="2137" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div19 · diverging</text>
+<rect x="320" y="2105" width="50" height="40" fill="#003460" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2105" width="50" height="40" fill="#2E59A7" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2105" width="50" height="40" fill="#6E9BC5" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2105" width="50" height="40" fill="#AED0EE" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2105" width="50" height="40" fill="#EFEFEF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2105" width="50" height="40" fill="#F5F3F2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="2105" width="50" height="40" fill="#F0C2A2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="2105" width="50" height="40" fill="#DB9C5E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="720" y="2105" width="50" height="40" fill="#D9883D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="770" y="2105" width="50" height="40" fill="#CC5D20" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2122" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.609</text>
+<text x="840" y="2137" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.03</text>
+<text x="20" y="2180" font-size="12" fill="#999999" font-weight="400" text-anchor="start">42</text>
+<text x="50" y="2172" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">黛海玫瑰</text>
+<text x="50" y="2187" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div18 · diverging</text>
+<rect x="320" y="2155" width="50" height="40" fill="#13393E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2155" width="50" height="40" fill="#354E6B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2155" width="50" height="40" fill="#6E9BC5" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2155" width="50" height="40" fill="#98B6C2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2155" width="50" height="40" fill="#EAE5E3" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2155" width="50" height="40" fill="#DFE0D9" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="2155" width="50" height="40" fill="#F091A0" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="2155" width="50" height="40" fill="#DC6B82" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="720" y="2155" width="50" height="40" fill="#C35C5D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="770" y="2155" width="50" height="40" fill="#7C191E" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2172" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.607</text>
+<text x="840" y="2187" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.02</text>
+<text x="20" y="2230" font-size="12" fill="#999999" font-weight="400" text-anchor="start">43</text>
+<text x="50" y="2222" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">碧紫流金</text>
+<text x="50" y="2237" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div20 · diverging</text>
+<rect x="320" y="2205" width="50" height="40" fill="#003460" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2205" width="50" height="40" fill="#2E59A7" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2205" width="50" height="40" fill="#6C216D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2205" width="50" height="40" fill="#9B8EA9" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2205" width="50" height="40" fill="#F5F3F2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2205" width="50" height="40" fill="#FFEE6F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="2205" width="50" height="40" fill="#FEDC5E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="2205" width="50" height="40" fill="#B6A014" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="720" y="2205" width="50" height="40" fill="#8B7042" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2222" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.605</text>
+<text x="840" y="2237" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.02</text>
+<text x="20" y="2280" font-size="12" fill="#999999" font-weight="400" text-anchor="start">44</text>
+<text x="50" y="2272" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">明丽初夏</text>
+<text x="50" y="2287" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual12 · qualitative</text>
+<rect x="320" y="2255" width="50" height="40" fill="#106898" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2255" width="50" height="40" fill="#FEDC5E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2255" width="50" height="40" fill="#C12C1F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2255" width="50" height="40" fill="#6B798E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2255" width="50" height="40" fill="#D6C560" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2255" width="50" height="40" fill="#A67EB7" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="2255" width="50" height="40" fill="#9BB496" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2272" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.605</text>
+<text x="840" y="2287" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="2330" font-size="12" fill="#999999" font-weight="400" text-anchor="start">45</text>
+<text x="50" y="2322" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">秋水青岚</text>
+<text x="50" y="2337" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div15 · diverging</text>
+<rect x="320" y="2305" width="50" height="40" fill="#7D929F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2305" width="50" height="40" fill="#9BB496" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2305" width="50" height="40" fill="#B2B6B6" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2305" width="50" height="40" fill="#D4E5EF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2305" width="50" height="40" fill="#C9CFC1" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2305" width="50" height="40" fill="#A8B78C" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="2305" width="50" height="40" fill="#6C8650" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2322" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.604</text>
+<text x="840" y="2337" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.06</text>
+<text x="20" y="2380" font-size="12" fill="#999999" font-weight="400" text-anchor="start">46</text>
+<text x="50" y="2372" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">云霞远影</text>
+<text x="50" y="2387" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual18 · qualitative</text>
+<rect x="320" y="2355" width="50" height="40" fill="#E0E0D0" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2355" width="50" height="40" fill="#A8BF8F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2355" width="50" height="40" fill="#6F94CD" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2355" width="50" height="40" fill="#7C191E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2355" width="50" height="40" fill="#6C216D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2355" width="50" height="40" fill="#7A7B78" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2372" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.603</text>
+<text x="840" y="2387" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.02</text>
+<text x="20" y="2430" font-size="12" fill="#999999" font-weight="400" text-anchor="start">47</text>
+<text x="50" y="2422" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">金夜之境</text>
+<text x="50" y="2437" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual09 · qualitative</text>
+<rect x="320" y="2405" width="50" height="40" fill="#FFF799" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2405" width="50" height="40" fill="#E5A84B" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2405" width="50" height="40" fill="#BA5140" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2405" width="50" height="40" fill="#6B5458" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2405" width="50" height="40" fill="#12264F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2405" width="50" height="40" fill="#EBEEE8" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2422" font-size="14" fill="#D97706" font-weight="700" text-anchor="start">0.602</text>
+<text x="840" y="2437" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.00</text>
+<text x="20" y="2480" font-size="12" fill="#999999" font-weight="400" text-anchor="start">48</text>
+<text x="50" y="2472" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">绯绿相生</text>
+<text x="50" y="2487" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div03 · diverging</text>
+<rect x="320" y="2455" width="50" height="40" fill="#7C191E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2455" width="50" height="40" fill="#B81A35" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2455" width="50" height="40" fill="#C35C5D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2455" width="50" height="40" fill="#F5F3F2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2455" width="50" height="40" fill="#C0D695" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2455" width="50" height="40" fill="#779649" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="2455" width="50" height="40" fill="#2A6E3F" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2472" font-size="14" fill="#DC2626" font-weight="700" text-anchor="start">0.600</text>
+<text x="840" y="2487" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="2530" font-size="12" fill="#999999" font-weight="400" text-anchor="start">49</text>
+<text x="50" y="2522" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">冷暖交融</text>
+<text x="50" y="2537" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual06 · qualitative</text>
+<rect x="320" y="2505" width="50" height="40" fill="#9AA7B1" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2505" width="50" height="40" fill="#8F1D22" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2505" width="50" height="40" fill="#B4884D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2505" width="50" height="40" fill="#343041" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2505" width="50" height="40" fill="#EBEDDF" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2522" font-size="14" fill="#DC2626" font-weight="700" text-anchor="start">0.600</text>
+<text x="840" y="2537" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="2580" font-size="12" fill="#999999" font-weight="400" text-anchor="start">50</text>
+<text x="50" y="2572" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">炫彩盛夏</text>
+<text x="50" y="2587" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual03 · qualitative</text>
+<rect x="320" y="2555" width="50" height="40" fill="#E60012" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2555" width="50" height="40" fill="#FFEF6F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2555" width="50" height="40" fill="#4C8045" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2555" width="50" height="40" fill="#6E9BC5" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2555" width="50" height="40" fill="#B83570" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2555" width="50" height="40" fill="#F5B087" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2572" font-size="14" fill="#DC2626" font-weight="700" text-anchor="start">0.598</text>
+<text x="840" y="2587" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="2630" font-size="12" fill="#999999" font-weight="400" text-anchor="start">51</text>
+<text x="50" y="2622" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">炫彩远空</text>
+<text x="50" y="2637" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual19 · qualitative</text>
+<rect x="320" y="2605" width="50" height="40" fill="#3271AE" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2605" width="50" height="40" fill="#C0D695" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2605" width="50" height="40" fill="#E60012" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2605" width="50" height="40" fill="#FEDC5E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2605" width="50" height="40" fill="#A6559D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2605" width="50" height="40" fill="#8BA3C7" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2622" font-size="14" fill="#DC2626" font-weight="700" text-anchor="start">0.596</text>
+<text x="840" y="2637" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.02</text>
+<text x="20" y="2680" font-size="12" fill="#999999" font-weight="400" text-anchor="start">52</text>
+<text x="50" y="2672" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">焰阳流金</text>
+<text x="50" y="2687" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div04 · diverging</text>
+<rect x="320" y="2655" width="50" height="40" fill="#822327" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2655" width="50" height="40" fill="#B93A26" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2655" width="50" height="40" fill="#D24735" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2655" width="50" height="40" fill="#F5F3F2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2655" width="50" height="40" fill="#FFEE6F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2655" width="50" height="40" fill="#ECD452" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="2655" width="50" height="40" fill="#B6A014" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2672" font-size="14" fill="#DC2626" font-weight="700" text-anchor="start">0.595</text>
+<text x="840" y="2687" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="2730" font-size="12" fill="#999999" font-weight="400" text-anchor="start">53</text>
+<text x="50" y="2722" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">森影深红</text>
+<text x="50" y="2737" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div14 · diverging</text>
+<rect x="320" y="2705" width="50" height="40" fill="#2A6E3F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2705" width="50" height="40" fill="#4F6F46" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2705" width="50" height="40" fill="#779649" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2705" width="50" height="40" fill="#EFEFEF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2705" width="50" height="40" fill="#DFE0D9" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2705" width="50" height="40" fill="#C35C5D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="2705" width="50" height="40" fill="#B81A35" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="2705" width="50" height="40" fill="#7C191E" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2722" font-size="14" fill="#DC2626" font-weight="700" text-anchor="start">0.587</text>
+<text x="840" y="2737" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="2780" font-size="12" fill="#999999" font-weight="400" text-anchor="start">54</text>
+<text x="50" y="2772" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">炽彩律动</text>
+<text x="50" y="2787" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual01 · qualitative</text>
+<rect x="320" y="2755" width="50" height="40" fill="#E60012" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2755" width="50" height="40" fill="#108B96" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2755" width="50" height="40" fill="#84A729" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2755" width="50" height="40" fill="#AA8E59" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2755" width="50" height="40" fill="#A6559D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2755" width="50" height="40" fill="#D9883D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="2755" width="50" height="40" fill="#454659" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2772" font-size="14" fill="#DC2626" font-weight="700" text-anchor="start">0.587</text>
+<text x="840" y="2787" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="2830" font-size="12" fill="#999999" font-weight="400" text-anchor="start">55</text>
+<text x="50" y="2822" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">沉稳古韵</text>
+<text x="50" y="2837" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual02 · qualitative</text>
+<rect x="320" y="2805" width="50" height="40" fill="#C8161D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2805" width="50" height="40" fill="#19325F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2805" width="50" height="40" fill="#2A6E3F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2805" width="50" height="40" fill="#F7EEAD" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2805" width="50" height="40" fill="#7A7B78" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2805" width="50" height="40" fill="#422517" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2822" font-size="14" fill="#DC2626" font-weight="700" text-anchor="start">0.587</text>
+<text x="840" y="2837" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="2880" font-size="12" fill="#999999" font-weight="400" text-anchor="start">56</text>
+<text x="50" y="2872" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">夜金深影</text>
+<text x="50" y="2887" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual20 · qualitative</text>
+<rect x="320" y="2855" width="50" height="40" fill="#12264F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2855" width="50" height="40" fill="#B6A014" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2855" width="50" height="40" fill="#70695D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2855" width="50" height="40" fill="#C12C1F" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2855" width="50" height="40" fill="#6B798E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2855" width="50" height="40" fill="#A88787" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2872" font-size="14" fill="#DC2626" font-weight="700" text-anchor="start">0.585</text>
+<text x="840" y="2887" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="2930" font-size="12" fill="#999999" font-weight="400" text-anchor="start">57</text>
+<text x="50" y="2922" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">朱翠交辉</text>
+<text x="50" y="2937" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div01 · diverging</text>
+<rect x="320" y="2905" width="50" height="40" fill="#8F1D22" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2905" width="50" height="40" fill="#B81A35" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2905" width="50" height="40" fill="#EA5514" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2905" width="50" height="40" fill="#F5F3F2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2905" width="50" height="40" fill="#F5F2E9" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2905" width="50" height="40" fill="#C0D09D" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="2905" width="50" height="40" fill="#6C8650" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="2905" width="50" height="40" fill="#3F503B" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2922" font-size="14" fill="#DC2626" font-weight="700" text-anchor="start">0.568</text>
+<text x="840" y="2937" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="2980" font-size="12" fill="#999999" font-weight="400" text-anchor="start">58</text>
+<text x="50" y="2972" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">晨光和风</text>
+<text x="50" y="2987" font-size="9" fill="#666666" font-weight="400" text-anchor="start">qual14 · qualitative</text>
+<rect x="320" y="2955" width="50" height="40" fill="#9BB496" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="2955" width="50" height="40" fill="#D4E5EF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="2955" width="50" height="40" fill="#FEDC5E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="2955" width="50" height="40" fill="#E67762" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="2955" width="50" height="40" fill="#C9CFC1" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="2955" width="50" height="40" fill="#8BA3C7" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="2955" width="50" height="40" fill="#C0D695" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="2972" font-size="14" fill="#DC2626" font-weight="700" text-anchor="start">0.546</text>
+<text x="840" y="2987" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.08</text>
+<text x="20" y="3030" font-size="12" fill="#999999" font-weight="400" text-anchor="start">59</text>
+<text x="50" y="3022" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">炎青对映</text>
+<text x="50" y="3037" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div02 · diverging</text>
+<rect x="320" y="3005" width="50" height="40" fill="#D12920" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="3005" width="50" height="40" fill="#E60012" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="3005" width="50" height="40" fill="#EA5514" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="3005" width="50" height="40" fill="#F5F3F2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="3005" width="50" height="40" fill="#EFEFEF" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="3005" width="50" height="40" fill="#A2D2E2" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="3005" width="50" height="40" fill="#5AA4AE" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="3005" width="50" height="40" fill="#003460" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="3022" font-size="14" fill="#DC2626" font-weight="700" text-anchor="start">0.544</text>
+<text x="840" y="3037" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.01</text>
+<text x="20" y="3080" font-size="12" fill="#999999" font-weight="400" text-anchor="start">60</text>
+<text x="50" y="3072" font-size="13" fill="#1A1A1A" font-weight="600" text-anchor="start">青翠生辉</text>
+<text x="50" y="3087" font-size="9" fill="#666666" font-weight="400" text-anchor="start">div08 · diverging</text>
+<rect x="320" y="3055" width="50" height="40" fill="#AA8E59" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="370" y="3055" width="50" height="40" fill="#B4A379" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="3055" width="50" height="40" fill="#C6BEB1" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="470" y="3055" width="50" height="40" fill="#B2B6B6" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="520" y="3055" width="50" height="40" fill="#C3D94E" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="570" y="3055" width="50" height="40" fill="#B7D332" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="620" y="3055" width="50" height="40" fill="#9EBC19" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="670" y="3055" width="50" height="40" fill="#84A729" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="840" y="3072" font-size="14" fill="#DC2626" font-weight="700" text-anchor="start">0.446</text>
+<text x="840" y="3087" font-size="8" fill="#666666" font-weight="400" text-anchor="start">间距=0.05</text>
+</svg>

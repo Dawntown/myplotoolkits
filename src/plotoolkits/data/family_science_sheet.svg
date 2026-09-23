@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="260" viewBox="0 0 980 260" style="background:#FAFAFA">
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }</style>
+<text x="20" y="50" font-size="24" fill="#1A1A1A" font-weight="700" text-anchor="start">Science Family Palettes</text>
+<text x="20" y="75" font-size="12" fill="#666666" font-weight="400" text-anchor="start">Palettes NOT already available in matplotlib/seaborn. Add only palettes missing from both.</text>
+<text x="20" y="95" font-size="10" fill="#999999" font-weight="400" text-anchor="start">Note: 7 palettes removed (available natively in matplotlib/seaborn)</text>
+<text x="20" y="145" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start">Tol Bright</text>
+<text x="20" y="162" font-size="9" fill="#999999" font-weight="400" text-anchor="start">tol_bright · qualitative</text>
+<rect x="240" y="125" width="60" height="50" fill="#4477AA" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="300" y="125" width="60" height="50" fill="#EE6677" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="360" y="125" width="60" height="50" fill="#228833" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="125" width="60" height="50" fill="#CCBB44" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="480" y="125" width="60" height="50" fill="#66CCEE" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="540" y="125" width="60" height="50" fill="#AA3377" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="600" y="125" width="60" height="50" fill="#BBBBBB" stroke="#CCCCCC" stroke-width="0.5"/>
+<text x="20" y="205" font-size="14" fill="#1A1A1A" font-weight="600" text-anchor="start">Tol Muted</text>
+<text x="20" y="222" font-size="9" fill="#999999" font-weight="400" text-anchor="start">tol_muted · qualitative</text>
+<rect x="240" y="185" width="60" height="50" fill="#332288" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="300" y="185" width="60" height="50" fill="#88CCEE" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="360" y="185" width="60" height="50" fill="#44AA99" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="420" y="185" width="60" height="50" fill="#117733" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="480" y="185" width="60" height="50" fill="#999933" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="540" y="185" width="60" height="50" fill="#DDCC77" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="600" y="185" width="60" height="50" fill="#CC6677" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="660" y="185" width="60" height="50" fill="#882255" stroke="#CCCCCC" stroke-width="0.5"/>
+<rect x="720" y="185" width="60" height="50" fill="#AA4499" stroke="#CCCCCC" stroke-width="0.5"/>
+</svg>

@@ -1,0 +1,446 @@
+{
+  "_meta": {
+    "standard_name": "porcelain_jade",
+    "display_name": "Porcelain Jade",
+    "description": "Chinese traditional aesthetic: celadon greens, warm earth tones, jade accent. Inspired by Song dynasty ceramics and ink paintings.",
+    "emotion": "serene, cultured, timeless",
+    "use_cases": [
+      "cultural visualization",
+      "design with Chinese elements",
+      "nature-inspired themes"
+    ],
+    "generated_by": "build_standards.py"
+  },
+  "ramps": {
+    "neutral": {
+      "name": "neutral",
+      "type": "sequential",
+      "steps": {
+        "50": {
+          "hex": "#F7F7F7",
+          "L": 0.9749,
+          "C": 0.0,
+          "h": 120
+        },
+        "100": {
+          "hex": "#ECEDEB",
+          "L": 0.9454,
+          "C": 0.0036,
+          "h": 120
+        },
+        "200": {
+          "hex": "#DCDDD8",
+          "L": 0.8956,
+          "C": 0.0072,
+          "h": 120
+        },
+        "300": {
+          "hex": "#C4C7BF",
+          "L": 0.8244,
+          "C": 0.0108,
+          "h": 120
+        },
+        "400": {
+          "hex": "#A6A99F",
+          "L": 0.7306,
+          "C": 0.0144,
+          "h": 120
+        },
+        "500": {
+          "hex": "#84887C",
+          "L": 0.6198,
+          "C": 0.018,
+          "h": 120
+        },
+        "600": {
+          "hex": "#707369",
+          "L": 0.5492,
+          "C": 0.0144,
+          "h": 120
+        },
+        "700": {
+          "hex": "#5C5E57",
+          "L": 0.4786,
+          "C": 0.0108,
+          "h": 120
+        },
+        "800": {
+          "hex": "#4A4B47",
+          "L": 0.41,
+          "C": 0.0072,
+          "h": 120
+        },
+        "900": {
+          "hex": "#383836",
+          "L": 0.3413,
+          "C": 0.0036,
+          "h": 120
+        },
+        "950": {
+          "hex": "#252525",
+          "L": 0.2653,
+          "C": 0.0,
+          "h": 120
+        }
+      },
+      "_note": "Perceptually uniform 11-step neutral ramp, hue=120\u00b0, minimal chroma."
+    },
+    "accent": {
+      "name": "accent",
+      "type": "sequential",
+      "steps": {
+        "50": {
+          "hex": "#F7F7F7",
+          "L": 0.9749,
+          "C": 0.0,
+          "h": 160
+        },
+        "100": {
+          "hex": "#DEF3E7",
+          "L": 0.9454,
+          "C": 0.028,
+          "h": 160
+        },
+        "200": {
+          "hex": "#BDE9D0",
+          "L": 0.8956,
+          "C": 0.056,
+          "h": 160
+        },
+        "300": {
+          "hex": "#95D7B3",
+          "L": 0.8244,
+          "C": 0.084,
+          "h": 160
+        },
+        "400": {
+          "hex": "#62BE8F",
+          "L": 0.7306,
+          "C": 0.112,
+          "h": 160
+        },
+        "500": {
+          "hex": "#019F68",
+          "L": 0.6198,
+          "C": 0.14,
+          "h": 160
+        },
+        "600": {
+          "hex": "#21855A",
+          "L": 0.5492,
+          "C": 0.112,
+          "h": 160
+        },
+        "700": {
+          "hex": "#2A6C4D",
+          "L": 0.4786,
+          "C": 0.084,
+          "h": 160
+        },
+        "800": {
+          "hex": "#2D5440",
+          "L": 0.41,
+          "C": 0.056,
+          "h": 160
+        },
+        "900": {
+          "hex": "#2C3D33",
+          "L": 0.3413,
+          "C": 0.028,
+          "h": 160
+        },
+        "950": {
+          "hex": "#252525",
+          "L": 0.2653,
+          "C": 0.0,
+          "h": 160
+        }
+      },
+      "_note": "Accent ramp, hue=160\u00b0, chroma peaks at 500=0.14."
+    },
+    "success": {
+      "name": "success",
+      "type": "sequential",
+      "steps": {
+        "50": {
+          "hex": "#F7F7F7",
+          "L": 0.9749,
+          "C": 0.0,
+          "h": 145
+        },
+        "100": {
+          "hex": "#E3F2E3",
+          "L": 0.9454,
+          "C": 0.026,
+          "h": 145
+        },
+        "200": {
+          "hex": "#C8E6C8",
+          "L": 0.8956,
+          "C": 0.052,
+          "h": 145
+        },
+        "300": {
+          "hex": "#A6D3A7",
+          "L": 0.8244,
+          "C": 0.078,
+          "h": 145
+        },
+        "400": {
+          "hex": "#7DB97F",
+          "L": 0.7306,
+          "C": 0.104,
+          "h": 145
+        },
+        "500": {
+          "hex": "#4E9A52",
+          "L": 0.6198,
+          "C": 0.13,
+          "h": 145
+        },
+        "600": {
+          "hex": "#47814A",
+          "L": 0.5492,
+          "C": 0.104,
+          "h": 145
+        },
+        "700": {
+          "hex": "#406941",
+          "L": 0.4786,
+          "C": 0.078,
+          "h": 145
+        },
+        "800": {
+          "hex": "#385239",
+          "L": 0.41,
+          "C": 0.052,
+          "h": 145
+        },
+        "900": {
+          "hex": "#303C30",
+          "L": 0.3413,
+          "C": 0.026,
+          "h": 145
+        },
+        "950": {
+          "hex": "#252525",
+          "L": 0.2653,
+          "C": 0.0,
+          "h": 145
+        }
+      },
+      "_note": "Accent ramp, hue=145\u00b0, chroma peaks at 500=0.13."
+    },
+    "warning": {
+      "name": "warning",
+      "type": "sequential",
+      "steps": {
+        "50": {
+          "hex": "#F7F7F7",
+          "L": 0.9749,
+          "C": 0.0,
+          "h": 50
+        },
+        "100": {
+          "hex": "#FFE8DC",
+          "L": 0.9454,
+          "C": 0.03,
+          "h": 50
+        },
+        "200": {
+          "hex": "#FED2BA",
+          "L": 0.8956,
+          "C": 0.06,
+          "h": 50
+        },
+        "300": {
+          "hex": "#F6B591",
+          "L": 0.8244,
+          "C": 0.09,
+          "h": 50
+        },
+        "400": {
+          "hex": "#E49060",
+          "L": 0.7306,
+          "C": 0.12,
+          "h": 50
+        },
+        "500": {
+          "hex": "#CB6620",
+          "L": 0.6198,
+          "C": 0.15,
+          "h": 50
+        },
+        "600": {
+          "hex": "#A85928",
+          "L": 0.5492,
+          "C": 0.12,
+          "h": 50
+        },
+        "700": {
+          "hex": "#854D2B",
+          "L": 0.4786,
+          "C": 0.09,
+          "h": 50
+        },
+        "800": {
+          "hex": "#65402C",
+          "L": 0.41,
+          "C": 0.06,
+          "h": 50
+        },
+        "900": {
+          "hex": "#45342A",
+          "L": 0.3413,
+          "C": 0.03,
+          "h": 50
+        },
+        "950": {
+          "hex": "#252525",
+          "L": 0.2653,
+          "C": 0.0,
+          "h": 50
+        }
+      },
+      "_note": "Accent ramp, hue=50\u00b0, chroma peaks at 500=0.15."
+    },
+    "danger": {
+      "name": "danger",
+      "type": "sequential",
+      "steps": {
+        "50": {
+          "hex": "#F7F7F7",
+          "L": 0.9749,
+          "C": 0.0,
+          "h": 20
+        },
+        "100": {
+          "hex": "#FFE6E5",
+          "L": 0.9454,
+          "C": 0.028,
+          "h": 20
+        },
+        "200": {
+          "hex": "#FFCFCD",
+          "L": 0.8956,
+          "C": 0.056,
+          "h": 20
+        },
+        "300": {
+          "hex": "#F7B0AF",
+          "L": 0.8244,
+          "C": 0.084,
+          "h": 20
+        },
+        "400": {
+          "hex": "#E68A8B",
+          "L": 0.7306,
+          "C": 0.112,
+          "h": 20
+        },
+        "500": {
+          "hex": "#CD5F62",
+          "L": 0.6198,
+          "C": 0.14,
+          "h": 20
+        },
+        "600": {
+          "hex": "#A95456",
+          "L": 0.5492,
+          "C": 0.112,
+          "h": 20
+        },
+        "700": {
+          "hex": "#864949",
+          "L": 0.4786,
+          "C": 0.084,
+          "h": 20
+        },
+        "800": {
+          "hex": "#653E3E",
+          "L": 0.41,
+          "C": 0.056,
+          "h": 20
+        },
+        "900": {
+          "hex": "#463332",
+          "L": 0.3413,
+          "C": 0.028,
+          "h": 20
+        },
+        "950": {
+          "hex": "#252525",
+          "L": 0.2653,
+          "C": 0.0,
+          "h": 20
+        }
+      },
+      "_note": "Accent ramp, hue=20\u00b0, chroma peaks at 500=0.14."
+    }
+  },
+  "semantic_tokens": {
+    "page_bg": "#F7F7F7",
+    "subtle_bg": "#ECEDEB",
+    "component_bg": "#DCDDD8",
+    "border": "#C4C7BF",
+    "border_hover": "#A6A99F",
+    "solid": "#21855A",
+    "solid_hover": "#2A6C4D",
+    "text": "#383836",
+    "text_secondary": "#5C5E57",
+    "link": "#21855A",
+    "link_hover": "#2A6C4D"
+  },
+  "sequential": {
+    "name": "porcelain_jade_sequential",
+    "hex": [
+      "#F7F7F7",
+      "#BDE9D0",
+      "#62BE8F",
+      "#21855A",
+      "#2D5440",
+      "#252525"
+    ],
+    "type": "sequential",
+    "_use": "heatmaps, ordered magnitude"
+  },
+  "diverging": {
+    "name": "porcelain_jade_diverging",
+    "negative_strongest": "#2D5440",
+    "negative": [
+      "#21855A",
+      "#62BE8F",
+      "#95D7B3"
+    ],
+    "neutral": "#F7F7F7",
+    "positive": [
+      "#F7B0AF",
+      "#E68A8B",
+      "#A95456"
+    ],
+    "positive_strongest": "#653E3E",
+    "steps": [
+      "#2D5440",
+      "#21855A",
+      "#62BE8F",
+      "#95D7B3",
+      "#F7F7F7",
+      "#F7B0AF",
+      "#E68A8B",
+      "#A95456",
+      "#653E3E"
+    ],
+    "type": "diverging",
+    "_use": "log-ratio, fold-change, signed scores",
+    "_note": "Symmetric and monotonic in lightness; survives CVD as lightness ramp."
+  },
+  "verification": {
+    "contrast_ratios": {
+      "text_on_page": 10.97,
+      "text_on_component": 8.6,
+      "solid_on_page": 4.29,
+      "link_on_page": 4.29
+    },
+    "_note": "WCAG 2.1: 4.5:1 body text, 3:1 large text/UI, 7:1 AAA"
+  }
+}
