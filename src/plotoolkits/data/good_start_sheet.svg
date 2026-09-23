@@ -1,0 +1,314 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="1709" viewBox="0 0 1180 1709" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1180" height="1709" fill="#F5F7F8"/>
+<text x="44" y="62" font-size="28" font-weight="700" fill="#21262A">Research figure palette</text>
+<text x="44" y="88" font-size="12.5" fill="#575E66">yuyao_2027_iclr/data/Fig1.pdf   ·   11 steps per ramp   ·   interpolated in OKLab   ·   all values inside sRGB</text>
+<text x="44" y="140" font-size="19" fill="#21262A" font-weight="650">Ramps</text>
+<text x="44" y="162" font-size="12.5" fill="#575E66">Every step fills a role. Steps are evenly spaced in perceived lightness, so 400 vs 500 differ about as</text>
+<text x="44" y="179" font-size="12.5" fill="#575E66">much as 900 vs 950 - unlike the HSL-lightness ramps this palette replaces.</text>
+<text x="44" y="203" font-size="12.5" fill="#454B52" font-weight="600">neutral - text, outlines, arrows, axes</text>
+<rect x="44.0" y="212" width="99.3" height="54" fill="#F5F7F8" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="93.6" y="233" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">50</text>
+<text x="93.6" y="247" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">F5F7F8</text>
+<rect x="143.3" y="212" width="99.3" height="54" fill="#EBEDF0" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="192.9" y="233" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">100</text>
+<text x="192.9" y="247" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">EBEDF0</text>
+<rect x="242.5" y="212" width="99.3" height="54" fill="#D9DDE1" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="292.2" y="233" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">200</text>
+<text x="292.2" y="247" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">D9DDE1</text>
+<rect x="341.8" y="212" width="99.3" height="54" fill="#C1C6CC" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="391.5" y="233" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">300</text>
+<text x="391.5" y="247" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">C1C6CC</text>
+<rect x="441.1" y="212" width="99.3" height="54" fill="#A1A9B0" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="490.7" y="233" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">400</text>
+<text x="490.7" y="247" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">A1A9B0</text>
+<rect x="540.4" y="212" width="99.3" height="54" fill="#7F8790" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="590.0" y="233" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">500</text>
+<text x="590.0" y="247" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">7F8790</text>
+<rect x="639.6" y="212" width="99.3" height="54" fill="#6B727B" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="689.3" y="233" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">600</text>
+<text x="689.3" y="247" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">6B727B</text>
+<rect x="738.9" y="212" width="99.3" height="54" fill="#575E66" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="788.5" y="233" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">700</text>
+<text x="788.5" y="247" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">575E66</text>
+<rect x="838.2" y="212" width="99.3" height="54" fill="#454B52" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="887.8" y="233" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">800</text>
+<text x="887.8" y="247" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">454B52</text>
+<rect x="937.5" y="212" width="99.3" height="54" fill="#33393F" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="987.1" y="233" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">900</text>
+<text x="987.1" y="247" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">33393F</text>
+<rect x="1036.7" y="212" width="99.3" height="54" fill="#21262A" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="1086.4" y="233" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">950</text>
+<text x="1086.4" y="247" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">21262A</text>
+<text x="44" y="276" font-size="9.5" fill="#575E66">50:page bg   100:subtle bg   200:comp bg   300:border   500:axis   600:solid   700:text/fill   900:text   950:text</text>
+<text x="44" y="302" font-size="12.5" fill="#454B52" font-weight="600">accent - highlighted fills, emphasis</text>
+<rect x="44.0" y="311" width="99.3" height="54" fill="#F0F8FF" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="93.6" y="332" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">50</text>
+<text x="93.6" y="346" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">F0F8FF</text>
+<rect x="143.3" y="311" width="99.3" height="54" fill="#DFEFFF" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="192.9" y="332" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">100</text>
+<text x="192.9" y="346" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">DFEFFF</text>
+<rect x="242.5" y="311" width="99.3" height="54" fill="#C1E0FF" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="292.2" y="332" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">200</text>
+<text x="292.2" y="346" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">C1E0FF</text>
+<rect x="341.8" y="311" width="99.3" height="54" fill="#99CBFB" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="391.5" y="332" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">300</text>
+<text x="391.5" y="346" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">99CBFB</text>
+<rect x="441.1" y="311" width="99.3" height="54" fill="#6CADEB" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="490.7" y="332" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">400</text>
+<text x="490.7" y="346" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">6CADEB</text>
+<rect x="540.4" y="311" width="99.3" height="54" fill="#3C8BD0" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="590.0" y="332" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">500</text>
+<text x="590.0" y="346" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">3C8BD0</text>
+<rect x="639.6" y="311" width="99.3" height="54" fill="#2376B9" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="689.3" y="332" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">600</text>
+<text x="689.3" y="346" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">2376B9</text>
+<rect x="738.9" y="311" width="99.3" height="54" fill="#0461A1" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="788.5" y="332" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">700</text>
+<text x="788.5" y="346" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">0461A1</text>
+<rect x="838.2" y="311" width="99.3" height="54" fill="#004D83" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="887.8" y="332" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">800</text>
+<text x="887.8" y="346" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">004D83</text>
+<rect x="937.5" y="311" width="99.3" height="54" fill="#003A64" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="987.1" y="332" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">900</text>
+<text x="987.1" y="346" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">003A64</text>
+<rect x="1036.7" y="311" width="99.3" height="54" fill="#002746" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="1086.4" y="332" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">950</text>
+<text x="1086.4" y="346" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">002746</text>
+<text x="44" y="375" font-size="9.5" fill="#575E66">50:page bg   100:subtle bg   200:comp bg   300:border   500:axis   600:solid   700:text/fill   900:text   950:text</text>
+<text x="44" y="401" font-size="12.5" fill="#454B52" font-weight="600">seq - sequential magnitude (heatmap)</text>
+<rect x="44.0" y="410" width="99.3" height="54" fill="#F0F8FF" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="93.6" y="431" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">50</text>
+<text x="93.6" y="445" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">F0F8FF</text>
+<rect x="143.3" y="410" width="99.3" height="54" fill="#DFEFFF" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="192.9" y="431" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">100</text>
+<text x="192.9" y="445" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">DFEFFF</text>
+<rect x="242.5" y="410" width="99.3" height="54" fill="#C1E0FF" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="292.2" y="431" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">200</text>
+<text x="292.2" y="445" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">C1E0FF</text>
+<rect x="341.8" y="410" width="99.3" height="54" fill="#9BCBF9" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="391.5" y="431" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">300</text>
+<text x="391.5" y="445" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">9BCBF9</text>
+<rect x="441.1" y="410" width="99.3" height="54" fill="#6FADE8" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="490.7" y="431" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">400</text>
+<text x="490.7" y="445" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">6FADE8</text>
+<rect x="540.4" y="410" width="99.3" height="54" fill="#408BCD" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="590.0" y="431" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">500</text>
+<text x="590.0" y="445" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">408BCD</text>
+<rect x="639.6" y="410" width="99.3" height="54" fill="#2976B6" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="689.3" y="431" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">600</text>
+<text x="689.3" y="445" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">2976B6</text>
+<rect x="738.9" y="410" width="99.3" height="54" fill="#0F619F" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="788.5" y="431" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">700</text>
+<text x="788.5" y="445" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">0F619F</text>
+<rect x="838.2" y="410" width="99.3" height="54" fill="#004D83" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="887.8" y="431" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">800</text>
+<text x="887.8" y="445" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">004D83</text>
+<rect x="937.5" y="410" width="99.3" height="54" fill="#003A64" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="987.1" y="431" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">900</text>
+<text x="987.1" y="445" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">003A64</text>
+<rect x="1036.7" y="410" width="99.3" height="54" fill="#002746" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="1086.4" y="431" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">950</text>
+<text x="1086.4" y="445" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">002746</text>
+<text x="44" y="474" font-size="9.5" fill="#575E66">50:page bg   100:subtle bg   200:comp bg   300:border   500:axis   600:solid   700:text/fill   900:text   950:text</text>
+<text x="44" y="500" font-size="12.5" fill="#454B52" font-weight="600">success - accepted</text>
+<rect x="44.0" y="509" width="99.3" height="54" fill="#E7F7E9" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="93.6" y="530" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">50</text>
+<text x="93.6" y="544" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">E7F7E9</text>
+<rect x="143.3" y="509" width="99.3" height="54" fill="#D4F1D9" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="192.9" y="530" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">100</text>
+<text x="192.9" y="544" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">D4F1D9</text>
+<rect x="242.5" y="509" width="99.3" height="54" fill="#B6E6BF" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="292.2" y="530" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">200</text>
+<text x="292.2" y="544" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">B6E6BF</text>
+<rect x="341.8" y="509" width="99.3" height="54" fill="#8FD59D" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="391.5" y="530" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">300</text>
+<text x="391.5" y="544" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">8FD59D</text>
+<rect x="441.1" y="509" width="99.3" height="54" fill="#5CBB74" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="490.7" y="530" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">400</text>
+<text x="490.7" y="544" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">5CBB74</text>
+<rect x="540.4" y="509" width="99.3" height="54" fill="#179B4A" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="590.0" y="530" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">500</text>
+<text x="590.0" y="544" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">179B4A</text>
+<rect x="639.6" y="509" width="99.3" height="54" fill="#00843B" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="689.3" y="530" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">600</text>
+<text x="689.3" y="544" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">00843B</text>
+<rect x="738.9" y="509" width="99.3" height="54" fill="#006D2F" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="788.5" y="530" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">700</text>
+<text x="788.5" y="544" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">006D2F</text>
+<rect x="838.2" y="509" width="99.3" height="54" fill="#005624" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="887.8" y="530" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">800</text>
+<text x="887.8" y="544" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">005624</text>
+<rect x="937.5" y="509" width="99.3" height="54" fill="#004019" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="987.1" y="530" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">900</text>
+<text x="987.1" y="544" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">004019</text>
+<rect x="1036.7" y="509" width="99.3" height="54" fill="#002B0E" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="1086.4" y="530" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">950</text>
+<text x="1086.4" y="544" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">002B0E</text>
+<text x="44" y="573" font-size="9.5" fill="#575E66">50:page bg   100:subtle bg   200:comp bg   300:border   500:axis   600:solid   700:text/fill   900:text   950:text</text>
+<text x="44" y="599" font-size="12.5" fill="#454B52" font-weight="600">warning - caution (no source in Fig1)</text>
+<rect x="44.0" y="608" width="99.3" height="54" fill="#FFF5E8" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="93.6" y="629" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">50</text>
+<text x="93.6" y="643" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">FFF5E8</text>
+<rect x="143.3" y="608" width="99.3" height="54" fill="#FDEAD1" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="192.9" y="629" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">100</text>
+<text x="192.9" y="643" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">FDEAD1</text>
+<rect x="242.5" y="608" width="99.3" height="54" fill="#F6D7AD" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="292.2" y="629" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">200</text>
+<text x="292.2" y="643" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">F6D7AD</text>
+<rect x="341.8" y="608" width="99.3" height="54" fill="#E9BD81" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="391.5" y="629" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">300</text>
+<text x="391.5" y="643" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">E9BD81</text>
+<rect x="441.1" y="608" width="99.3" height="54" fill="#D49C48" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="490.7" y="629" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">400</text>
+<text x="490.7" y="643" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">D49C48</text>
+<rect x="540.4" y="608" width="99.3" height="54" fill="#B37900" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="590.0" y="629" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">500</text>
+<text x="590.0" y="643" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">B37900</text>
+<rect x="639.6" y="608" width="99.3" height="54" fill="#986600" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="689.3" y="629" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">600</text>
+<text x="689.3" y="643" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">986600</text>
+<rect x="738.9" y="608" width="99.3" height="54" fill="#7E5400" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="788.5" y="629" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">700</text>
+<text x="788.5" y="643" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">7E5400</text>
+<rect x="838.2" y="608" width="99.3" height="54" fill="#654200" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="887.8" y="629" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">800</text>
+<text x="887.8" y="643" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">654200</text>
+<rect x="937.5" y="608" width="99.3" height="54" fill="#4D3100" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="987.1" y="629" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">900</text>
+<text x="987.1" y="643" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">4D3100</text>
+<rect x="1036.7" y="608" width="99.3" height="54" fill="#352000" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="1086.4" y="629" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">950</text>
+<text x="1086.4" y="643" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">352000</text>
+<text x="44" y="672" font-size="9.5" fill="#575E66">50:page bg   100:subtle bg   200:comp bg   300:border   500:axis   600:solid   700:text/fill   900:text   950:text</text>
+<text x="44" y="698" font-size="12.5" fill="#454B52" font-weight="600">danger - rejected</text>
+<rect x="44.0" y="707" width="99.3" height="54" fill="#FFF4F2" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="93.6" y="728" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">50</text>
+<text x="93.6" y="742" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">FFF4F2</text>
+<rect x="143.3" y="707" width="99.3" height="54" fill="#FFE6E2" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="192.9" y="728" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">100</text>
+<text x="192.9" y="742" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">FFE6E2</text>
+<rect x="242.5" y="707" width="99.3" height="54" fill="#FFCFC8" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="292.2" y="728" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">200</text>
+<text x="292.2" y="742" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">FFCFC8</text>
+<rect x="341.8" y="707" width="99.3" height="54" fill="#FFADA2" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="391.5" y="728" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">300</text>
+<text x="391.5" y="742" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">FFADA2</text>
+<rect x="441.1" y="707" width="99.3" height="54" fill="#EE8679" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="490.7" y="728" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">400</text>
+<text x="490.7" y="742" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">EE8679</text>
+<rect x="540.4" y="707" width="99.3" height="54" fill="#D15D51" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="590.0" y="728" font-size="11" fill="#21262A" font-weight="700" text-anchor="middle">500</text>
+<text x="590.0" y="742" font-size="9" fill="#21262A" font-weight="500" text-anchor="middle" opacity="0.9">D15D51</text>
+<rect x="639.6" y="707" width="99.3" height="54" fill="#B9473D" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="689.3" y="728" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">600</text>
+<text x="689.3" y="742" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">B9473D</text>
+<rect x="738.9" y="707" width="99.3" height="54" fill="#A0322A" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="788.5" y="728" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">700</text>
+<text x="788.5" y="742" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">A0322A</text>
+<rect x="838.2" y="707" width="99.3" height="54" fill="#85201A" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="887.8" y="728" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">800</text>
+<text x="887.8" y="742" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">85201A</text>
+<rect x="937.5" y="707" width="99.3" height="54" fill="#6A0F0D" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="987.1" y="728" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">900</text>
+<text x="987.1" y="742" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">6A0F0D</text>
+<rect x="1036.7" y="707" width="99.3" height="54" fill="#4B0404" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="1086.4" y="728" font-size="11" fill="#F5F7F8" font-weight="700" text-anchor="middle">950</text>
+<text x="1086.4" y="742" font-size="9" fill="#F5F7F8" font-weight="500" text-anchor="middle" opacity="0.9">4B0404</text>
+<text x="44" y="771" font-size="9.5" fill="#575E66">50:page bg   100:subtle bg   200:comp bg   300:border   500:axis   600:solid   700:text/fill   900:text   950:text</text>
+<text x="44" y="831" font-size="19" fill="#21262A" font-weight="650">Semantic pairs</text>
+<text x="44" y="853" font-size="12.5" fill="#575E66">Each foreground with the background it actually renders on. Ratios are the measured values from the</text>
+<text x="44" y="870" font-size="12.5" fill="#575E66">verification block, not estimates. Reference these pairs, not bare ramp steps.</text>
+<rect x="44.0" y="894" width="536.0" height="48" rx="5" fill="#F5F7F8" stroke="#C1C6CC" stroke-width="0.6"/>
+<text x="59.0" y="924" font-size="14.5" fill="#21262A" font-weight="600">Body text on page</text>
+<text x="565.0" y="916" font-size="12" fill="#21262A" text-anchor="end">14.21:1</text>
+<text x="565.0" y="932" font-size="9.5" fill="#21262A" text-anchor="end" opacity="0.72">measured</text>
+<rect x="600.0" y="894" width="536.0" height="48" rx="5" fill="#F5F7F8" stroke="#C1C6CC" stroke-width="0.6"/>
+<text x="615.0" y="924" font-size="14.5" fill="#575E66" font-weight="600">Muted text on page</text>
+<text x="1121.0" y="916" font-size="12" fill="#21262A" text-anchor="end">6.11:1</text>
+<text x="1121.0" y="932" font-size="9.5" fill="#21262A" text-anchor="end" opacity="0.72">measured</text>
+<rect x="44.0" y="950" width="536.0" height="48" rx="5" fill="#DFEFFF" stroke="#C1C6CC" stroke-width="0.6"/>
+<text x="59.0" y="980" font-size="14.5" fill="#21262A" font-weight="600">Text on accent panel</text>
+<text x="565.0" y="972" font-size="12" fill="#21262A" text-anchor="end">13.04:1</text>
+<text x="565.0" y="988" font-size="9.5" fill="#21262A" text-anchor="end" opacity="0.72">measured</text>
+<rect x="600.0" y="950" width="536.0" height="48" rx="5" fill="#D9DDE1" stroke="#C1C6CC" stroke-width="0.6"/>
+<text x="615.0" y="980" font-size="14.5" fill="#21262A" font-weight="600">Text on component</text>
+<text x="1121.0" y="972" font-size="12" fill="#21262A" text-anchor="end">11.18:1</text>
+<text x="1121.0" y="988" font-size="9.5" fill="#21262A" text-anchor="end" opacity="0.72">measured</text>
+<rect x="44.0" y="1006" width="536.0" height="48" rx="5" fill="#0461A1" stroke="#C1C6CC" stroke-width="0.6"/>
+<text x="59.0" y="1036" font-size="14.5" fill="#F5F7F8" font-weight="600">White on primary fill</text>
+<text x="565.0" y="1028" font-size="12" fill="#F5F7F8" text-anchor="end">6.50:1</text>
+<text x="565.0" y="1044" font-size="9.5" fill="#F5F7F8" text-anchor="end" opacity="0.72">measured</text>
+<rect x="600.0" y="1006" width="536.0" height="48" rx="5" fill="#006D2F" stroke="#C1C6CC" stroke-width="0.6"/>
+<text x="615.0" y="1036" font-size="14.5" fill="#F5F7F8" font-weight="600">White on success fill</text>
+<text x="1121.0" y="1028" font-size="12" fill="#F5F7F8" text-anchor="end">6.50:1</text>
+<text x="1121.0" y="1044" font-size="9.5" fill="#F5F7F8" text-anchor="end" opacity="0.72">measured</text>
+<rect x="44.0" y="1062" width="536.0" height="48" rx="5" fill="#A0322A" stroke="#C1C6CC" stroke-width="0.6"/>
+<text x="59.0" y="1092" font-size="14.5" fill="#F5F7F8" font-weight="600">White on danger fill</text>
+<text x="565.0" y="1084" font-size="12" fill="#F5F7F8" text-anchor="end">6.50:1</text>
+<text x="565.0" y="1100" font-size="9.5" fill="#F5F7F8" text-anchor="end" opacity="0.72">measured</text>
+<rect x="600.0" y="1062" width="536.0" height="48" rx="5" fill="#F5F7F8" stroke="#C1C6CC" stroke-width="0.6"/>
+<text x="615.0" y="1092" font-size="14.5" fill="#654200" font-weight="600">Warning text on page</text>
+<text x="1121.0" y="1084" font-size="12" fill="#21262A" text-anchor="end">8.38:1</text>
+<text x="1121.0" y="1100" font-size="9.5" fill="#21262A" text-anchor="end" opacity="0.72">measured</text>
+<text x="44" y="1158" font-size="19" fill="#21262A" font-weight="650">Categorical series</text>
+<text x="44" y="1180" font-size="12.5" fill="#575E66">Use in this order. The closest pair differs by dE_ok 11.1, against a perceptual threshold of 2. Beyond</text>
+<text x="44" y="1197" font-size="12.5" fill="#575E66">six series add a redundant channel (shape, hatch, line style) rather than a seventh hue.</text>
+<rect x="44.0" y="1221" width="173.7" height="52" rx="4" fill="#2376B9"/>
+<text x="130.8" y="1288" font-size="11" fill="#33393F" text-anchor="middle">series 1</text>
+<text x="130.8" y="1302" font-size="9.5" fill="#575E66" text-anchor="middle">accent-600</text>
+<rect x="227.7" y="1221" width="173.7" height="52" rx="4" fill="#B9473D"/>
+<text x="314.5" y="1288" font-size="11" fill="#33393F" text-anchor="middle">series 2</text>
+<text x="314.5" y="1302" font-size="9.5" fill="#575E66" text-anchor="middle">danger-600</text>
+<rect x="411.3" y="1221" width="173.7" height="52" rx="4" fill="#00843B"/>
+<text x="498.2" y="1288" font-size="11" fill="#33393F" text-anchor="middle">series 3</text>
+<text x="498.2" y="1302" font-size="9.5" fill="#575E66" text-anchor="middle">success-600</text>
+<rect x="595.0" y="1221" width="173.7" height="52" rx="4" fill="#986600"/>
+<text x="681.8" y="1288" font-size="11" fill="#33393F" text-anchor="middle">series 4</text>
+<text x="681.8" y="1302" font-size="9.5" fill="#575E66" text-anchor="middle">warning-600</text>
+<rect x="778.7" y="1221" width="173.7" height="52" rx="4" fill="#6B727B"/>
+<text x="865.5" y="1288" font-size="11" fill="#33393F" text-anchor="middle">series 5</text>
+<text x="865.5" y="1302" font-size="9.5" fill="#575E66" text-anchor="middle">neutral-600</text>
+<rect x="962.3" y="1221" width="173.7" height="52" rx="4" fill="#003A64"/>
+<text x="1049.2" y="1288" font-size="11" fill="#33393F" text-anchor="middle">series 6</text>
+<text x="1049.2" y="1302" font-size="9.5" fill="#575E66" text-anchor="middle">accent-900</text>
+<text x="44" y="1343" font-size="19" fill="#21262A" font-weight="650">Sequential and diverging</text>
+<text x="44" y="1365" font-size="12.5" fill="#575E66">Sequential for magnitude and density. Diverging for fold-change and signed scores, where red is</text>
+<text x="44" y="1382" font-size="12.5" fill="#575E66">positive. The diverging scale runs blue to red, so it survives colour-vision deficiency as a lightness ramp.</text>
+<text x="44" y="1406" font-size="12" fill="#454B52">sequential  ·  seq-100 to seq-900</text>
+<rect x="44.0" y="1415" width="121.3" height="42" fill="#DFEFFF" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="165.3" y="1415" width="121.3" height="42" fill="#C1E0FF" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="286.7" y="1415" width="121.3" height="42" fill="#9BCBF9" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="408.0" y="1415" width="121.3" height="42" fill="#6FADE8" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="529.3" y="1415" width="121.3" height="42" fill="#408BCD" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="650.7" y="1415" width="121.3" height="42" fill="#2976B6" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="772.0" y="1415" width="121.3" height="42" fill="#0F619F" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="893.3" y="1415" width="121.3" height="42" fill="#004D83" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="1014.7" y="1415" width="121.3" height="42" fill="#003A64" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="44" y="1477" font-size="12" fill="#454B52">diverging  ·  accent (negative) -&gt; neutral -&gt; danger (positive)   ·   centre step is the zero point and matches the page background</text>
+<rect x="44.0" y="1486" width="121.3" height="42" fill="#004D83" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="165.3" y="1486" width="121.3" height="42" fill="#2376B9" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="286.7" y="1486" width="121.3" height="42" fill="#6CADEB" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="408.0" y="1486" width="121.3" height="42" fill="#99CBFB" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="529.3" y="1486" width="121.3" height="42" fill="#F5F7F8" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="650.7" y="1486" width="121.3" height="42" fill="#FFADA2" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="772.0" y="1486" width="121.3" height="42" fill="#EE8679" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="893.3" y="1486" width="121.3" height="42" fill="#B9473D" stroke="#C1C6CC" stroke-width="0.5"/>
+<rect x="1014.7" y="1486" width="121.3" height="42" fill="#85201A" stroke="#C1C6CC" stroke-width="0.5"/>
+<text x="44" y="1560" font-size="19" fill="#21262A" font-weight="650">Status marks</text>
+<text x="44" y="1582" font-size="12.5" fill="#575E66">Always pair the color with a glyph. Under simulated deuteranopia these two marks are only 8.9 of 255</text>
+<text x="44" y="1599" font-size="12.5" fill="#575E66">apart, so colour alone would not distinguish them.</text>
+<circle cx="60.0" cy="1631" r="15" fill="#006D2F"/>
+<text x="60.0" y="1637" font-size="15" fill="#F5F7F8" text-anchor="middle">✓</text>
+<text x="88.0" y="1636" font-size="13" fill="#33393F">accepted</text>
+<text x="88.0" y="1651" font-size="9.5" fill="#575E66">#006D2F</text>
+<circle cx="290.0" cy="1631" r="15" fill="#A0322A"/>
+<text x="290.0" y="1637" font-size="15" fill="#F5F7F8" text-anchor="middle">✗</text>
+<text x="318.0" y="1636" font-size="13" fill="#33393F">rejected</text>
+<text x="318.0" y="1651" font-size="9.5" fill="#575E66">#A0322A</text>
+<circle cx="520.0" cy="1631" r="15" fill="#0461A1"/>
+<text x="520.0" y="1637" font-size="15" fill="#F5F7F8" text-anchor="middle">→</text>
+<text x="548.0" y="1636" font-size="13" fill="#33393F">emphasis</text>
+<text x="548.0" y="1651" font-size="9.5" fill="#575E66">#0461A1</text>
+<line x1="44" y1="1679" x2="1136" y2="1679" stroke="#D9DDE1" stroke-width="1"/>
+<text x="44" y="1695" font-size="10.5" fill="#575E66">Machine-readable source, full token names and the measured verification data: data/fig1_palette.json</text>
+</svg>

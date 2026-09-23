@@ -1,0 +1,326 @@
+{
+  "_about": "Research figure palette extracted from yuyao_2027_iclr/data/Fig1.pdf. Perceptually uniform ramps (OKLab), accessible contrast ratios, survives colour-vision deficiency. See palette_sheet.svg for visual reference and usage guide.",
+  "ramps": {
+    "neutral": {
+      "50": "#F5F7F8",
+      "100": "#EBEDF0",
+      "200": "#D9DDE1",
+      "300": "#C1C6CC",
+      "400": "#A1A9B0",
+      "500": "#7F8790",
+      "600": "#6B727B",
+      "700": "#575E66",
+      "800": "#454B52",
+      "900": "#33393F",
+      "950": "#21262A"
+    },
+    "accent": {
+      "50": "#F0F8FF",
+      "100": "#DFEFFF",
+      "200": "#C1E0FF",
+      "300": "#99CBFB",
+      "400": "#6CADEB",
+      "500": "#3C8BD0",
+      "600": "#2376B9",
+      "700": "#0461A1",
+      "800": "#004D83",
+      "900": "#003A64",
+      "950": "#002746"
+    },
+    "seq": {
+      "50": "#F0F8FF",
+      "100": "#DFEFFF",
+      "200": "#C1E0FF",
+      "300": "#9BCBF9",
+      "400": "#6FADE8",
+      "500": "#408BCD",
+      "600": "#2976B6",
+      "700": "#0F619F",
+      "800": "#004D83",
+      "900": "#003A64",
+      "950": "#002746"
+    },
+    "success": {
+      "50": "#E7F7E9",
+      "100": "#D4F1D9",
+      "200": "#B6E6BF",
+      "300": "#8FD59D",
+      "400": "#5CBB74",
+      "500": "#179B4A",
+      "600": "#00843B",
+      "700": "#006D2F",
+      "800": "#005624",
+      "900": "#004019",
+      "950": "#002B0E"
+    },
+    "warning": {
+      "50": "#FFF5E8",
+      "100": "#FDEAD1",
+      "200": "#F6D7AD",
+      "300": "#E9BD81",
+      "400": "#D49C48",
+      "500": "#B37900",
+      "600": "#986600",
+      "700": "#7E5400",
+      "800": "#654200",
+      "900": "#4D3100",
+      "950": "#352000"
+    },
+    "danger": {
+      "50": "#FFF4F2",
+      "100": "#FFE6E2",
+      "200": "#FFCFC8",
+      "300": "#FFADA2",
+      "400": "#EE8679",
+      "500": "#D15D51",
+      "600": "#B9473D",
+      "700": "#A0322A",
+      "800": "#85201A",
+      "900": "#6A0F0D",
+      "950": "#4B0404"
+    }
+  },
+  "semantic": {
+    "_note": "Reference these, not the ramp steps. Each pairs a foreground with the background it actually renders on.",
+    "text": {
+      "text-primary": {
+        "ramp": "neutral",
+        "step": 950,
+        "on": "surface-page"
+      },
+      "text-secondary": {
+        "ramp": "neutral",
+        "step": 700,
+        "on": "surface-page"
+      },
+      "text-disabled": {
+        "ramp": "neutral",
+        "step": 500,
+        "on": "surface-page"
+      },
+      "text-on-accent": {
+        "ramp": "neutral",
+        "step": 50,
+        "on": "accent-solid"
+      },
+      "text-on-accent-panel": {
+        "ramp": "neutral",
+        "step": 950,
+        "on": "accent-panel"
+      }
+    },
+    "surface": {
+      "surface-page": {
+        "ramp": "neutral",
+        "step": 50
+      },
+      "surface-panel": {
+        "ramp": "neutral",
+        "step": 100
+      },
+      "surface-raised": {
+        "ramp": "neutral",
+        "step": 200
+      },
+      "accent-panel": {
+        "ramp": "accent",
+        "step": 100
+      },
+      "accent-panel-strong": {
+        "ramp": "accent",
+        "step": 200
+      },
+      "accent-panel-faint": {
+        "ramp": "accent",
+        "step": 50
+      }
+    },
+    "line": {
+      "line-subtle": {
+        "ramp": "neutral",
+        "step": 200,
+        "note": "decorative only, 1.37:1"
+      },
+      "line-strong": {
+        "ramp": "neutral",
+        "step": 400,
+        "note": "decorative only, 2.22:1"
+      },
+      "axis": {
+        "ramp": "neutral",
+        "step": 500,
+        "note": "3.39:1, meets the 3:1 graphic-object rule"
+      }
+    },
+    "interactive": {
+      "accent-solid": {
+        "ramp": "accent",
+        "step": 700,
+        "note": "PRIMARY fill. 6.05:1 under white text"
+      },
+      "accent-solid-hover": {
+        "ramp": "accent",
+        "step": 800
+      },
+      "accent-solid-active": {
+        "ramp": "accent",
+        "step": 900
+      },
+      "accent-brand": {
+        "ramp": "accent",
+        "step": 600,
+        "note": "the brand step. 4.48:1 under white text, so it is a graphic object, never a text background. Primary fill is 700."
+      },
+      "focus-ring": {
+        "ramp": "accent",
+        "step": 600,
+        "note": "4.48:1 on white, exceeds 3:1"
+      }
+    },
+    "status": {
+      "success-solid": {
+        "ramp": "success",
+        "step": 700
+      },
+      "success-text": {
+        "ramp": "success",
+        "step": 700,
+        "on": "surface-page"
+      },
+      "warning-panel": {
+        "ramp": "warning",
+        "step": 200
+      },
+      "warning-text": {
+        "ramp": "warning",
+        "step": 800,
+        "on": "surface-page"
+      },
+      "danger-solid": {
+        "ramp": "danger",
+        "step": 700
+      },
+      "danger-text": {
+        "ramp": "danger",
+        "step": 800,
+        "on": "surface-page"
+      }
+    }
+  },
+  "figure_roles": {
+    "_note": "Assign by role, not by appearance. Any two series shown together must be separable in this order, which is also their priority order.",
+    "categorical_series": {
+      "_guidance": "Ordered so each consecutive pair is maximally separated. For more than 6 series use a redundant channel (shape, hatch, line style) instead of inventing a 7th hue.",
+      "series_1": {
+        "ramp": "accent",
+        "step": 600,
+        "hex": "#2376B9"
+      },
+      "series_2": {
+        "ramp": "danger",
+        "step": 600,
+        "hex": "#B9473D"
+      },
+      "series_3": {
+        "ramp": "success",
+        "step": 600,
+        "hex": "#00843B"
+      },
+      "series_4": {
+        "ramp": "warning",
+        "step": 600,
+        "hex": "#986600"
+      },
+      "series_5": {
+        "ramp": "neutral",
+        "step": 600,
+        "hex": "#6B727B"
+      },
+      "series_6": {
+        "ramp": "accent",
+        "step": 900,
+        "hex": "#003A64"
+      }
+    },
+    "sequential": {
+      "_use": "magnitude, density, probability, one polarity",
+      "ramp": "seq",
+      "steps": [
+        "#DFEFFF",
+        "#C1E0FF",
+        "#9BCBF9",
+        "#6FADE8",
+        "#408BCD",
+        "#2976B6",
+        "#0F619F",
+        "#004D83",
+        "#003A64"
+      ]
+    },
+    "diverging": {
+      "_use": "log-ratio, fold-change, signed transition scores",
+      "_order": "read left to right: strongest negative to strongest positive",
+      "negative_strongest": "#004D83",
+      "negative": [
+        "#2376B9",
+        "#6CADEB",
+        "#99CBFB"
+      ],
+      "neutral": "#F5F7F8",
+      "positive": [
+        "#FFADA2",
+        "#EE8679",
+        "#B9473D"
+      ],
+      "positive_strongest": "#85201A",
+      "steps": [
+        "#004D83",
+        "#2376B9",
+        "#6CADEB",
+        "#99CBFB",
+        "#F5F7F8",
+        "#FFADA2",
+        "#EE8679",
+        "#B9473D",
+        "#85201A"
+      ],
+      "_note": "Symmetric and monotonic in perceived lightness, so it survives colour-vision deficiency as a lightness ramp. Blue is negative, red positive; reverse the two if your convention is the other way."
+    },
+    "semantic_marks": {
+      "accepted": {
+        "ramp": "success",
+        "step": 700,
+        "redundant_signal": "checkmark glyph"
+      },
+      "rejected": {
+        "ramp": "danger",
+        "step": 700,
+        "redundant_signal": "cross glyph"
+      }
+    },
+    "heatmap_text": {
+      "_note": "Text placed inside a sequential cell must flip at the ramp midpoint.",
+      "on_light_cells": {
+        "ramp": "neutral",
+        "step": 950,
+        "applies_to_steps": [
+          100,
+          200,
+          300,
+          400
+        ]
+      },
+      "on_dark_cells": {
+        "ramp": "neutral",
+        "step": 50,
+        "applies_to_steps": [
+          500,
+          600,
+          700,
+          800,
+          900
+        ]
+      }
+    }
+  }
+}
