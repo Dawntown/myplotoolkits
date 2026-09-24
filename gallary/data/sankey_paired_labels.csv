@@ -1,0 +1,13 @@
+sample,label_a,label_b
+S01,Cluster 1,Type A
+S02,Cluster 1,Type A
+S03,Cluster 1,Type B
+S04,Cluster 1,Type B
+S05,Cluster 2,Type A
+S06,Cluster 2,Type B
+S07,Cluster 2,Type B
+S08,Cluster 2,Type B
+S09,Cluster 3,Type B
+S10,Cluster 3,Type C
+S11,Cluster 3,Type C
+S12,Cluster 3,Type C

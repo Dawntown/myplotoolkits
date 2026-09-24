@@ -1,0 +1,4 @@
+model,Accuracy,Recall,F1,Calibration,Speed
+Baseline,82,75,78,70,92
+Model A,88,84,86,81,78
+Model B,90,80,85,88,72

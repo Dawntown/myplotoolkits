@@ -1,6 +1,7 @@
 matplotlib
 seaborn
 plotly
+pycirclize
 plotnine
 pyarrow
 fastparquet
