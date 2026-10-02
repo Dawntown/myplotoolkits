@@ -64,7 +64,7 @@ def list_builtin_palettes() -> pd.DataFrame:
                 "display_name": record["display_name"],
                 "type": record["type"],
                 "color_count": len(record["hex"]),
-                "description": record["description"],
+                "description": record.get("description", ""),
             }
         )
     return pd.DataFrame(rows)

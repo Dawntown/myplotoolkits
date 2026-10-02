@@ -46,6 +46,19 @@ with ptk.context("presentation"):
     pass
 ```
 
+When Plotly is installed, `context(...)`, `use(...)`, and `use_style(...)` also
+apply the matching Plotly template. `context(...)` restores the previous
+Plotly default on exit. For Plotly-only use, call `ptk.plotly_context(...)` or
+build a template with `ptk.get_plotly_template(...)`.
+
+```{python}
+import plotly.graph_objects as go
+
+with ptk.context("notebook", plotly_overrides={"margin": {"t": 40}}):
+    fig = go.Figure(go.Bar(x=["A", "B"], y=[3, 5]))
+    fig.show()
+```
+
 ### Recommended usage
 
 - Use `context(...)` in notebooks and analysis scripts to keep changes local.

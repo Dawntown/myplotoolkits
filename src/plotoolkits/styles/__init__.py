@@ -9,7 +9,7 @@ from typing import Optional
 import matplotlib as mpl
 
 from plotoolkits.colors import palette_to_cycler
-from plotoolkits.fonts import font_chain, sync_plotnine_fonts
+from plotoolkits.fonts import DEFAULT_FONT_NAMES, font_chain, sync_plotnine_fonts
 
 CM = 1 / 2.54
 MM = CM / 10
@@ -32,7 +32,7 @@ _BASE_STYLE = {
     "figure.constrained_layout.hspace": 0.02,
     "figure.constrained_layout.wspace": 0.02,
     "font.family": "sans-serif",
-    "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],
+    "font.sans-serif": list(DEFAULT_FONT_NAMES),
     "font.weight": "normal",
     "axes.labelweight": "normal",
     "axes.titleweight": "normal",
@@ -237,6 +237,96 @@ def _maybe_use_seaborn(style: str):
     sns.set_theme(style=seaborn_style)
 
 
+def _plotly_template_name(style: str) -> str:
+    return f"plotoolkits_{style}"
+
+
+def get_plotly_template(
+    style: str = "journal",
+    *,
+    width: Optional[str | float] = None,
+    nrows: int = 1,
+    ncols: int = 1,
+    aspect: Optional[float] = None,
+    palette: str = "good_start",
+    overrides: Optional[dict] = None,
+):
+    """Build a Plotly template from a named plotoolkits style.
+
+    Plotly is imported lazily so it remains an optional dependency.
+    """
+
+    try:
+        import plotly.graph_objects as go
+    except ImportError as exc:
+        raise ImportError("Plotly is required for get_plotly_template().") from exc
+
+    style_name = _normalize_style_name(style)
+    rc = get_style(style_name, width=width, nrows=nrows, ncols=ncols, aspect=aspect, palette=palette)
+    grid_color = "#D9DDE1"
+    axis = {
+        "showgrid": bool(rc.get("axes.grid", False)),
+        "gridcolor": grid_color,
+        "linecolor": "#7F8790",
+        "tickfont": {"size": rc["xtick.labelsize"]},
+        "title_font": {"size": rc["axes.labelsize"]},
+    }
+    layout = {
+        "colorway": rc["axes.prop_cycle"].by_key()["color"],
+        "font": {
+            "family": ", ".join(rc["font.family"]),
+            "size": rc["font.size"],
+            "color": "#33393F",
+        },
+        "paper_bgcolor": "white",
+        "plot_bgcolor": "white",
+        "autosize": False,
+        "width": round(rc["figure.figsize"][0] * 96),
+        "height": round(rc["figure.figsize"][1] * 96),
+        "title": {"font": {"size": rc["figure.titlesize"]}},
+        "legend": {"font": {"size": rc["legend.fontsize"]}},
+        "xaxis": axis,
+        "yaxis": {**axis, "tickfont": {"size": rc["ytick.labelsize"]}},
+    }
+    if overrides:
+        layout.update(overrides)
+    return go.layout.Template(layout=go.Layout(**layout))
+
+
+def _set_plotly_style(style: str, **kwargs) -> Optional[str]:
+    try:
+        import plotly.io as pio
+    except ImportError:
+        return None
+    name = _plotly_template_name(_normalize_style_name(style))
+    pio.templates[name] = get_plotly_template(style, **kwargs)
+    pio.templates.default = name
+    return name
+
+
+@contextmanager
+def plotly_context(style: str = "journal", **kwargs):
+    """Temporarily apply a plotoolkits template as Plotly's default."""
+
+    try:
+        import plotly.io as pio
+    except ImportError:
+        yield None
+        return
+    previous = pio.templates.default
+    name = _plotly_template_name(_normalize_style_name(style))
+    previous_template = deepcopy(pio.templates[name]) if name in pio.templates else None
+    name = _set_plotly_style(style, **kwargs)
+    try:
+        yield name
+    finally:
+        pio.templates.default = previous
+        if previous_template is None:
+            del pio.templates[name]
+        else:
+            pio.templates[name] = previous_template
+
+
 def get_style(
     style: str = "journal",
     *,
@@ -244,7 +334,7 @@ def get_style(
     nrows: int = 1,
     ncols: int = 1,
     aspect: Optional[float] = None,
-    palette: str = "okabe_ito",
+    palette: str = "good_start",
     use_seaborn: bool = False,
     overrides: Optional[dict] = None,
 ) -> dict:
@@ -260,8 +350,7 @@ def get_style(
             aspect=aspect or 0.7,
         )
         rc["figure.figsize"] = (fig_width, fig_height)
-    rc["font.family"] = ["sans-serif"]
-    rc["font.sans-serif"] = font_chain()
+    rc["font.family"] = rc["font.sans-serif"] = font_chain()
     rc["axes.prop_cycle"] = palette_to_cycler(palette)
     if overrides:
         rc.update(overrides)
@@ -272,11 +361,14 @@ def use(style: str = "journal", **kwargs) -> dict:
     """Apply a style preset globally."""
 
     use_seaborn = kwargs.pop("use_seaborn", False)
+    plotly_overrides = kwargs.pop("plotly_overrides", None)
     rc = get_style(style=style, **kwargs)
     if use_seaborn:
         _maybe_use_seaborn(_normalize_style_name(style))
     mpl.rcParams.update(rc)
     sync_plotnine_fonts(rc["font.sans-serif"])
+    plotly_kwargs = {key: value for key, value in kwargs.items() if key != "overrides"}
+    _set_plotly_style(style, **plotly_kwargs, overrides=plotly_overrides)
     return rc
 
 
@@ -285,8 +377,10 @@ def context(style: str = "journal", **kwargs):
     """Temporarily apply a style preset within a context manager."""
 
     kwargs.pop("use_seaborn", None)
+    plotly_overrides = kwargs.pop("plotly_overrides", None)
     rc = get_style(style=style, **kwargs)
-    with mpl.rc_context(rc=rc):
+    plotly_kwargs = {key: value for key, value in kwargs.items() if key != "overrides"}
+    with mpl.rc_context(rc=rc), plotly_context(style, **plotly_kwargs, overrides=plotly_overrides):
         yield rc
 
 
@@ -310,6 +404,8 @@ __all__ = [
     "context",
     "figure_size",
     "get_style",
+    "get_plotly_template",
+    "plotly_context",
     "paper_style",
     "set",
     "use",

@@ -72,7 +72,7 @@ def apply_font_to_axis(ax=None, family: str | None = None):
     """Apply a resolved family to axis labels, ticks, annotations, and legend."""
 
     ax = ax or plt.gca()
-    family = family or preferred_font()
+    family = family or font_chain()
     artists = [
         ax.title,
         ax.xaxis.label,
@@ -101,11 +101,9 @@ def sync_plotnine_fonts(families: Iterable[str] | None = None) -> None:
         return
 
     chain = list(families or font_chain())
-    cjk = next((name for name in chain if "CJK" in name or name.endswith(" SC")), None)
-    base_family = cjk or chain[0]
-    options.base_family = base_family
+    options.base_family = chain
     if hasattr(theme, "DEFAULT_RCPARAMS"):
-        theme.DEFAULT_RCPARAMS["font.family"] = [base_family]
+        theme.DEFAULT_RCPARAMS["font.family"] = chain
         theme.DEFAULT_RCPARAMS["font.sans-serif"] = chain
 
 

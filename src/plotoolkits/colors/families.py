@@ -32,6 +32,14 @@ CHINA_PALETTES = _load_family("family_china.json")
 # ============================================================================
 
 STANDARDS_REGISTRY = {
+    "good_start": {
+        "display_name": "Good Start",
+        "description": "Research figure palette with ordered categorical series and semantic roles.",
+        "emotion": "clear, balanced",
+        "use_cases": ["scientific figures", "categorical comparisons"],
+        "data_path": "good_start.json",
+        "svg_path": "good_start_sheet.svg",
+    },
     "frosted_lilac": {
         "display_name": "Frosted Lilac",
         "description": "Muted academic palette: soft gray-purple neutrals, periwinkle accent. Optimized for journal figures.",
@@ -128,4 +136,13 @@ def all_palettes_flat() -> dict:
     flat = {}
     for family_dict in FAMILY_REGISTRY.values():
         flat.update(family_dict)
+    with (_DATA_DIR / "good_start.json").open(encoding="utf-8") as handle:
+        roles = json.load(handle)["figure_roles"]["categorical_series"]
+    series = sorted((key for key in roles if key.startswith("series_")), key=lambda key: int(key.split("_")[-1]))
+    flat["good_start"] = {
+        "display_name": "Good Start",
+        "type": "qualitative",
+        "hex": [roles[key]["hex"] for key in series],
+        "description": "Ordered categorical series from good_start.json.",
+    }
     return flat

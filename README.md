@@ -47,7 +47,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import plotoolkits as ptk
 
-with ptk.context("journal", palette="okabe_ito"):
+with ptk.context("journal"):
     x = np.linspace(0, 2 * np.pi, 300)
     fig, axes = ptk.create_figure_grid(nrows=1, ncols=2, width="double")
     axes = np.asarray(axes).ravel()
@@ -58,7 +58,7 @@ with ptk.context("journal", palette="okabe_ito"):
 
     image = axes[1].imshow(
         np.outer(np.sin(x[:60]), np.cos(x[:60])),
-        cmap=ptk.palette_to_cmap("blue_orange"),
+        cmap="RdBu_r",
         aspect="auto",
     )
 
@@ -76,7 +76,7 @@ chosen palette; it is not a universal venue specification.
 
 ```python
 # width is in inches; obtain it from the target paper template.
-with ptk.context("conference", width=5.5, aspect=0.45, palette="okabe_ito"):
+with ptk.context("conference", width=5.5, aspect=0.45):
     fig, ax = plt.subplots()
     ax.plot([0, 1, 2], [0.2, 0.6, 0.9], marker="o")
     ax.set(xlabel="Iteration", ylabel="Score")
@@ -126,7 +126,12 @@ embedded, searchable font text is required; set `ggsave` dimensions explicitly.
 - `use(...)`
 - `context(...)`
 - `set(...)` for backward compatibility
+- `get_plotly_template(...)` and `plotly_context(...)` for Plotly
 - `register_fonts(...)` and `apply_font_to_axis(...)`
+
+When Plotly is installed, `context(...)`, `use(...)`, and `use_style(...)` also
+apply the matching Plotly template. Use `plotly_overrides` for Plotly layout
+properties; `overrides` remains for Matplotlib rcParams.
 
 Notebook preview and retained figure policy:
 

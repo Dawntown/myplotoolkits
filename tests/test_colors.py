@@ -1,11 +1,17 @@
 from __future__ import annotations
 
+import json
+from pathlib import Path
+
 import plotoolkits as ptk
 
 
 def test_get_builtin_palette_by_name():
-    colors = ptk.get_palette("okabe_ito", n=4)
-    assert colors == ["#E69F00", "#56B4E9", "#009E73", "#F0E442"]
+    data_path = Path(ptk.__file__).parent / "data" / "good_start.json"
+    roles = json.loads(data_path.read_text(encoding="utf-8"))["figure_roles"]["categorical_series"]
+    expected = [roles[f"series_{i}"]["hex"] for i in range(1, 7)]
+    assert ptk.get_palette("good_start", source="builtin") == expected
+    assert ptk.get_palette("good_start", n=4, source="builtin") == expected[:4]
 
 
 def test_get_ctc_palette_by_index():
@@ -26,9 +32,6 @@ def test_palette_listing_contains_builtin_and_ctc():
     assert {"builtin", "ctc"}.issubset(set(df["source"]))
 
 
-def test_integrated_palettes_are_available_as_builtins():
-    colors = ptk.get_palette("integrated_journal_8")
-    assert len(colors) == 8
-    assert ptk.get_palette("nature_blue_6", n=3) == ["#15274E", "#1B4581", "#2C68A5"]
-    assert len(ptk.get_palette("nature_all_66")) == 66
-    assert len(ptk.get_palette("script_china_selected_30")) == 30
+def test_family_palettes_are_available_as_builtins():
+    assert ptk.get_palette("nature_blue", n=3) == ["#15274E", "#1B4581", "#2C68A5"]
+    assert len(ptk.get_palette("china_selected_30")) == 30

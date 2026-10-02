@@ -32,7 +32,7 @@ import plotoolkits as ptk
 ```
 
 ```{python}
-with ptk.context("journal", palette="okabe_ito"):
+with ptk.context("journal"):
     x = np.linspace(0, 2 * np.pi, 300)
     fig, axes = ptk.create_figure_grid(nrows=1, ncols=2, width="double")
     axes = np.asarray(axes).ravel()
@@ -45,7 +45,7 @@ with ptk.context("journal", palette="okabe_ito"):
 
     image = axes[1].imshow(
         np.outer(np.sin(x[:60]), np.cos(x[:60])),
-        cmap=ptk.palette_to_cmap("blue_orange"),
+        cmap="RdBu_r",
         aspect="auto",
     )
     axes[1].set_xlabel("X")
@@ -60,7 +60,7 @@ with ptk.context("journal", palette="okabe_ito"):
 
 ```{python}
 fig, axes = plt.subplots(3, 1, figsize=(8, 3.5), constrained_layout=True)
-ptk.preview_palette("okabe_ito", source="builtin", title="Okabe-Ito", ax=axes[0])
+ptk.preview_palette("good_start", source="builtin", title="Good Start", ax=axes[0])
 ptk.preview_palette("blue_orange", source="builtin", title="Blue-Orange", ax=axes[1])
 ptk.preview_palette("seq08", source="ctc", title="CTC: Amber Dawn", ax=axes[2])
 plt.show()
