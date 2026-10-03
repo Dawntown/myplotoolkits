@@ -11,3 +11,11 @@ numpy<=2.2
 scikit-learn
 scipy
 statsmodels
+networkx
+wordcloud
+squarify
+matplotlib-venn
+circlify
+igraph
+bokeh
+datashader
